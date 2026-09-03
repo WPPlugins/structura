@@ -1,10 +1,10 @@
 === StructuraWP – Autonomous AI Blog Writer & Scheduler ===
-Contributors: xerx, yuriyvasilyev
+Contributors: xerxio
 Tags: ai, content-generation, seo, automation, gutenberg
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.22.0
+Stable tag: 2.23.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -322,6 +322,24 @@ logs, and settings unless you explicitly turn the toggle on first.
 
 == Changelog ==
 
+= 2.23.0 =
+* New: your weekly one-off post allowance is visible right on the
+  Generate page ("X of N used this week"), and reaching it raises a
+  clear notice in the Notification Center instead of a silent stop.
+* New: Send Test Notification verifies your site's error-notification
+  pipeline end to end — licensed sites get a real test notice.
+* Fixed: upgrading your plan on the customer portal now reaches
+  wp-admin immediately — no more stale "Free" badges after paying.
+* Fixed: one-off generated posts honor your Post Status choice —
+  "Publish" actually publishes (they always saved as drafts before).
+* Fixed: gated buttons explain themselves everywhere — tooltips and
+  upgrade prompts instead of dead clicks.
+* Fixed: honest progress copy while a run waits for your site's cron,
+  and no stray cron warnings after deactivating the plugin.
+* Improved: Account & License offers "Create Free Account" directly,
+  and the AI Engine no longer flashes "connect a provider" at sites
+  whose provider is already connected.
+
 = 2.22.0 =
 * New: explicit opt-in screen before the plugin contacts Structura
   Cloud — nothing is sent until you consent.
@@ -430,7 +448,7 @@ repository:
 
 == Upgrade Notice ==
 
-= 2.22.0 =
-Adds the Structura Cloud consent screen, the ranked keyword bank,
-and smarter keyword discovery. Safe upgrade — no database
-migrations.
+= 2.23.0 =
+Plan upgrades now sync to wp-admin instantly, one-off posts honor the
+Publish status, and weekly allowances are visible up front. Safe
+upgrade — no database migrations.
