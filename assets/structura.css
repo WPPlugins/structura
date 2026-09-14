@@ -1320,6 +1320,10 @@
     display: grid;
   }
 
+  .grid\! {
+    display: grid !important;
+  }
+
   .hidden {
     display: none;
   }
@@ -1334,6 +1338,10 @@
 
   .inline-flex {
     display: inline-flex;
+  }
+
+  .inline-flex\! {
+    display: inline-flex !important;
   }
 
   .s-hidden {
@@ -1656,6 +1664,10 @@
     min-height: 100dvh;
   }
 
+  .min-h-full {
+    min-height: 100%;
+  }
+
   .min-h-screen {
     min-height: 100vh;
   }
@@ -1842,10 +1854,6 @@
 
   .w-px {
     width: 1px;
-  }
-
-  .w-screen {
-    width: 100vw;
   }
 
   .max-w-2xl {

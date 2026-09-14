@@ -12062,7 +12062,7 @@ const xt = window.wp.element.createContext({ size: "md" }), gt = ({
       )
     }
   ),
-  /* @__PURE__ */ window.wp.element.jsx("div", { className: "fixed inset-0 flex w-screen items-center justify-center p-4", children: a3 })
+  /* @__PURE__ */ window.wp.element.jsx("div", { className: "fixed inset-0 overflow-y-auto", children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex min-h-full w-full items-center justify-center p-4", children: a3 }) })
 ] }) }) });
 gt.displayName = "Dialog.Root";
 const ft = window.wp.element.forwardRef(
@@ -25908,7 +25908,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
       className: "focus-visible:ring-brand-400 absolute top-4 right-4 inline-flex size-8 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 focus:outline-none focus-visible:ring-2 dark:text-neutral-400 dark:hover:bg-neutral-700/60 dark:hover:text-neutral-200"
     },
     /* @__PURE__ */ window.wp.element.createElement(X, { size: 16 })
-  ), /* @__PURE__ */ window.wp.element.createElement(Y.Header, null, /* @__PURE__ */ window.wp.element.createElement(Y.Title, { className: "flex items-center gap-2 text-base!" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 20, className: "shrink-0" }), title), /* @__PURE__ */ window.wp.element.createElement(Y.Description, { className: "mt-1.5 text-[13px] leading-relaxed" }, description)), /* @__PURE__ */ window.wp.element.createElement(Y.Body, null, body), footer));
+  ), /* @__PURE__ */ window.wp.element.createElement(Y.Header, null, /* @__PURE__ */ window.wp.element.createElement(Y.Title, { className: "flex! items-center gap-2 text-base!" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 20, className: "shrink-0" }), title), /* @__PURE__ */ window.wp.element.createElement(Y.Description, { className: "mt-1.5 text-[13px] leading-relaxed" }, description)), /* @__PURE__ */ window.wp.element.createElement(Y.Body, null, body), footer));
 };
 const BRAND_MONOGRAMS = {
   "slack-webhook": {
@@ -33886,6 +33886,7 @@ const WizardMagicLoader = ({
 const EMPTY_POSITIONING = { what: "", who: "", problem: "" };
 const WizardStep3SeoIntelligence = () => {
   const { data: siteAnalysis } = useSiteAnalysisQuery();
+  const { data: savedPositioning } = useWizardPositioningQuery();
   const suggestedCompetitors = siteAnalysis?.suggestedCompetitors ?? [];
   const { successToast, errorToast } = Mn();
   const { isPaidLicense } = useLicense();
@@ -33900,14 +33901,17 @@ const WizardStep3SeoIntelligence = () => {
       seededRef.current = true;
       return;
     }
+    if (savedPositioning === void 0) return;
     seededRef.current = true;
+    const saved = savedPositioning.positioning;
+    const hasSaved = !!(saved && (saved.what || saved.who || saved.problem));
     setStep3Draft({
-      positioning: prewarmedPositioning ?? EMPTY_POSITIONING,
-      positioningSource: prewarmedPositioning ? "ai_draft" : "user",
+      positioning: hasSaved ? { what: saved.what ?? "", who: saved.who ?? "", problem: saved.problem ?? "" } : prewarmedPositioning ?? EMPTY_POSITIONING,
+      positioningSource: hasSaved ? "user" : prewarmedPositioning ? "ai_draft" : "user",
       competitorUrls: siteAnalysis?.seoIntelSettings?.competitorUrls ?? [],
       referralLinks: siteAnalysis?.seoIntelSettings?.referralLinks ?? []
     });
-  }, [step3, siteAnalysis, setStep3Draft, prewarmedPositioning]);
+  }, [step3, siteAnalysis, setStep3Draft, prewarmedPositioning, savedPositioning]);
   const positioning = step3?.positioning ?? EMPTY_POSITIONING;
   const positioningSource = step3?.positioningSource ?? "user";
   const savedCompetitors = step3?.competitorUrls ?? [];
@@ -34774,9 +34778,11 @@ function useFinishWizard() {
           ...drafts.step4.palette !== void 0 ? { palette: drafts.step4.palette } : {}
         };
         const boundId = presetsData?.boundPresetId ?? null;
+        const boundPreset = boundId ? presetsData?.presets.find((p2) => p2.presetId === boundId) : void 0;
+        const unchanged = boundPreset !== void 0 && boundPreset.globalArtDirection === content.global_art_direction && boundPreset.aspectRatio === content.aspect_ratio && boundPreset.format === content.format && boundPreset.optimizeOnUpload === content.optimize_on_upload && boundPreset.medium === content.medium;
         try {
           if (boundId) {
-            await updatePreset({ preset_id: boundId, content });
+            if (!unchanged) await updatePreset({ preset_id: boundId, content });
           } else {
             await createPreset({
               label: "Default",
