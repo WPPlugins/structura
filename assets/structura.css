@@ -1139,10 +1139,6 @@
     margin-top: calc(var(--spacing) * 20);
   }
 
-  .mt-\[3px\] {
-    margin-top: 3px;
-  }
-
   .mt-auto {
     margin-top: auto;
   }
@@ -2075,13 +2071,6 @@
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
-  .scale-50 {
-    --tw-scale-x: 50%;
-    --tw-scale-y: 50%;
-    --tw-scale-z: 50%;
-    scale: var(--tw-scale-x) var(--tw-scale-y);
-  }
-
   .scale-95 {
     --tw-scale-x: 95%;
     --tw-scale-y: 95%;
@@ -2539,10 +2528,6 @@
 
   :where(.divide-neutral-100 > :not(:last-child)) {
     border-color: var(--color-neutral-100);
-  }
-
-  .self-center {
-    align-self: center;
   }
 
   .self-start {
@@ -3328,10 +3313,6 @@
     background-color: var(--color-brand-200);
   }
 
-  .bg-brand-300 {
-    background-color: var(--color-brand-300);
-  }
-
   .bg-brand-400 {
     background-color: var(--color-brand-400);
   }
@@ -3923,16 +3904,6 @@
   @supports (color: color-mix(in lab, red, red)) {
     .bg-white\/15 {
       background-color: color-mix(in oklab, var(--color-white) 15%, transparent);
-    }
-  }
-
-  .bg-white\/25 {
-    background-color: #ffffff40;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-white\/25 {
-      background-color: color-mix(in oklab, var(--color-white) 25%, transparent);
     }
   }
 
@@ -6579,16 +6550,6 @@
       }
     }
 
-    .hover\:bg-brand-50\/50:hover {
-      background-color: #eef2ff80;
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .hover\:bg-brand-50\/50:hover {
-        background-color: color-mix(in oklab, var(--color-brand-50) 50%, transparent);
-      }
-    }
-
     .hover\:bg-brand-50\/60:hover {
       background-color: #eef2ff99;
     }
@@ -8716,16 +8677,8 @@
     }
   }
 
-  .dark\:bg-brand-600:where(.dark, .dark *) {
-    background-color: var(--color-brand-600);
-  }
-
   .dark\:bg-brand-700:where(.dark, .dark *) {
     background-color: var(--color-brand-700);
-  }
-
-  .dark\:bg-brand-800:where(.dark, .dark *) {
-    background-color: var(--color-brand-800);
   }
 
   .dark\:bg-brand-900\/20:where(.dark, .dark *) {
