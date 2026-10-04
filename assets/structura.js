@@ -21972,6 +21972,7 @@ const getMaxCampaignsForTier = (plan) => {
   }
   return MAX_CAMPAIGNS_FOR_TIER.none;
 };
+const DEFAULT_POST_LENGTH = 1200;
 const CAPABILITIES = [
   // Workspace itself
   "workspace.read",
@@ -23756,7 +23757,7 @@ const DEFAULT_CAMPAIGN_FORM_DATA = {
     fallbackImageProvider: null,
     personaId: "random",
     language: "default",
-    postLength: 2700,
+    postLength: DEFAULT_POST_LENGTH,
     replaceLongDashes: true,
     disableEmojis: true,
     seoRules: DEFAULT_SEO_RULES
@@ -50525,7 +50526,7 @@ const CoreContentSettings = ({ showLanguage = true } = {}) => {
     /* @__PURE__ */ window.wp.element.createElement(Al.Trigger, { placeholder: window.wp.i18n.__("Select…", "structura") }),
     /* @__PURE__ */ window.wp.element.createElement(Al.Content, { className: "w-(--button-width)" }, POST_STATUS_OPTIONS$1.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Al.Item, { key: opt.value, value: opt.value }, opt.label)))
   ))), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-snug text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__(
-    "Free and anonymous installs are capped at 500 words per post. Upgrade to Pro to publish longer posts.",
+    "Free and anonymous installs are capped at 500 words per post. Paid plans have no word limit.",
     "structura"
   )));
 };
@@ -53988,7 +53989,7 @@ const GeneratePostPage = () => {
     /* @__PURE__ */ window.wp.element.createElement(Al.Trigger, { placeholder: window.wp.i18n.__("Select…", "structura") }),
     /* @__PURE__ */ window.wp.element.createElement(Al.Content, null, POST_STATUS_OPTIONS.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Al.Item, { key: opt.value, value: opt.value }, opt.label)))
   )), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-3 text-[11px] leading-snug text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__(
-    "Free and anonymous installs are capped at 500 words per post. Upgrade to Pro to publish longer posts.",
+    "Free and anonymous installs are capped at 500 words per post. Paid plans have no word limit.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("Content Options", "structura") }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, isLicensed ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Image, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-medium text-neutral-700 dark:text-neutral-300" }, window.wp.i18n.__("Featured image", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
     zn,
