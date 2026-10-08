@@ -30316,6 +30316,7 @@ const useDismissNoticeMutation = () => {
   });
 };
 const SEVERITY_INTENT = {
+  info: "info",
   warning: "warning",
   error: "destructive"
 };
@@ -30422,12 +30423,12 @@ function copyDict() {
       "structura"
     ),
     "notices.seoIntel.refreshed.cta": window.wp.i18n.__("View campaign", "structura"),
-    "notices.seoIntel.noKeywords.title": window.wp.i18n.__("Campaign is running without keywords", "structura"),
+    "notices.seoIntel.noKeywords.title": window.wp.i18n.__("This campaign is writing from its objective", "structura"),
     "notices.seoIntel.noKeywords.body": window.wp.i18n.__(
-      "{{campaignName}} has an empty keyword bank — new posts fall back to a generic topic instead of a targeted keyphrase. This usually happens after changing the campaign language. Re-run keyword discovery to fix it.",
+      "{{campaignName}} has no keywords, so each post picks a new topic from the campaign objective and skips topics this site already covers. Keywords are optional. Add some if you want to choose what each post targets.",
       "structura"
     ),
-    "notices.seoIntel.noKeywords.cta": window.wp.i18n.__("Re-discover keywords", "structura"),
+    "notices.seoIntel.noKeywords.cta": window.wp.i18n.__("Add keywords", "structura"),
     "notices.seoIntel.bankExhausted.title": window.wp.i18n.__(
       "Campaign has covered every keyword",
       "structura"
@@ -48912,6 +48913,10 @@ function buildWizardResumeUrl(step) {
   return url.toString();
 }
 const DOCS_URL$1 = docsUrl("using/campaigns/target-keywords");
+const OBJECTIVE_HINT = () => window.wp.i18n.__(
+  "Without keywords, each post picks a new topic from your objective and skips topics this site already covers.",
+  "structura"
+);
 const StepKeywords = window.wp.element.forwardRef(
   ({
     topic,
@@ -49088,7 +49093,7 @@ const StepKeywords = window.wp.element.forwardRef(
       return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center py-12 text-center" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "from-brand-50 dark:from-brand-950/30 mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br to-purple-50 dark:to-purple-950/30" }, /* @__PURE__ */ window.wp.element.createElement(Key, { size: 28, className: "text-brand-400" })), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "mb-2 text-base font-semibold text-neutral-800 dark:text-white" }, window.wp.i18n.__("Keyword Bank", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mx-auto mb-4 max-w-md text-sm text-neutral-500" }, window.wp.i18n.__(
         "Automatically discover 20–50 high-value keywords for your campaign using real Google search data. Keywords are targeted round-robin across your posts for consistent SEO coverage.",
         "structura"
-      )), /* @__PURE__ */ window.wp.element.createElement("span", { className: "from-brand-500 inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r to-purple-500 px-4 py-1.5 text-xs font-bold text-white" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 12 }), window.wp.i18n.__("Pro / Cloud Feature", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-10 flex flex-col items-center gap-3 sm:flex-row" }, /* @__PURE__ */ window.wp.element.createElement(tr$1, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement("a", { href: portalUrl, target: "_blank", rel: "noopener noreferrer" }, primaryLabel, /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { size: 14, className: "ml-1.5" }))), onSkipToNextStep && /* @__PURE__ */ window.wp.element.createElement(tr$1, { variant: "transparent", onClick: onSkipToNextStep }, window.wp.i18n.__("Skip & continue", "structura"), /* @__PURE__ */ window.wp.element.createElement(ChevronsRight, { size: 14, className: "ml-1" }))));
+      )), /* @__PURE__ */ window.wp.element.createElement("span", { className: "from-brand-500 inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r to-purple-500 px-4 py-1.5 text-xs font-bold text-white" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 12 }), window.wp.i18n.__("Pro / Cloud Feature", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-10 flex flex-col items-center gap-3 sm:flex-row" }, /* @__PURE__ */ window.wp.element.createElement(tr$1, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement("a", { href: portalUrl, target: "_blank", rel: "noopener noreferrer" }, primaryLabel, /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { size: 14, className: "ml-1.5" }))), onSkipToNextStep && /* @__PURE__ */ window.wp.element.createElement(tr$1, { variant: "transparent", onClick: onSkipToNextStep }, window.wp.i18n.__("Skip, write from the objective", "structura"), /* @__PURE__ */ window.wp.element.createElement(ChevronsRight, { size: 14, className: "ml-1" }))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mx-auto mt-4! mb-0! max-w-md text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, OBJECTIVE_HINT()));
     }
     if (phase !== "complete" && phase !== "idle") {
       return /* @__PURE__ */ window.wp.element.createElement(KeywordDiscoveryLoader, { phase });
@@ -49142,7 +49147,7 @@ const StepKeywords = window.wp.element.forwardRef(
         labels: keywordBankLabels(),
         rowLabels: keywordRowLabels()
       }
-    )), keywords.length === 0 && !error && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 rounded-xl border border-dashed border-neutral-200 px-6 py-8 text-center dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement(Search, { size: 24, className: "mx-auto mb-2 text-neutral-300 dark:text-neutral-600" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-xs text-neutral-400" }, window.wp.i18n.__("No keywords yet. Use Discover or add keywords manually below.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
+    )), keywords.length === 0 && !error && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 rounded-xl border border-dashed border-neutral-200 px-6 py-8 text-center dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement(Search, { size: 24, className: "mx-auto mb-2 text-neutral-300 dark:text-neutral-600" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-xs text-neutral-400" }, window.wp.i18n.__("No keywords yet. Use Discover or add keywords manually below.", "structura"))), keywords.length === 0 && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-4! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, OBJECTIVE_HINT()), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
       Wa,
       {
         ref: inputRef,
@@ -50661,7 +50666,7 @@ const CreateCampaignInner = () => {
   const setActiveStep = useCampaignDraftStore((s2) => s2.setActiveStep);
   const markComplete = useCampaignDraftStore((s2) => s2.markComplete);
   const markSkipped = useCampaignDraftStore((s2) => s2.markSkipped);
-  useCampaignDraftStore((s2) => s2.clearStepFlag);
+  const clearStepFlag = useCampaignDraftStore((s2) => s2.clearStepFlag);
   const discardDraft = useCampaignDraftStore((s2) => s2.discardDraft);
   const updateFormStore = useCampaignDraftStore((s2) => s2.updateForm);
   const hasDraft = useCampaignDraftStore((s2) => s2.lastUpdatedAt !== null);
@@ -50669,6 +50674,7 @@ const CreateCampaignInner = () => {
   const skippedSteps = window.wp.element.useMemo(() => new Set(skippedStepsArr), [skippedStepsArr]);
   const [keywordsPhase, setKeywordsPhase] = window.wp.element.useState("idle");
   const [authorityPhase, setAuthorityPhase] = window.wp.element.useState("idle");
+  const [keywordCount, setKeywordCount] = window.wp.element.useState(0);
   const [draftTopics, setDraftTopics] = window.wp.element.useState([]);
   const [visitedSteps, setVisitedSteps] = window.wp.element.useState(
     () => /* @__PURE__ */ new Set([activeStep])
@@ -50750,6 +50756,16 @@ const CreateCampaignInner = () => {
     markComplete("setup");
     goToStep("keywords");
   };
+  const skipKeywords = () => {
+    updateForm("keywords", {
+      bank: [],
+      discoveryMeta: keywordsRef.current?.getDiscoveryMeta() ?? null,
+      discoveredAt: null
+    });
+    clearStepFlag("keywords");
+    markSkipped("keywords");
+    nextStep("keywords");
+  };
   const handleLaunch = async () => {
     if (keywordsRef.current) {
       const bank = keywordsRef.current.getKeywords();
@@ -50822,8 +50838,7 @@ const CreateCampaignInner = () => {
       provider: formData.intelligence.textProvider,
       existingKeywords: formData.keywords?.bank?.length ? formData.keywords.bank : void 0,
       existingDiscoveryMeta: formData.keywords?.discoveryMeta,
-      onKeywordsChange: () => {
-      },
+      onKeywordsChange: setKeywordCount,
       onPhaseChange: setKeywordsPhase,
       onSkipToNextStep: () => {
         markSkipped("keywords");
@@ -50839,7 +50854,7 @@ const CreateCampaignInner = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }),
     window.wp.i18n.__("Re-discover", "structura")
-  ), /* @__PURE__ */ window.wp.element.createElement(
+  ), keywordCount > 0 ? /* @__PURE__ */ window.wp.element.createElement(
     tr$1,
     {
       onClick: () => {
@@ -50856,7 +50871,7 @@ const CreateCampaignInner = () => {
       }
     },
     window.wp.i18n.__("Looks good — continue", "structura")
-  ))), activeStep === "authority" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(
+  ) : /* @__PURE__ */ window.wp.element.createElement(tr$1, { onClick: skipKeywords }, window.wp.i18n.__("Skip, write from the objective", "structura")))), activeStep === "authority" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(
     AuthorityDiscovery,
     {
       ref: authorityRef,
@@ -51547,7 +51562,7 @@ const SummarySection = ({
       title: window.wp.i18n.__("Why these settings", "structura"),
       items: rationaleItems
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid gap-3 sm:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Campaign", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, formData.identity.name || "—")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Mode", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, modeLabel, " ", /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] font-normal text-neutral-400" }, modeQualifier))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Language", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, contentLanguageLabel(formData.intelligence.language, adminUiLocale()), " ", /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] font-normal text-neutral-400" }, formData.intelligence.language))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Keywords", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, keywordCount > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d discovered", "structura"), keywordCount) : window.wp.i18n.__("None", "structura"))), hasAuthorityRule && /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Authority Sources", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, domainCount > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d domains", "structura"), domainCount) : window.wp.i18n.__("None", "structura")))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-2 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Objective", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "line-clamp-4 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, formData.identity.objective || "—")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between rounded-2xl border border-brand-200 bg-gradient-to-r from-brand-50/50 to-purple-50/50 px-6 py-5 dark:border-brand-800 dark:from-brand-950/20 dark:to-purple-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-0.5" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Ready to launch?", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Your campaign will start generating content based on the schedule", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid gap-3 sm:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Campaign", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, formData.identity.name || "—")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Mode", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, modeLabel, " ", /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] font-normal text-neutral-400" }, modeQualifier))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Language", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, contentLanguageLabel(formData.intelligence.language, adminUiLocale()), " ", /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] font-normal text-neutral-400" }, formData.intelligence.language))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Keywords", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, keywordCount > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d discovered", "structura"), keywordCount) : window.wp.i18n.__("From the objective", "structura"))), hasAuthorityRule && /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-1 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Authority Sources", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, domainCount > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d domains", "structura"), domainCount) : window.wp.i18n.__("None", "structura")))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-100 bg-neutral-50/50 p-4 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-2 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Objective", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "line-clamp-4 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, formData.identity.objective || "—")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between rounded-2xl border border-brand-200 bg-gradient-to-r from-brand-50/50 to-purple-50/50 px-6 py-5 dark:border-brand-800 dark:from-brand-950/20 dark:to-purple-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-0.5" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Ready to launch?", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Your campaign will start generating content based on the schedule", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
     tr$1,
     {
       onClick: onLaunch,
