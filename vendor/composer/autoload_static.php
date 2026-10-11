@@ -55,6 +55,7 @@ class ComposerStaticInit701af45a24d49a620734af1a7bafd676
         'Structura\\Core\\Site_Health' => __DIR__ . '/../..' . '/includes/Core/Site_Health.php',
         'Structura\\Core\\Site_Identity_Sync' => __DIR__ . '/../..' . '/includes/Core/Site_Identity_Sync.php',
         'Structura\\Core\\Site_Reachability' => __DIR__ . '/../..' . '/includes/Core/Site_Reachability.php',
+        'Structura\\Core\\Source_Check' => __DIR__ . '/../..' . '/includes/Core/Source_Check.php',
         'Structura\\Generator\\Block_Serializer' => __DIR__ . '/../..' . '/includes/Generator/Block_Serializer.php',
         'Structura\\Generator\\Llms_Txt_Service' => __DIR__ . '/../..' . '/includes/Generator/Llms_Txt_Service.php',
         'Structura\\Generator\\Schema_Injector' => __DIR__ . '/../..' . '/includes/Generator/Schema_Injector.php',

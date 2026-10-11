@@ -40,6 +40,7 @@ return array(
     'Structura\\Core\\Site_Health' => $baseDir . '/includes/Core/Site_Health.php',
     'Structura\\Core\\Site_Identity_Sync' => $baseDir . '/includes/Core/Site_Identity_Sync.php',
     'Structura\\Core\\Site_Reachability' => $baseDir . '/includes/Core/Site_Reachability.php',
+    'Structura\\Core\\Source_Check' => $baseDir . '/includes/Core/Source_Check.php',
     'Structura\\Generator\\Block_Serializer' => $baseDir . '/includes/Generator/Block_Serializer.php',
     'Structura\\Generator\\Llms_Txt_Service' => $baseDir . '/includes/Generator/Llms_Txt_Service.php',
     'Structura\\Generator\\Schema_Injector' => $baseDir . '/includes/Generator/Schema_Injector.php',
