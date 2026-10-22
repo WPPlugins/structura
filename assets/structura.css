@@ -1141,6 +1141,10 @@
     margin-top: calc(var(--spacing) * 6);
   }
 
+  .mt-6\! {
+    margin-top: calc(var(--spacing) * 6) !important;
+  }
+
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
@@ -2056,10 +2060,6 @@
 
   .flex-1 {
     flex: 1;
-  }
-
-  .flex-\[1\.5\] {
-    flex: 1.5;
   }
 
   .flex-\[2\] {
@@ -3978,10 +3978,6 @@
     background-color: var(--color-violet-100);
   }
 
-  .bg-violet-500 {
-    background-color: var(--color-violet-500);
-  }
-
   .bg-white {
     background-color: var(--color-white);
   }
@@ -5334,10 +5330,6 @@
     color: var(--color-gold-950);
   }
 
-  .text-gray-300 {
-    color: var(--color-gray-300);
-  }
-
   .text-gray-400 {
     color: var(--color-gray-400);
   }
@@ -6061,16 +6053,8 @@
     }
   }
 
-  .ring-emerald-100 {
-    --tw-ring-color: var(--color-emerald-100);
-  }
-
   .ring-gray-200 {
     --tw-ring-color: var(--color-gray-200);
-  }
-
-  .ring-neutral-100 {
-    --tw-ring-color: var(--color-neutral-100);
   }
 
   .ring-neutral-200 {
@@ -10214,10 +10198,6 @@
     color: var(--color-gray-600);
   }
 
-  .dark\:text-gray-700:where(.dark, .dark *) {
-    color: var(--color-gray-700);
-  }
-
   .dark\:text-gray-900\!:where(.dark, .dark *) {
     color: var(--color-gray-900) !important;
   }
@@ -10597,16 +10577,6 @@
   @supports (color: color-mix(in lab, red, red)) {
     .dark\:ring-brand-950\/40:where(.dark, .dark *) {
       --tw-ring-color: color-mix(in oklab, var(--color-brand-950) 40%, transparent);
-    }
-  }
-
-  .dark\:ring-emerald-900\/50:where(.dark, .dark *) {
-    --tw-ring-color: #004e3b80;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .dark\:ring-emerald-900\/50:where(.dark, .dark *) {
-      --tw-ring-color: color-mix(in oklab, var(--color-emerald-900) 50%, transparent);
     }
   }
 
