@@ -1193,6 +1193,10 @@
     margin-right: calc(var(--spacing) * 2);
   }
 
+  .mr-auto {
+    margin-right: auto;
+  }
+
   .-mb-px {
     margin-bottom: -1px;
   }

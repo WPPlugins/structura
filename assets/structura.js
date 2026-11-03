@@ -28630,6 +28630,94 @@ const CampaignBindingsPicker = ({
     );
   }))));
 };
+const CREDENTIAL_FIELDS = {
+  // IndexNow needs no credentials — the integration fires an auth-less HTTP
+  // ping. The user only picks a display name + notification locale.
+  indexnow: [],
+  // Video renders happen entirely cloud-side — nothing to authenticate.
+  // Install just creates the connection with the cloud defaults; the
+  // post-install configure hand-off (InstallModal) opens the settings
+  // modal where voice/cadence live.
+  video: [],
+  "email-owner": [
+    {
+      key: "recipientEmail",
+      label: window.wp.i18n.__("Recipient email", "structura"),
+      placeholder: "you@example.com",
+      type: "email",
+      help: window.wp.i18n.__(
+        "Gets an email when a post publishes, and when a campaign holds one for review.",
+        "structura"
+      )
+    }
+  ],
+  telegram: [
+    {
+      key: "botToken",
+      label: window.wp.i18n.__("Bot token", "structura"),
+      placeholder: "123456789:ABCdefGHIjklMNOpqrsTUVwxyz",
+      type: "password",
+      help: window.wp.i18n.sprintf(
+        // translators: %s is the BotFather username
+        window.wp.i18n.__("Create a bot via %s on Telegram to get this token.", "structura"),
+        "@BotFather"
+      )
+    },
+    {
+      key: "chatId",
+      label: window.wp.i18n.__("Chat ID", "structura"),
+      placeholder: "-1001234567890",
+      type: "text",
+      help: window.wp.i18n.__(
+        "Numeric chat/group ID, or @channel username. Use @userinfobot to find yours.",
+        "structura"
+      )
+    }
+  ],
+  whatsapp: [
+    {
+      key: "phoneNumberId",
+      label: window.wp.i18n.__("Phone number ID", "structura"),
+      placeholder: "1234567890123456",
+      type: "text",
+      help: window.wp.i18n.__(
+        "From your WhatsApp Business Platform dashboard (API Setup page).",
+        "structura"
+      )
+    },
+    {
+      key: "accessToken",
+      label: window.wp.i18n.__("Access token", "structura"),
+      placeholder: "EAABsbCS1iZA8BO…",
+      type: "password",
+      help: window.wp.i18n.__(
+        "A permanent or temporary access token from Meta for Developers.",
+        "structura"
+      )
+    },
+    {
+      key: "recipientPhone",
+      label: window.wp.i18n.__("Recipient phone", "structura"),
+      placeholder: "+14155238886",
+      type: "text",
+      help: window.wp.i18n.__(
+        "The phone number to receive notifications, in E.164 format (e.g. +14155238886).",
+        "structura"
+      )
+    }
+  ]
+};
+const EXTERNAL_ID_FIELD = {
+  "email-owner": "recipientEmail",
+  telegram: "chatId",
+  whatsapp: "recipientPhone"
+};
+function credentialExternalIdKey(integrationId) {
+  return EXTERNAL_ID_FIELD[integrationId] ?? null;
+}
+function isCredentialEditableIntegration(integrationId) {
+  return integrationId in EXTERNAL_ID_FIELD;
+}
 const VISUALS_VIDEO_ROUTE = "/visuals?section=video";
 const NOTIFICATION_LOCALE_OPTIONS$2 = [
   { value: "system", labelKey: "System (use post locale)" },
@@ -28686,6 +28774,23 @@ const StandardConfigureConnectionModal = ({
   const [postingTarget, setPostingTarget] = window.wp.element.useState(
     linkedInMeta?.organizationUrn || (canPostPersonal ? PERSONAL_TARGET : availableOrgs[0]?.organizationUrn ?? PERSONAL_TARGET)
   );
+  const credentialFields = isCredentialEditableIntegration(connection.integrationId) ? CREDENTIAL_FIELDS[connection.integrationId] ?? [] : [];
+  const externalIdKey = credentialExternalIdKey(connection.integrationId);
+  const [credentials, setCredentials] = window.wp.element.useState(
+    () => Object.fromEntries(
+      credentialFields.map((f2) => [
+        f2.key,
+        f2.key === externalIdKey ? connection.externalAccountId ?? "" : ""
+      ])
+    )
+  );
+  const credentialEdits = Object.fromEntries(
+    Object.entries(credentials).map(([key, value]) => [key, value.trim()]).filter(
+      ([key, typed]) => typed !== "" && (key !== externalIdKey || typed !== (connection.externalAccountId ?? ""))
+    )
+  );
+  const hasCredentialEdits = Object.keys(credentialEdits).length > 0;
+  const recipientCleared = externalIdKey !== null && (credentials[externalIdKey] ?? "").trim() === "";
   const { updateSettings, isSaving } = useChannelConnectionMutations();
   const handleSave = async () => {
     if (!connection.connectionId) return;
@@ -28723,7 +28828,11 @@ const StandardConfigureConnectionModal = ({
         // (i.e. the connection can post to a Page). The cloud reads the
         // "personal" sentinel as "post to the personal profile" and any other
         // value as an org URN it validates against the administered Pages.
-        ...supportsTargetPicker ? { selected_organization_urn: postingTarget } : {}
+        ...supportsTargetPicker ? { selected_organization_urn: postingTarget } : {},
+        // Only the credential fields the user actually changed. Omitted
+        // entirely when nothing was typed so an unrelated settings save
+        // never touches the secret doc.
+        ...hasCredentialEdits ? { credentials: credentialEdits } : {}
       });
       onClose();
     } catch (err) {
@@ -28757,7 +28866,7 @@ const StandardConfigureConnectionModal = ({
       onClick: () => {
         void handleSave();
       },
-      disabled: isSaving
+      disabled: isSaving || recipientCleared
     },
     isSaving ? window.wp.i18n.__("Saving…", "structura") : window.wp.i18n.__("Save settings", "structura")
   ));
@@ -28781,10 +28890,29 @@ const StandardConfigureConnectionModal = ({
       "Every published post becomes a 30–60 second vertical video (9:16) — ready to upload to YouTube Shorts or TikTok.",
       "structura"
     )
+  ) : supportsNotificationLocale ? (
+    // Notifier channels fire on every new post, not only on
+    // publish: a post a campaign holds for review goes out
+    // with review copy and an editor link.
+    window.wp.i18n.__(
+      "Sends a message for every new post: published posts link to the page, posts held for review link to the editor. Choose which campaigns and how often.",
+      "structura"
+    )
   ) : window.wp.i18n.__(
     "Choose which campaigns this channel posts for and how often you’d like it to share. Changes apply to your next published post.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(X$1.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-5" }, isVideo && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(X$1.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-5" }, credentialFields.map((field) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement(
+    ke,
+    {
+      label: field.label,
+      placeholder: field.placeholder,
+      value: credentials[field.key] ?? "",
+      onChange: (e2) => setCredentials((prev) => ({ ...prev, [field.key]: e2.target.value })),
+      type: field.type ?? "text",
+      required: field.key === externalIdKey,
+      autoComplete: "off"
+    }
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, field.key === externalIdKey ? field.help : window.wp.i18n.__("Leave blank to keep the saved value.", "structura")))), isVideo && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
     VideoVoiceSection,
     {
       value: videoVoice,
@@ -29178,80 +29306,6 @@ const useSiteIndexingStatusQuery = () => {
     staleTime: 1e3 * 60 * 5
   });
 };
-const CREDENTIAL_FIELDS = {
-  // IndexNow needs no credentials — the integration fires an auth-less HTTP
-  // ping. The user only picks a display name + notification locale.
-  indexnow: [],
-  // Video renders happen entirely cloud-side — nothing to authenticate.
-  // Install just creates the connection with the cloud defaults (voice
-  // Ava, style Clean); the post-install configure hand-off (InstallModal)
-  // opens the settings modal where voice/style/cadence live.
-  video: [],
-  "email-owner": [
-    {
-      key: "recipientEmail",
-      label: window.wp.i18n.__("Recipient email", "structura"),
-      placeholder: "you@example.com",
-      type: "email",
-      help: window.wp.i18n.__("The email address that receives publish notifications.", "structura")
-    }
-  ],
-  telegram: [
-    {
-      key: "botToken",
-      label: window.wp.i18n.__("Bot token", "structura"),
-      placeholder: "123456789:ABCdefGHIjklMNOpqrsTUVwxyz",
-      type: "password",
-      help: window.wp.i18n.sprintf(
-        // translators: %s is the BotFather username
-        window.wp.i18n.__("Create a bot via %s on Telegram to get this token.", "structura"),
-        "@BotFather"
-      )
-    },
-    {
-      key: "chatId",
-      label: window.wp.i18n.__("Chat ID", "structura"),
-      placeholder: "-1001234567890",
-      type: "text",
-      help: window.wp.i18n.__(
-        "Numeric chat/group ID, or @channel username. Use @userinfobot to find yours.",
-        "structura"
-      )
-    }
-  ],
-  whatsapp: [
-    {
-      key: "phoneNumberId",
-      label: window.wp.i18n.__("Phone number ID", "structura"),
-      placeholder: "1234567890123456",
-      type: "text",
-      help: window.wp.i18n.__(
-        "From your WhatsApp Business Platform dashboard (API Setup page).",
-        "structura"
-      )
-    },
-    {
-      key: "accessToken",
-      label: window.wp.i18n.__("Access token", "structura"),
-      placeholder: "EAABsbCS1iZA8BO…",
-      type: "password",
-      help: window.wp.i18n.__(
-        "A permanent or temporary access token from Meta for Developers.",
-        "structura"
-      )
-    },
-    {
-      key: "recipientPhone",
-      label: window.wp.i18n.__("Recipient phone", "structura"),
-      placeholder: "+14155238886",
-      type: "text",
-      help: window.wp.i18n.__(
-        "The phone number to receive notifications, in E.164 format (e.g. +14155238886).",
-        "structura"
-      )
-    }
-  ]
-};
 const NOTIFICATION_LOCALE_OPTIONS$1 = [
   { value: "system", labelKey: "System language" },
   { value: "en", label: "English" },
@@ -29261,29 +29315,19 @@ const NOTIFICATION_LOCALE_OPTIONS$1 = [
 ];
 const AddCredentialForm = ({
   entry,
-  editingConnection,
   onSuccess,
   onCancel
 }) => {
-  const isEdit = Boolean(editingConnection);
   const fields = CREDENTIAL_FIELDS[entry.id] ?? [];
   const isVideo = entry.id === "video";
   const emptyCredentials = () => Object.fromEntries(fields.map((f2) => [f2.key, ""]));
   const [credentials, setCredentials] = window.wp.element.useState(
     emptyCredentials
   );
-  const [displayName, setDisplayName] = window.wp.element.useState(
-    editingConnection?.displayName ?? ""
-  );
-  const [notificationLocale, setNotificationLocale] = window.wp.element.useState(
-    editingConnection?.notificationLocale ?? "system"
-  );
-  const [boundCampaignIds, setBoundCampaignIds] = window.wp.element.useState(
-    editingConnection?.boundCampaignIds ?? null
-  );
-  const [postCadenceN, setPostCadenceN] = window.wp.element.useState(
-    editingConnection?.postCadenceN ?? 1
-  );
+  const [displayName, setDisplayName] = window.wp.element.useState("");
+  const [notificationLocale, setNotificationLocale] = window.wp.element.useState("system");
+  const [boundCampaignIds, setBoundCampaignIds] = window.wp.element.useState(null);
+  const [postCadenceN, setPostCadenceN] = window.wp.element.useState(1);
   const { saveCredential, isSaving, saveError } = useChannelConnectionMutations();
   const isIndexNow = entry.id === "indexnow";
   const indexnow = useIndexNowKey(isIndexNow);
@@ -29312,7 +29356,6 @@ const AddCredentialForm = ({
     try {
       const result = await saveCredential({
         integration_id: entry.id,
-        connection_id: editingConnection?.connectionId,
         credentials: trimmed,
         display_name: displayName.trim() || void 0,
         // Video hides the locale select entirely — omit the field so the
@@ -29324,13 +29367,11 @@ const AddCredentialForm = ({
         bound_campaign_ids: boundCampaignIds,
         post_cadence_n: postCadenceN
       });
-      if (!isEdit) {
-        setCredentials(emptyCredentials());
-        setDisplayName("");
-        setNotificationLocale("system");
-        setBoundCampaignIds(null);
-        setPostCadenceN(1);
-      }
+      setCredentials(emptyCredentials());
+      setDisplayName("");
+      setNotificationLocale("system");
+      setBoundCampaignIds(null);
+      setPostCadenceN(1);
       onSuccess?.(result?.connection);
     } catch {
     }
@@ -29387,10 +29428,7 @@ const AddCredentialForm = ({
       /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "h-3 w-3" })
     ));
   };
-  return /* @__PURE__ */ window.wp.element.createElement("form", { onSubmit: handleSubmit, className: "space-y-4" }, renderIndexNowSetup(), fields.map((field, idx) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, isEdit && field.type === "password" && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! rounded-md bg-amber-50 px-2 py-1.5 text-[11px] text-amber-900 dark:bg-amber-900/30 dark:text-amber-200" }, window.wp.i18n.__(
-    "Paste the value again to save changes — we never display saved secrets for security.",
-    "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("form", { onSubmit: handleSubmit, className: "space-y-4" }, renderIndexNowSetup(), fields.map((field, idx) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement(
     ke,
     {
       label: field.label,
@@ -29458,8 +29496,8 @@ const AddCredentialForm = ({
       loading: isSaving,
       disabled: !allFilled || isIndexNow && !indexnow.data
     },
-    isEdit ? /* @__PURE__ */ window.wp.element.createElement(Save, { size: 14 }) : /* @__PURE__ */ window.wp.element.createElement(Plus, { size: 14 }),
-    /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1" }, isEdit ? window.wp.i18n.__("Save changes", "structura") : window.wp.i18n.__("Connect channel", "structura"))
+    /* @__PURE__ */ window.wp.element.createElement(Plus, { size: 14 }),
+    /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1" }, window.wp.i18n.__("Connect channel", "structura"))
   )));
 };
 const DEFAULT_INTEGRATIONS = [
@@ -29772,7 +29810,6 @@ function InstallBody({
         AddCredentialForm,
         {
           entry,
-          editingConnection,
           onSuccess: handleCredentialSuccess,
           onCancel: onClose
         }
@@ -30027,7 +30064,7 @@ const ChannelsConnectionsPage = () => {
   ), !showVideoGate && !isLoading && !isError && (connections?.length ?? 0) > 0 && /* @__PURE__ */ window.wp.element.createElement("ul", { className: "m-0! list-none space-y-3 p-0!" }, connections.map((connection) => {
     const catalogEntry = catalogById.get(connection.integrationId);
     const canEdit = !!catalogEntry && !!connection.connectionId;
-    const isOAuthEdit = catalogEntry?.authType === "oauth2";
+    const opensConfigure = catalogEntry?.authType === "oauth2" || isCredentialEditableIntegration(connection.integrationId);
     return (
       // Key on connectionId (UUID) when present so two Slack webhooks
       // pointing at different channels render as two rows; fall back
@@ -30047,7 +30084,7 @@ const ChannelsConnectionsPage = () => {
             });
           },
           onEdit: canEdit ? (conn) => {
-            if (isOAuthEdit) {
+            if (opensConfigure) {
               setConfiguringConnection(conn);
             } else {
               setEditingState({
@@ -53513,7 +53550,10 @@ function compactVolume(n2) {
 const SeoTargetingSection = ({
   formData,
   onChange,
-  isPaidLicense
+  isPaidLicense,
+  autoSuggestSeed,
+  onPendingChange,
+  pickTopOnSettle = false
 }) => {
   const {
     discoverKeywordsDetached,
@@ -53526,16 +53566,31 @@ const SeoTargetingSection = ({
   const [dataPath, setDataPath] = window.wp.element.useState(null);
   const [ownInput, setOwnInput] = window.wp.element.useState("");
   const [authoritySuggested, setAuthoritySuggested] = window.wp.element.useState([]);
+  const [autoPicked, setAutoPicked] = window.wp.element.useState(false);
+  const lastRunSeedRef = window.wp.element.useRef("");
+  const autoSeedRef = window.wp.element.useRef("");
+  const pickTopOnSettleRef = window.wp.element.useRef(pickTopOnSettle);
+  const identityRef = window.wp.element.useRef(formData.identity);
+  window.wp.element.useLayoutEffect(() => {
+    pickTopOnSettleRef.current = pickTopOnSettle;
+    identityRef.current = formData.identity;
+  });
   const objective = formData.identity.objective.trim();
   const selected = formData.identity.focusKeyphrase ?? "";
   const authorityDomains = formData.authority?.domains ?? [];
-  const setFocus = (kp) => onChange({ identity: { ...formData.identity, focusKeyphrase: kp } });
-  if (!isPaidLicense) return null;
-  const runSuggest = () => {
-    if (!objective) return;
+  const loading = phase === "loading";
+  const setFocus = (kp) => onChange({ identity: { ...identityRef.current, focusKeyphrase: kp } });
+  const choose = (kp) => {
+    setAutoPicked(false);
+    setFocus(kp);
+  };
+  const runSuggest = (seed, autoPick = false) => {
+    if (!seed) return;
+    lastRunSeedRef.current = seed;
     setPhase("loading");
+    onPendingChange?.(true);
     discoverKeywordsDetached({
-      keyphrase: objective,
+      keyphrase: seed,
       language: formData.intelligence.language || "default",
       provider: formData.intelligence.textProvider
     }).then((res) => {
@@ -53547,12 +53602,33 @@ const SeoTargetingSection = ({
       setCandidates(next);
       setDataPath(res?.meta?.path ?? null);
       setPhase(next.length > 0 ? "results" : "empty");
+      const top = next[0]?.keyword;
+      if (!top) return;
+      if (autoPick && seed === autoSeedRef.current) {
+        setFocus(top);
+        setAutoPicked(true);
+      } else if (pickTopOnSettleRef.current && !identityRef.current.focusKeyphrase) {
+        setFocus(top);
+        setAutoPicked(true);
+      }
     }).catch(() => setPhase("error"));
   };
+  window.wp.element.useEffect(() => {
+    const autoSeed = autoSuggestSeed?.trim() ?? "";
+    autoSeedRef.current = autoSeed;
+    if (!isPaidLicense || !autoSeed || autoSeed === lastRunSeedRef.current) return;
+    if (selected || loading) return;
+    runSuggest(autoSeed, true);
+  }, [autoSuggestSeed, loading, isPaidLicense]);
+  window.wp.element.useEffect(() => {
+    if (!loading) return;
+    return () => onPendingChange?.(false);
+  }, [loading]);
+  if (!isPaidLicense) return null;
   const useOwn = () => {
     const v2 = ownInput.trim();
     if (!v2) return;
-    setFocus(v2);
+    choose(v2);
     setOwnInput("");
   };
   const runAuthorityDiscovery = () => {
@@ -53582,26 +53658,46 @@ const SeoTargetingSection = ({
     }
   });
   const serpPreview = candidates.filter((c2) => c2.keyword !== selected).slice(0, 5);
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("label", { className: "mb-2 block text-xs font-bold text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Focus keyphrase", "structura")), selected && /* @__PURE__ */ window.wp.element.createElement("div", { className: "border-brand-500 bg-brand-50 dark:border-brand-500/60 dark:bg-brand-500/10 mb-3 flex items-center gap-3 rounded-xl border-[1.5px] p-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "bg-brand-600 grid h-8 w-8 flex-none place-items-center rounded-lg text-white" }, /* @__PURE__ */ window.wp.element.createElement(Target, { size: 16 })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1 truncate text-sm font-bold text-neutral-900 dark:text-white" }, selected), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("label", { className: "mb-2 block text-xs font-bold text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Focus keyphrase", "structura")), selected && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "border-brand-500 bg-brand-50 dark:border-brand-500/60 dark:bg-brand-500/10 flex items-center gap-3 rounded-xl border-[1.5px] p-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "bg-brand-600 grid h-8 w-8 flex-none place-items-center rounded-lg text-white" }, /* @__PURE__ */ window.wp.element.createElement(Target, { size: 16 })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1 truncate text-sm font-bold text-neutral-900 dark:text-white" }, selected), /* @__PURE__ */ window.wp.element.createElement(
     "button",
     {
       type: "button",
-      onClick: () => setFocus(""),
+      onClick: () => choose(""),
       "aria-label": window.wp.i18n.__("Clear keyphrase", "structura"),
       className: "grid h-6 w-6 flex-none place-items-center rounded-full text-neutral-400 hover:text-neutral-700"
     },
     /* @__PURE__ */ window.wp.element.createElement(X, { size: 15 })
+  )), autoPicked && /* @__PURE__ */ window.wp.element.createElement(
+    "p",
+    {
+      role: "status",
+      className: "mt-1.5! mb-0! text-[11px] leading-snug text-neutral-500 dark:text-neutral-400"
+    },
+    window.wp.i18n.__(
+      "Picked for you: the top-ranked suggestion. Choose another below or clear it.",
+      "structura"
+    )
   )), phase === "idle" && !selected && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center gap-3 rounded-xl border border-dashed border-neutral-200 px-5 py-7 text-center dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "max-w-sm text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Pick one focus keyphrase and every heading, section, and meta field is optimized around it. Suggest pulls ranked candidates with real monthly search volume.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { onClick: runSuggest, disabled: !objective }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Suggest keyphrases", "structura")), !objective && /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-[11px] text-neutral-400" }, window.wp.i18n.__("Describe the post topic above first.", "structura"))), phase === "loading" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center gap-3 py-8" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 24, className: "text-brand-500 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Finding your best keyphrase…", "structura"))), phase === "results" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-xs font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("Pick one — it becomes your focus keyphrase.", "structura"), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(Ue, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(Ue, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", size: "sm", onClick: runSuggest, loading: isDiscoveringKeywords }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Re-suggest", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-2" }, candidates.map((c2) => {
+  )), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { onClick: () => runSuggest(objective), disabled: !objective }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Suggest keyphrases", "structura")), !objective && /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-[11px] text-neutral-400" }, window.wp.i18n.__("Describe the post topic above first.", "structura"))), phase === "loading" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center gap-3 py-8" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 24, className: "text-brand-500 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Finding your best keyphrase…", "structura"))), phase === "results" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-xs font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("Pick one — it becomes your focus keyphrase.", "structura"), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(Ue, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(Ue, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(
+    Rr$1,
+    {
+      variant: "secondary",
+      size: "sm",
+      onClick: () => runSuggest(objective),
+      loading: isDiscoveringKeywords
+    },
+    /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }),
+    window.wp.i18n.__("Re-suggest", "structura")
+  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-2" }, candidates.map((c2) => {
     const on = c2.keyword === selected;
     return /* @__PURE__ */ window.wp.element.createElement(
       "button",
       {
         key: c2.keyword,
         type: "button",
-        onClick: () => setFocus(c2.keyword),
+        onClick: () => choose(c2.keyword),
         className: N(
           "inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors",
           on ? "border-brand-500 bg-brand-50 text-brand-900 dark:border-brand-500/60 dark:bg-brand-500/10 dark:text-brand-100" : "border-neutral-200 text-neutral-700 hover:border-brand-300 dark:border-neutral-700 dark:text-neutral-300"
@@ -53631,7 +53727,7 @@ const SeoTargetingSection = ({
   ))))), phase === "empty" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-dashed border-neutral-200 px-5 py-6 text-center dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement(SearchX, { size: 22, className: "mx-auto mb-2 text-neutral-300 dark:text-neutral-600" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-3 text-xs text-neutral-500" }, window.wp.i18n.__("No live search data for that topic. Enter your own focus keyphrase.", "structura")), /* @__PURE__ */ window.wp.element.createElement(OwnKeyphrase, { value: ownInput, onChange: setOwnInput, onUse: useOwn })), phase === "error" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-red-200 px-5 py-6 text-center dark:border-red-900/40" }, /* @__PURE__ */ window.wp.element.createElement(CloudOff, { size: 22, className: "mx-auto mb-2 text-red-400" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-3 text-xs text-neutral-500" }, window.wp.i18n.__(
     "Couldn't reach the keyword service. The post can still generate — enter a keyphrase manually or retry.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", size: "sm", onClick: runSuggest }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Retry", "structura")), /* @__PURE__ */ window.wp.element.createElement(OwnKeyphrase, { value: ownInput, onChange: setOwnInput, onUse: useOwn }))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "border-t border-neutral-200/70 pt-5 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-1 flex items-center gap-1.5 text-xs font-bold text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Earth, { size: 13 }), window.wp.i18n.__("Authority sources", "structura"), /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-normal text-neutral-400" }, window.wp.i18n.__("· optional", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-3 text-[11px] leading-snug text-neutral-400" }, window.wp.i18n.__(
+  )), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", size: "sm", onClick: () => runSuggest(objective) }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Retry", "structura")), /* @__PURE__ */ window.wp.element.createElement(OwnKeyphrase, { value: ownInput, onChange: setOwnInput, onUse: useOwn }))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "border-t border-neutral-200/70 pt-5 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-1 flex items-center gap-1.5 text-xs font-bold text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Earth, { size: 13 }), window.wp.i18n.__("Authority sources", "structura"), /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-normal text-neutral-400" }, window.wp.i18n.__("· optional", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mb-3 text-[11px] leading-snug text-neutral-400" }, window.wp.i18n.__(
     "Reputable domains the post can cite as outbound links for E-E-A-T. Discover them automatically or add your own — leave empty to let the writer choose.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement(
@@ -53726,6 +53822,7 @@ const MagicSuggestButton = ({
     ), subLabel && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1.5! mb-0! text-[10px] text-neutral-400 dark:text-neutral-500" }, subLabel)), /* @__PURE__ */ window.wp.element.createElement(ProviderPill, { provider: activeProvider, onProviderChange: setProviderOverride })) : /* @__PURE__ */ window.wp.element.createElement(MagicSuggestProgress, { isLoading, variant: "panel" })
   );
 };
+const MIN_TOPIC_LENGTH = 20;
 const POST_STATUS_OPTIONS = [
   { value: "publish", label: window.wp.i18n.__("Publish immediately", "structura") },
   { value: "draft", label: window.wp.i18n.__("Save as draft", "structura") }
@@ -53905,6 +54002,7 @@ const GeneratePostPage = () => {
     const data = await suggest("campaign", { provider, context: [] });
     if (data?.strategy) {
       update("identity", { objective: data.strategy });
+      settleTopic(data.strategy);
     }
   };
   const isManagedAiPlan = isManagedPlan(plan);
@@ -53925,6 +54023,18 @@ const GeneratePostPage = () => {
     () => getCampaignFormDataForLicense({ isPaidLicense, isLicensed })
   );
   const [showAdvanced, setShowAdvanced] = window.wp.element.useState(false);
+  const [settledTopic, setSettledTopic] = window.wp.element.useState("");
+  const settleTopic = (topic) => {
+    const trimmed = topic.trim();
+    if (trimmed.length >= MIN_TOPIC_LENGTH) setSettledTopic(trimmed);
+  };
+  const [keyphraseBusy, setKeyphraseBusy] = window.wp.element.useState(false);
+  const keyphraseBusyRef = window.wp.element.useRef(false);
+  const onKeyphrasePending = (busy) => {
+    keyphraseBusyRef.current = busy;
+    setKeyphraseBusy(busy);
+  };
+  const [submitQueued, setSubmitQueued] = window.wp.element.useState(false);
   const { data: personas, isLoading: loadingPersonas } = useSitePersonasQuery(
     formData.intelligence.personaId
   );
@@ -53983,7 +54093,7 @@ const GeneratePostPage = () => {
   const updateSeoRule = (key, value) => update("intelligence", {
     seoRules: { ...formData.intelligence.seoRules, [key]: value }
   });
-  const isValid = formData.identity.objective.length >= 20;
+  const isValid = formData.identity.objective.length >= MIN_TOPIC_LENGTH;
   const hasApiKey = activeProviders.length > 0;
   const hasNoPersonas = !loadingPersonas && personas.length === 0;
   const selectedTextProviderConnected = isManagedAiPlan || activeProviders.includes(formData.intelligence.textProvider);
@@ -53992,8 +54102,8 @@ const GeneratePostPage = () => {
   const hasWeeklyCap = quota?.cap != null;
   const atWeeklyCap = hasWeeklyCap && (quota?.used ?? 0) >= (quota?.cap ?? 0);
   const wantsAnyImage = formData.structure.featuredImage || formData.structure.bodyImages;
-  const handleGenerate = async () => {
-    if (!isValid || !isEngineReady || hasNoPersonas || atWeeklyCap) return;
+  const canGenerate = isValid && isEngineReady && !hasNoPersonas && !atWeeklyCap;
+  const submit = async () => {
     const researchAttachments = researchFiles.filter((f2) => f2.status === "ready" && f2.attachmentId).map((f2) => ({ id: f2.attachmentId, name: f2.name }));
     try {
       const result = await generatePost({ data: { ...formData, researchAttachments } });
@@ -54006,6 +54116,19 @@ const GeneratePostPage = () => {
     } catch {
     }
   };
+  const handleGenerate = () => {
+    if (!canGenerate) return;
+    if (keyphraseBusyRef.current) {
+      setSubmitQueued(true);
+      return;
+    }
+    void submit();
+  };
+  window.wp.element.useEffect(() => {
+    if (!submitQueued || keyphraseBusyRef.current) return;
+    setSubmitQueued(false);
+    if (canGenerate) void submit();
+  }, [submitQueued, keyphraseBusy]);
   const isBlockLocked = (block) => block.name === "core/heading" && !isLicensed || !!block.isPro && !isPaidLicense;
   const hasSwitchableBlock = CONTENT_BLOCKS.some((b2) => !b2.isRequired && !isBlockLocked(b2));
   const personaOptions = [
@@ -54065,9 +54188,10 @@ const GeneratePostPage = () => {
       ),
       value: formData.identity.objective,
       onChange: (e2) => update("identity", { objective: e2.target.value }),
+      onBlur: (e2) => settleTopic(e2.target.value),
       rows: 4
     }
-  ), formData.identity.objective.length > 0 && formData.identity.objective.length < 20 && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-500" }, window.wp.i18n.__("Please describe your topic in at least 20 characters.", "structura"))), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(
+  ), formData.identity.objective.length > 0 && !isValid && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-500" }, window.wp.i18n.__("Please describe your topic in at least 20 characters.", "structura"))), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(
     Gn,
     {
       files: researchFiles,
@@ -54076,7 +54200,17 @@ const GeneratePostPage = () => {
       labels: RESEARCH_ATTACHMENTS_LABELS,
       disabled: isGenerating
     }
-  ), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("SEO Targeting", "structura") }, /* @__PURE__ */ window.wp.element.createElement(SeoTargetingSection, { formData, onChange: patch, isPaidLicense: true })), /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("AI & Persona", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
+  ), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("SEO Targeting", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
+    SeoTargetingSection,
+    {
+      formData,
+      onChange: patch,
+      isPaidLicense: true,
+      autoSuggestSeed: settledTopic,
+      onPendingChange: onKeyphrasePending,
+      pickTopOnSettle: submitQueued
+    }
+  )), /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("AI & Persona", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
     ProviderToggle,
     {
       textProvider: formData.intelligence.textProvider,
@@ -54326,12 +54460,19 @@ const GeneratePostPage = () => {
   )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-4 text-xs leading-relaxed text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__(
     "Readability, keyphrase placement, SERP analysis, and meta fields are optimised automatically on every post.",
     "structura"
-  ))), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(PlanUpsellCard, { isLicensed: !!isLicensed, plan }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-end gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", onClick: () => navigate(-1) }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  ))), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(PlanUpsellCard, { isLicensed: !!isLicensed, plan }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-end gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
+    "span",
+    {
+      role: "status",
+      className: "mr-auto min-w-0 truncate text-xs text-neutral-600 dark:text-neutral-400"
+    },
+    submitQueued ? window.wp.i18n.__("Finding your best keyphrase…", "structura") : null
+  ), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", onClick: () => navigate(-1) }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     Rr$1,
     {
       onClick: handleGenerate,
-      loading: isGenerating,
-      disabled: !isValid || !isEngineReady || hasNoPersonas || atWeeklyCap,
+      loading: isGenerating || submitQueued,
+      disabled: !canGenerate,
       title: atWeeklyCap ? window.wp.i18n.__(
         "Weekly post limit reached — your allowance resets on Monday.",
         "structura"
