@@ -3,7 +3,7 @@
         'name' => 'structura/core',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '33b88c9cd72272bd8cfe0c157ef714912657c580',
+        'reference' => '44146bab75ccc93737a735d8b787ce47c34a3f91',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'structura/core' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '33b88c9cd72272bd8cfe0c157ef714912657c580',
+            'reference' => '44146bab75ccc93737a735d8b787ce47c34a3f91',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
