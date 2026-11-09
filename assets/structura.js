@@ -22200,6 +22200,9 @@ var QueryClientContext = window.wp.element.createContext(
 );
 var useQueryClient = (queryClient2) => {
   const client = window.wp.element.useContext(QueryClientContext);
+  if (queryClient2) {
+    return queryClient2;
+  }
   if (!client) {
     throw new Error("No QueryClient set, use QueryClientProvider to set one");
   }
@@ -22280,7 +22283,7 @@ var fetchOptimistic = (defaultedOptions, observer, errorResetBoundary) => observ
 function useBaseQuery(options, Observer, queryClient2) {
   const isRestoring = useIsRestoring();
   const errorResetBoundary = useQueryErrorResetBoundary();
-  const client = useQueryClient();
+  const client = useQueryClient(queryClient2);
   const defaultedOptions = client.defaultQueryOptions(options);
   client.getDefaultOptions().queries?._experimental_beforeQuery?.(
     defaultedOptions
@@ -22345,10 +22348,50 @@ function useBaseQuery(options, Observer, queryClient2) {
   return !defaultedOptions.notifyOnChangeProps ? observer.trackResult(result) : result;
 }
 function useQuery(options, queryClient2) {
-  return useBaseQuery(options, QueryObserver);
+  return useBaseQuery(options, QueryObserver, queryClient2);
+}
+function useIsMutating(filters, queryClient2) {
+  const client = useQueryClient(queryClient2);
+  return useMutationState(
+    { filters: { ...filters, status: "pending" } },
+    client
+  ).length;
+}
+function getResult(mutationCache, options) {
+  return mutationCache.findAll(options.filters).map(
+    (mutation) => options.select ? options.select(mutation) : mutation.state
+  );
+}
+function useMutationState(options = {}, queryClient2) {
+  const mutationCache = useQueryClient(queryClient2).getMutationCache();
+  const optionsRef = window.wp.element.useRef(options);
+  const result = window.wp.element.useRef(null);
+  if (result.current === null) {
+    result.current = getResult(mutationCache, options);
+  }
+  window.wp.element.useEffect(() => {
+    optionsRef.current = options;
+  });
+  return window.wp.element.useSyncExternalStore(
+    window.wp.element.useCallback(
+      (onStoreChange) => mutationCache.subscribe(() => {
+        const nextResult = replaceEqualDeep(
+          result.current,
+          getResult(mutationCache, optionsRef.current)
+        );
+        if (result.current !== nextResult) {
+          result.current = nextResult;
+          notifyManager.schedule(onStoreChange);
+        }
+      }),
+      [mutationCache]
+    ),
+    () => result.current,
+    () => result.current
+  );
 }
 function useMutation(options, queryClient2) {
-  const client = useQueryClient();
+  const client = useQueryClient(queryClient2);
   const [observer] = window.wp.element.useState(
     () => new MutationObserver$1(
       client,
@@ -24805,6 +24848,7 @@ function useVisualPresetMutations() {
 }
 const SUGGESTION_PALETTE_MAX = 6;
 const suggestionKey = ["visual-signature-suggestion"];
+const SUGGEST_SIGNATURE_MUTATION_KEY = ["visual-signature-suggest"];
 function readVisualSuggestion(raw) {
   if (!raw || !isSignatureId(raw.pick)) return null;
   const palette = Array.isArray(raw.palette) ? raw.palette.map(normaliseHex).filter((hex) => hex !== null).slice(0, SUGGESTION_PALETTE_MAX) : [];
@@ -24823,6 +24867,7 @@ function suggestionLocale() {
 function useSuggestVisualSignatureMutation() {
   const queryClient2 = useQueryClient();
   return useMutation({
+    mutationKey: SUGGEST_SIGNATURE_MUTATION_KEY,
     mutationFn: async () => {
       const locale = suggestionLocale();
       const response = await window.wp.apiFetch({
@@ -24844,6 +24889,23 @@ function useSuggestVisualSignatureMutation() {
         queryClient2.setQueryData(suggestionKey, null);
       }
     }
+  });
+}
+function waitForSuggestPass(queryClient2, timeoutMs) {
+  const filters = { mutationKey: SUGGEST_SIGNATURE_MUTATION_KEY };
+  if (queryClient2.isMutating(filters) === 0) return Promise.resolve();
+  return new Promise((resolve) => {
+    let stop = () => {
+    };
+    const timer = setTimeout(() => stop(), timeoutMs);
+    const unsubscribe = queryClient2.getMutationCache().subscribe(() => {
+      if (queryClient2.isMutating(filters) === 0) stop();
+    });
+    stop = () => {
+      clearTimeout(timer);
+      unsubscribe();
+      resolve();
+    };
   });
 }
 function useVisualSignatureSuggestion(stored) {
@@ -37782,6 +37844,7 @@ const WizardStep4Visuals = () => {
   const { data: presetsData } = useVisualPresetsQuery();
   const knownSuggestion = useVisualSignatureSuggestion(presetsData?.visualSuggestion);
   const suggestSignature = useSuggestVisualSignatureMutation();
+  const passInFlight = useIsMutating({ mutationKey: SUGGEST_SIGNATURE_MUTATION_KEY }) > 0;
   const [scanning, setScanning] = window.wp.element.useState(false);
   const seededRef = window.wp.element.useRef(false);
   window.wp.element.useEffect(() => {
@@ -37849,9 +37912,10 @@ const WizardStep4Visuals = () => {
       applySuggestion(knownSuggestion);
       return;
     }
+    if (passInFlight) return;
     passStartedRef.current = true;
     suggestSignature.mutateAsync().then((result) => applySuggestion(result)).catch(() => applySuggestion(null));
-  }, [step4, knownSuggestion]);
+  }, [step4, knownSuggestion, passInFlight]);
   const handleRescan = async () => {
     setScanning(true);
     try {
@@ -38231,19 +38295,22 @@ const LockedStepCard = ({
     "structura"
   ))));
 };
+const SUGGEST_PASS_WAIT_MS = 15e3;
 function useFinishWizard() {
+  const queryClient2 = useQueryClient();
   const { data: profile } = usePublicSiteProfile();
   const saveProfile = usePublicSiteProfileMutation();
   const saveAiSettings = useUpdateAiSettings();
   const savePositioning = useSaveWizardPositioningMutation();
   const saveSeoSettings = useUpdateSiteSeoSettingsMutation();
   const { create: createPreset, update: updatePreset } = useVisualPresetMutations();
-  const { data: presetsData } = useVisualPresetsQuery();
+  const presetsQuery = useVisualPresetsQuery();
   const markStepComplete = useSaveWizardStepMutation();
   const dismissOnboarding = useDismissOnboardingMutation();
   return useMutation({
     mutationFn: async () => {
       const { drafts } = useWizardStore.getState();
+      const passSettled = drafts.step4 && !drafts.step4.palette?.length ? waitForSuggestPass(queryClient2, SUGGEST_PASS_WAIT_MS) : Promise.resolve();
       if (drafts.step1 && profile) {
         try {
           await saveProfile.mutateAsync({
@@ -38298,33 +38365,43 @@ function useFinishWizard() {
           console.warn("Wizard finish: SEO settings save failed", e2);
         }
       }
-      if (drafts.step4) {
+      await passSettled;
+      let step4 = useWizardStore.getState().drafts.step4;
+      let presetsData = presetsQuery.data;
+      let storedPalette = [];
+      if (step4 && !step4.palette?.length) {
+        presetsData = (await presetsQuery.refetch()).data ?? presetsData;
+        step4 = useWizardStore.getState().drafts.step4;
+        storedPalette = readVisualSuggestion(presetsData?.visualSuggestion)?.palette ?? [];
+      }
+      if (step4) {
+        const palette = step4.signature && !step4.palette?.length && storedPalette.length > 0 ? storedPalette : step4.palette;
         const content = {
-          global_art_direction: drafts.step4.globalArtDirection,
-          aspect_ratio: drafts.step4.aspectRatio,
-          format: drafts.step4.format,
-          optimize_on_upload: drafts.step4.optimizeOnUpload,
+          global_art_direction: step4.globalArtDirection,
+          aspect_ratio: step4.aspectRatio,
+          format: step4.format,
+          optimize_on_upload: step4.optimizeOnUpload,
           // Persist the rendering medium picked on the medium cards so the
           // preset (and every generated image) matches it.
-          medium: drafts.step4.medium,
+          medium: step4.medium,
           // Video styling (video-visuals handoff §4) — keys are OMITTED
           // (not defaulted) when the draft carries none: the video row
           // only writes them on eligible plans, and a pre-video draft
           // restored from localStorage must never clobber a preset's
           // saved video styling with defaults.
-          ...drafts.step4.videoStyle !== void 0 ? { video_style: drafts.step4.videoStyle } : {},
-          ...drafts.step4.videoArtDirection !== void 0 ? { video_art_direction: drafts.step4.videoArtDirection } : {},
-          ...drafts.step4.captionPlacement !== void 0 ? { caption_placement: drafts.step4.captionPlacement } : {},
-          ...drafts.step4.palette !== void 0 ? { palette: drafts.step4.palette } : {},
+          ...step4.videoStyle !== void 0 ? { video_style: step4.videoStyle } : {},
+          ...step4.videoArtDirection !== void 0 ? { video_art_direction: step4.videoArtDirection } : {},
+          ...step4.captionPlacement !== void 0 ? { caption_placement: step4.captionPlacement } : {},
+          ...palette !== void 0 ? { palette } : {},
           // The picked signature saves even with no prompt text: a curated or
           // custom signature makes the art direction optional (spec §4).
           // `null` (a bound free-prompt preset kept as is) and absent (a
           // draft from before 2026-11-09) leave the stored one alone.
-          ...drafts.step4.signature ? { signature: drafts.step4.signature } : {}
+          ...step4.signature ? { signature: step4.signature } : {}
         };
         const boundId = presetsData?.boundPresetId ?? null;
         const boundPreset = boundId ? presetsData?.presets.find((p2) => p2.presetId === boundId) : void 0;
-        const unchanged = boundPreset !== void 0 && boundPreset.globalArtDirection === content.global_art_direction && boundPreset.aspectRatio === content.aspect_ratio && boundPreset.format === content.format && boundPreset.optimizeOnUpload === content.optimize_on_upload && boundPreset.medium === content.medium && (drafts.step4.signature === void 0 || drafts.step4.signature === null || sameSignature(boundPreset.signature, drafts.step4.signature)) && JSON.stringify(boundPreset.palette ?? []) === JSON.stringify(drafts.step4.palette ?? []);
+        const unchanged = boundPreset !== void 0 && boundPreset.globalArtDirection === content.global_art_direction && boundPreset.aspectRatio === content.aspect_ratio && boundPreset.format === content.format && boundPreset.optimizeOnUpload === content.optimize_on_upload && boundPreset.medium === content.medium && (step4.signature === void 0 || step4.signature === null || sameSignature(boundPreset.signature, step4.signature)) && JSON.stringify(boundPreset.palette ?? []) === JSON.stringify(palette ?? []);
         try {
           if (boundId) {
             if (!unchanged) await updatePreset({ preset_id: boundId, content });

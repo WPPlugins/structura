@@ -4,7 +4,7 @@ Tags: autoblogging, auto-blog, ai-writer, content-automation, seo
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.36.0
+Stable tag: 2.36.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -321,6 +321,14 @@ logs, and settings unless you explicitly turn the toggle on first.
    managed inside wp-admin.
 
 == Changelog ==
+
+= 2.36.1 =
+* Fixed: finishing the setup wizard before the colour scan had returned
+  saved the chosen style without your brand colours. The wizard now waits
+  for the scan and falls back to the stored colours, and images use the
+  site's scanned colours even when a style was saved without them.
+* Fixed: "Re-scan site" refreshes your colours and keeps the recommended
+  style instead of changing it.
 
 = 2.36.0 =
 * New: visual signatures. The Visuals page lets you pick the look every
