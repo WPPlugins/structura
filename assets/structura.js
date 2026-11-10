@@ -25222,7 +25222,7 @@ const SIGNATURES = {
   },
   "ink-and-fill": {
     name: window.wp.i18n.__("Ink and fill", "structura"),
-    description: window.wp.i18n.__("Confident black linework with one flat colour.", "structura")
+    description: window.wp.i18n.__("Confident black linework with one flat color.", "structura")
   },
   "miniature-world": {
     name: window.wp.i18n.__("Miniature world", "structura"),
@@ -25248,7 +25248,7 @@ const OWN_SAVED_DESCRIPTION = {
 };
 const MEDIUM_HELP = {
   photography: window.wp.i18n.__("Real photographs of one subject.", "structura"),
-  illustration: window.wp.i18n.__("Drawn images: line, shape and flat colour.", "structura"),
+  illustration: window.wp.i18n.__("Drawn images: line, shape and flat color.", "structura"),
   "3d_render": window.wp.i18n.__("Rendered objects and figures with real materials and light.", "structura")
 };
 const FIELD_COPY = {
@@ -25256,7 +25256,7 @@ const FIELD_COPY = {
     label: window.wp.i18n.__("Technique", "structura"),
     help: window.wp.i18n.__("Materials, line and light: how the images are made.", "structura"),
     placeholder: window.wp.i18n.__(
-      "For example: soft window light, shallow depth of field, muted colour",
+      "For example: soft window light, shallow depth of field, muted color",
       "structura"
     )
   },
@@ -25271,7 +25271,7 @@ const FIELD_COPY = {
   composition: {
     label: window.wp.i18n.__("Composition", "structura"),
     help: window.wp.i18n.__("Framing, background, angle and empty space.", "structura"),
-    placeholder: window.wp.i18n.__("For example: one object centred on a plain background", "structura")
+    placeholder: window.wp.i18n.__("For example: one object centered on a plain background", "structura")
   },
   avoid: {
     label: window.wp.i18n.__("Avoid", "structura"),
@@ -25284,7 +25284,7 @@ const BUILDER_CHIPS = {
     technique: [
       window.wp.i18n.__("Soft window light", "structura"),
       window.wp.i18n.__("Shallow depth of field", "structura"),
-      window.wp.i18n.__("Muted film colour", "structura"),
+      window.wp.i18n.__("Muted film color", "structura"),
       window.wp.i18n.__("Seamless backdrop", "structura"),
       window.wp.i18n.__("Soft shadows", "structura")
     ],
@@ -25296,7 +25296,7 @@ const BUILDER_CHIPS = {
       window.wp.i18n.__("Outdoor places", "structura")
     ],
     composition: [
-      window.wp.i18n.__("One subject, centred", "structura"),
+      window.wp.i18n.__("One subject, centered", "structura"),
       window.wp.i18n.__("Plain background", "structura"),
       window.wp.i18n.__("Eye level", "structura"),
       window.wp.i18n.__("Lots of empty space", "structura"),
@@ -25313,7 +25313,7 @@ const BUILDER_CHIPS = {
   illustration: {
     technique: [
       window.wp.i18n.__("Black ink linework", "structura"),
-      window.wp.i18n.__("One flat fill colour", "structura"),
+      window.wp.i18n.__("One flat fill color", "structura"),
       window.wp.i18n.__("Visible paper grain", "structura"),
       window.wp.i18n.__("Hand-drawn wobble", "structura"),
       window.wp.i18n.__("No shading", "structura")
@@ -25326,8 +25326,8 @@ const BUILDER_CHIPS = {
       window.wp.i18n.__("Hands holding one object", "structura")
     ],
     composition: [
-      window.wp.i18n.__("One hero object, centred", "structura"),
-      window.wp.i18n.__("Flat colour background", "structura"),
+      window.wp.i18n.__("One hero object, centered", "structura"),
+      window.wp.i18n.__("Flat color background", "structura"),
       window.wp.i18n.__("Seen straight on", "structura"),
       window.wp.i18n.__("Lots of empty space", "structura"),
       window.wp.i18n.__("Seen from above", "structura")
@@ -25356,7 +25356,7 @@ const BUILDER_CHIPS = {
       window.wp.i18n.__("Stacked blocks", "structura")
     ],
     composition: [
-      window.wp.i18n.__("One hero object, centred", "structura"),
+      window.wp.i18n.__("One hero object, centered", "structura"),
       window.wp.i18n.__("Seamless background", "structura"),
       window.wp.i18n.__("Eye level", "structura"),
       window.wp.i18n.__("Lots of empty space", "structura"),
@@ -25792,7 +25792,7 @@ function SwatchEditor({
     "input",
     {
       type: "color",
-      "aria-label": window.wp.i18n.__("Pick a colour", "structura"),
+      "aria-label": window.wp.i18n.__("Pick a color", "structura"),
       value: hex.toLowerCase(),
       onChange: (event) => {
         const next = normaliseHexInput(event.target.value);
@@ -25812,7 +25812,7 @@ function SwatchEditor({
       autoFocus: true,
       spellCheck: false,
       inputClassName: "font-mono",
-      error: invalid ? window.wp.i18n.__("Use a hex colour like #2F6B4F.", "structura") : void 0,
+      error: invalid ? window.wp.i18n.__("Use a hex color like #2F6B4F.", "structura") : void 0,
       onChange: (event) => {
         setText(event.target.value);
         const next = normaliseHexInput(event.target.value);
@@ -25884,21 +25884,21 @@ function BrandPaletteField({
     },
     window.wp.i18n.__("Brand palette", "structura")
   ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Your colours are applied to the style you pick, in images and videos.",
+    "Your colors are applied to the style you pick, in images and videos.",
     "structura"
-  ))), palette.length > 0 && !scanning && /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "transparent", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { "aria-hidden": "true" }), window.wp.i18n.__("Re-scan site", "structura"))), scanning ? /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "flex flex-wrap items-center gap-3" }, Array.from({ length: 5 }, (_2, i2) => /* @__PURE__ */ window.wp.element.createElement(Te, { key: i2, className: "size-14 rounded-xl" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-2 text-[13px] text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Ge, { size: "sm" }), window.wp.i18n.__("Reading your homepage for colours…", "structura"))) : palette.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3 rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-4 dark:border-neutral-600 dark:bg-neutral-900/50" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), palette.length > 0 && !scanning && /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "transparent", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { "aria-hidden": "true" }), window.wp.i18n.__("Re-scan site", "structura"))), scanning ? /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "flex flex-wrap items-center gap-3" }, Array.from({ length: 5 }, (_2, i2) => /* @__PURE__ */ window.wp.element.createElement(Te, { key: i2, className: "size-14 rounded-xl" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-2 text-[13px] text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Ge, { size: "sm" }), window.wp.i18n.__("Reading your homepage for colors…", "structura"))) : palette.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3 rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-4 dark:border-neutral-600 dark:bg-neutral-900/50" }, /* @__PURE__ */ window.wp.element.createElement(
     Vn,
     {
       colors: Object.values(NEUTRAL_PALETTE),
       size: 24,
-      label: window.wp.i18n.__("No brand colours yet.", "structura"),
+      label: window.wp.i18n.__("No brand colors yet.", "structura"),
       "aria-hidden": "true",
       className: "opacity-50"
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[13px] leading-relaxed text-neutral-700 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement("strong", { className: "font-semibold text-neutral-900 dark:text-white" }, window.wp.i18n.__("No brand colours yet.", "structura")), " ", window.wp.i18n.__("Until you add some, images use the neutral set above.", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(ScanSearch, { "aria-hidden": "true" }), window.wp.i18n.__("Scan my site", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "link", size: "sm", onClick: add }, window.wp.i18n.__("Add a colour", "structura")))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[13px] leading-relaxed text-neutral-700 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement("strong", { className: "font-semibold text-neutral-900 dark:text-white" }, window.wp.i18n.__("No brand colors yet.", "structura")), " ", window.wp.i18n.__("Until you add some, images use the neutral set above.", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(ScanSearch, { "aria-hidden": "true" }), window.wp.i18n.__("Scan my site", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "link", size: "sm", onClick: add }, window.wp.i18n.__("Add a color", "structura")))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
     "ul",
     {
-      "aria-label": window.wp.i18n.__("Brand colours", "structura"),
+      "aria-label": window.wp.i18n.__("Brand colors", "structura"),
       className: "m-0! flex list-none flex-wrap gap-3 p-0!"
     },
     palette.map((hex, index2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: `${hex}-${index2}`, className: "m-0! flex w-16 flex-col items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(i0, null, /* @__PURE__ */ window.wp.element.createElement(
@@ -25909,11 +25909,11 @@ function BrandPaletteField({
         },
         "aria-label": index2 === 0 ? window.wp.i18n.sprintf(
           /* translators: %s: a hex colour such as #2F6B4F */
-          window.wp.i18n.__("Edit colour %s, accent", "structura"),
+          window.wp.i18n.__("Edit color %s, accent", "structura"),
           hex
         ) : window.wp.i18n.sprintf(
           /* translators: %s: a hex colour such as #2F6B4F */
-          window.wp.i18n.__("Edit colour %s", "structura"),
+          window.wp.i18n.__("Edit color %s", "structura"),
           hex
         ),
         className: `focus-visible:outline-brand-500 size-14 cursor-pointer rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 ${SWATCH_RING}`,
@@ -25934,7 +25934,7 @@ function BrandPaletteField({
       "button",
       {
         type: "button",
-        "aria-label": window.wp.i18n.__("Add a colour", "structura"),
+        "aria-label": window.wp.i18n.__("Add a color", "structura"),
         disabled: full,
         onClick: add,
         className: "hover:border-brand-400 hover:text-brand-600 focus-visible:outline-brand-500 flex size-14 cursor-pointer items-center justify-center rounded-xl border-[1.5px] border-dashed border-neutral-300 bg-transparent text-neutral-500 focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-50 dark:border-neutral-600 dark:text-neutral-400"
@@ -25948,21 +25948,21 @@ function BrandPaletteField({
       },
       window.wp.i18n.__("Add", "structura")
     ))
-  ), full && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Up to six colours. Remove one to add another.", "structura"))));
+  ), full && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Up to six colors. Remove one to add another.", "structura"))));
 }
 function BrandPaletteSummary({ palette, scanning, onScan }) {
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Your colours", "structura")), scanning ? /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Your colors", "structura")), scanning ? /* @__PURE__ */ window.wp.element.createElement(
     "span",
     {
       role: "status",
       className: "inline-flex items-center gap-2 text-[13px] text-neutral-600 dark:text-neutral-400"
     },
     /* @__PURE__ */ window.wp.element.createElement(Ge, { size: "sm" }),
-    window.wp.i18n.__("Reading your homepage for colours…", "structura")
+    window.wp.i18n.__("Reading your homepage for colors…", "structura")
   ) : /* @__PURE__ */ window.wp.element.createElement(
     "ul",
     {
-      "aria-label": window.wp.i18n.__("Brand colours", "structura"),
+      "aria-label": window.wp.i18n.__("Brand colors", "structura"),
       className: "m-0! flex list-none flex-wrap gap-1.5 p-0!"
     },
     palette.map((hex, index2) => /* @__PURE__ */ window.wp.element.createElement(
@@ -25982,7 +25982,7 @@ function BrandPaletteSummary({ palette, scanning, onScan }) {
       /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] text-neutral-700 dark:text-neutral-300" }, hex)
     ))
   ), !scanning && /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "transparent", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { "aria-hidden": "true" }), window.wp.i18n.__("Re-scan", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Your colours are applied to the style you pick, in images and videos. Edit them later on the Visuals page.",
+    "Your colors are applied to the style you pick, in images and videos. Edit them later on the Visuals page.",
     "structura"
   )));
 }
@@ -26023,7 +26023,7 @@ function SignaturePreview({
   };
   const rendering = status === "rendering";
   const cost = /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-medium opacity-80" }, window.wp.i18n.__("· 1 image", "structura"));
-  const runLabel = rendering ? window.wp.i18n.__("Rendering", "structura") : status === "failed" ? window.wp.i18n.__("Try again", "structura") : result ? window.wp.i18n.__("Preview again", "structura") : window.wp.i18n.__("Preview with my colours", "structura");
+  const runLabel = rendering ? window.wp.i18n.__("Rendering", "structura") : status === "failed" ? window.wp.i18n.__("Try again", "structura") : result ? window.wp.i18n.__("Preview again", "structura") : window.wp.i18n.__("Preview with my colors", "structura");
   return /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": headingId, className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
     "h3",
     {
@@ -26032,7 +26032,7 @@ function SignaturePreview({
     },
     window.wp.i18n.__("Preview", "structura")
   ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "See one sample image in this style with your colours before you save. Each preview counts as one image.",
+    "See one sample image in this style with your colors before you save. Each preview counts as one image.",
     "structura"
   ))), (status !== "idle" || result) && /* @__PURE__ */ window.wp.element.createElement("figure", { className: "m-0! flex max-w-[560px] flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "relative aspect-video overflow-hidden rounded-xl bg-neutral-50 ring-1 ring-neutral-200 ring-inset dark:bg-neutral-800/50 dark:ring-neutral-700" }, rendering ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "absolute inset-0 flex flex-col items-center justify-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
     Image,
@@ -26073,7 +26073,7 @@ function SignaturePreview({
       }
     ),
     /* @__PURE__ */ window.wp.element.createElement("span", null, error)
-  ), locked ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", disabled: true }, /* @__PURE__ */ window.wp.element.createElement(Lock, { "aria-hidden": "true" }), window.wp.i18n.__("Preview with my colours", "structura")), /* @__PURE__ */ window.wp.element.createElement(Le, { intent: "default", variant: "outline", size: "xs" }, window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  ), locked ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr$1, { variant: "secondary", disabled: true }, /* @__PURE__ */ window.wp.element.createElement(Lock, { "aria-hidden": "true" }), window.wp.i18n.__("Preview with my colors", "structura")), /* @__PURE__ */ window.wp.element.createElement(Le, { intent: "default", variant: "outline", size: "xs" }, window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: upgradeHref2,
@@ -26396,7 +26396,7 @@ const VisualsPage = () => {
         updateDraft({ palette: result.palette });
       } else {
         Pl.error(
-          window.wp.i18n.__("Couldn’t read your site’s colours right now. Try again in a moment.", "structura")
+          window.wp.i18n.__("Couldn’t read your site’s colors right now. Try again in a moment.", "structura")
         );
       }
     } catch (err) {
@@ -26532,7 +26532,7 @@ const VisualsPage = () => {
     },
     window.wp.i18n.__("Signature", "structura")
   ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Pick the look every image on this site shares. Examples are shown in neutral colours.",
+    "Pick the look every image on this site shares. Examples are shown in neutral colors.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(
     SignaturePicker,
@@ -30331,7 +30331,7 @@ const CampaignBindingsPicker = ({
     "This channel fires for every campaign on this site. Switch to “Selected only” to scope it to specific campaigns.",
     "structura"
   )) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Only publishes from the ticked campaigns will trigger this channel. Leaving all boxes empty silences the channel entirely.",
+    "Only publishes from the checked campaigns will trigger this channel. Leaving all boxes empty silences the channel entirely.",
     "structura"
   )), isLoading && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Loading campaigns…", "structura")), error && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] text-red-600 dark:text-red-400" }, window.wp.i18n.__(
     "Couldn’t load campaigns — try again in a moment.",
@@ -35800,7 +35800,7 @@ const RunStatusBadge = ({ status }) => {
       Icon: TriangleAlert
     },
     cancelled: {
-      label: window.wp.i18n.__("Cancelled", "structura"),
+      label: window.wp.i18n.__("Canceled", "structura"),
       intent: "default",
       Icon: Minus
     },
@@ -36138,7 +36138,7 @@ const RecentSinglePostRuns = () => {
           className: "flex items-center justify-between gap-4 px-6 py-3"
         },
         /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(StatusIcon, { status: run.status })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! truncate text-sm font-medium text-neutral-900 dark:text-neutral-100" }, title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0.5! mb-0! text-[11px] text-neutral-500 dark:text-neutral-400" }, relativeTime(run.startedAt), run.headline && isInFlight ? ` • ${run.headline}` : ""))),
-        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, run.status === "succeeded" || run.status === "succeeded_with_warnings" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "success" }, window.wp.i18n.__("Done", "structura")) : run.status === "failed" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "destructive" }, window.wp.i18n.__("Failed", "structura")) : run.status === "cancelled" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "secondary" }, window.wp.i18n.__("Cancelled", "structura")) : /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "info" }, window.wp.i18n.__("Running", "structura")), run.resultPostUrl && (run.status === "succeeded" || run.status === "succeeded_with_warnings") && /* @__PURE__ */ window.wp.element.createElement(
+        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, run.status === "succeeded" || run.status === "succeeded_with_warnings" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "success" }, window.wp.i18n.__("Done", "structura")) : run.status === "failed" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "destructive" }, window.wp.i18n.__("Failed", "structura")) : run.status === "cancelled" ? /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "secondary" }, window.wp.i18n.__("Canceled", "structura")) : /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "info" }, window.wp.i18n.__("Running", "structura")), run.resultPostUrl && (run.status === "succeeded" || run.status === "succeeded_with_warnings") && /* @__PURE__ */ window.wp.element.createElement(
           "a",
           {
             href: run.resultPostUrl,
@@ -37811,13 +37811,13 @@ function PickSentence({
   )) : /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm leading-relaxed text-neutral-900 dark:text-white" }, locked ? boldSentence(
     /* translators: 1: site name, 2: the recommended style, 3: the style used until then. Keep the <b> tags around 2 and 3. */
     window.wp.i18n.__(
-      "Our pick for %1$s is <b>%2$s</b>, which comes with paid plans. Until then, your images use <b>%3$s</b> in your colours",
+      "Our pick for %1$s is <b>%2$s</b>, which comes with paid plans. Until then, your images use <b>%3$s</b> in your colors",
       "structura"
     ),
     [siteName, signatureName(suggestion.pick), signatureName(HOUSE_SIGNATURE_ID)]
   ) : boldSentence(
     /* translators: 1: site name, 2: the recommended style. Keep the <b> tags around 2. */
-    window.wp.i18n.__("Our pick for %1$s is <b>%2$s</b>, in your colours", "structura"),
+    window.wp.i18n.__("Our pick for %1$s is <b>%2$s</b>, in your colors", "structura"),
     [siteName, signatureName(suggestion.pick)]
   ), palette.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
     Vn,
@@ -37825,7 +37825,7 @@ function PickSentence({
       colors: palette,
       size: 16,
       max: 6,
-      label: window.wp.i18n.__("Brand colours", "structura"),
+      label: window.wp.i18n.__("Brand colors", "structura"),
       className: "ml-1.5 inline-flex align-middle"
     }
   )), suggestion.reason && /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-rec-ink m-0! text-[13px] leading-relaxed" }, suggestion.reason))));
@@ -49292,7 +49292,7 @@ const SettingsLive = () => {
     {
       label: window.wp.i18n.__("Monthly digest email", "structura"),
       description: window.wp.i18n.__(
-        "Once-a-month email summarising new keyword opportunities Structura found for your site. Off by default.",
+        "Once-a-month email summarizing new keyword opportunities Structura found for your site. Off by default.",
         "structura"
       ),
       checked: digestOn,
@@ -54263,7 +54263,7 @@ const RunStatusChip = ({ status }) => {
     case "failed":
       return /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "destructive", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(X, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Stopped", "structura"));
     case "cancelled":
-      return /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "default", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Minus, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Cancelled", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "default", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Minus, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Canceled", "structura"));
     case "running":
       return /* @__PURE__ */ window.wp.element.createElement(Le, { variant: "solid", intent: "info", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 11, className: "mr-1 animate-spin", "aria-hidden": true }), window.wp.i18n.__("Running", "structura"));
     case "awaiting_pull":
@@ -54859,7 +54859,7 @@ const getDialogContent = (type) => {
       return {
         title: window.wp.i18n.__("Delete Campaign?", "structura"),
         description: window.wp.i18n.__(
-          "This action cannot be undone. All scheduled jobs will be cancelled.",
+          "This action cannot be undone. All scheduled jobs will be canceled.",
           "structura"
         ),
         variant: "danger",
@@ -54899,7 +54899,7 @@ const getDialogContent = (type) => {
       return {
         title: window.wp.i18n.__("Stop this run?", "structura"),
         description: window.wp.i18n.__(
-          "The current generation will be cancelled. Any work in progress will be discarded.",
+          "The current generation will be canceled. Any work in progress will be discarded.",
           "structura"
         ),
         variant: "danger",
@@ -56216,7 +56216,7 @@ const GeneratePostPage = () => {
       onChange: (v2) => updateSeoRule("entity_coverage", v2)
     }
   )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-4 text-xs leading-relaxed text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__(
-    "Readability, keyphrase placement, SERP analysis, and meta fields are optimised automatically on every post.",
+    "Readability, keyphrase placement, SERP analysis, and meta fields are optimized automatically on every post.",
     "structura"
   ))), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(PlanUpsellCard, { isLicensed: !!isLicensed, plan }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-end gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
     "span",
