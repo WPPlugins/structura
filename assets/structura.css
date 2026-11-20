@@ -1587,6 +1587,10 @@
     height: 42px !important;
   }
 
+  .h-0 {
+    height: calc(var(--spacing) * 0);
+  }
+
   .h-0\.5 {
     height: calc(var(--spacing) * .5);
   }
@@ -2109,10 +2113,6 @@
 
   .max-w-\[62ch\] {
     max-width: 62ch;
-  }
-
-  .max-w-\[80px\] {
-    max-width: 80px;
   }
 
   .max-w-\[240px\] {
@@ -8258,6 +8258,10 @@
       width: 100%;
     }
 
+    .max-sm\:w-max {
+      width: max-content;
+    }
+
     .max-sm\:max-w-none {
       max-width: none;
     }
@@ -8266,8 +8270,16 @@
       min-width: calc(var(--spacing) * 0);
     }
 
+    .max-sm\:min-w-full {
+      min-width: 100%;
+    }
+
     .max-sm\:flex-1 {
       flex: 1;
+    }
+
+    .max-sm\:shrink-0 {
+      flex-shrink: 0;
     }
 
     .max-sm\:flex-col {
@@ -8373,6 +8385,10 @@
       width: auto;
     }
 
+    .sm\:max-w-\[80px\] {
+      max-width: 80px;
+    }
+
     .sm\:min-w-\[72px\] {
       min-width: 72px;
     }
@@ -8450,6 +8466,10 @@
       gap: calc(var(--spacing) * 10);
     }
 
+    .sm\:overflow-visible {
+      overflow: visible;
+    }
+
     .sm\:border-0 {
       border-style: var(--tw-border-style);
       border-width: 0;
@@ -8474,6 +8494,18 @@
 
     .sm\:p-10 {
       padding: calc(var(--spacing) * 10);
+    }
+
+    .sm\:px-0 {
+      padding-inline: calc(var(--spacing) * 0);
+    }
+
+    .sm\:px-2 {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+
+    .sm\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
     }
 
     .sm\:px-6 {
@@ -8505,6 +8537,14 @@
     .sm\:text-sm {
       font-size: var(--text-sm);
       line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+
+    .sm\:text-\[11px\] {
+      font-size: 11px;
+    }
+
+    .sm\:whitespace-normal {
+      white-space: normal;
     }
   }
 
@@ -12386,6 +12426,29 @@
 
   .\[\&_a\:not\(\.button\)\:visited\]\:text-current\! a:not(.button):visited {
     color: currentColor !important;
+  }
+
+  .\[\&_h3\]\:text-xl\! h3 {
+    font-size: var(--text-xl) !important;
+    line-height: var(--tw-leading, var(--text-xl--line-height)) !important;
+  }
+
+  .\[\&_h3\]\:leading-snug h3 {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+  }
+
+  .\[\&_h3\]\:font-bold\! h3 {
+    --tw-font-weight: var(--font-weight-bold) !important;
+    font-weight: var(--font-weight-bold) !important;
+  }
+
+  .\[\&_h3\]\:text-neutral-900\! h3 {
+    color: var(--color-neutral-900) !important;
+  }
+
+  .dark\:\[\&_h3\]\:text-white\!:where(.dark, .dark *) h3 {
+    color: var(--color-white) !important;
   }
 
   .\[\&_p\]\:m-0\! p {
