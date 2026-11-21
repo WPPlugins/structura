@@ -4070,7 +4070,7 @@ function U(n2, l2) {
   return b2 && ("onClick" in c2 && (delete c2.htmlFor, delete c2.onClick), "onClick" in i2 && delete i2.onClick), K$1()({ ourProps: c2, theirProps: i2, slot: f2, defaultTag: p2 ? G$2 : "div", name: e2.name || "Label" });
 }
 let j$5 = Y(U), Z = Object.assign(j$5, {});
-let de$4 = "span";
+let de$3 = "span";
 function pe$1(u2, b2) {
   let f2 = _global_window_wp_element_useId(), y2 = u$d(), T3 = a$f(), { id: h4 = y2 || `headlessui-checkbox-${f2}`, disabled: o4 = T3 || false, autoFocus: i2 = false, checked: C2, defaultChecked: k2, onChange: x2, name: d2, value: g2, form: E2, indeterminate: l2 = false, tabIndex: v2 = 0, ...P2 } = u2, r2 = l$6(k2), [a3, t2] = b$3(C2, x2, r2 != null ? r2 : false), D2 = N$2(), R2 = w$6(), A2 = p$9(), [F2, p2] = window.wp.element.useState(false), c2 = o$6(() => {
     p2(true), t2 == null || t2(!a3), A2.nextFrame(() => {
@@ -4084,7 +4084,7 @@ function pe$1(u2, b2) {
   }), H2 = o$6((e2) => e2.preventDefault()), { isFocusVisible: B2, focusProps: I2 } = $0c4a58759813079a$export$4e328f61c538687f({ autoFocus: i2 }), { isHovered: L2, hoverProps: M2 } = $e969f22b6713ca4a$export$ae780daf29e6d456({ isDisabled: o4 }), { pressed: U2, pressProps: O2 } = w$7({ disabled: o4 }), S2 = V$2({ ref: b2, id: h4, role: "checkbox", "aria-checked": l2 ? "mixed" : a3 ? "true" : "false", "aria-labelledby": D2, "aria-describedby": R2, "aria-disabled": o4 ? true : void 0, indeterminate: l2 ? "true" : void 0, tabIndex: o4 ? void 0 : v2, onKeyUp: o4 ? void 0 : _2, onKeyPress: o4 ? void 0 : H2, onClick: o4 ? void 0 : K2 }, I2, M2, O2), X2 = n$5({ checked: a3, disabled: o4, hover: L2, focus: B2, active: U2, indeterminate: l2, changing: F2, autofocus: i2 }), G2 = window.wp.element.useCallback(() => {
     if (r2 !== void 0) return t2 == null ? void 0 : t2(r2);
   }, [t2, r2]), W2 = K$1();
-  return window.wp.element.createElement(window.wp.element.Fragment, null, d2 != null && window.wp.element.createElement(j$6, { disabled: o4, data: { [d2]: g2 || "on" }, overrides: { type: "checkbox", checked: a3 }, form: E2, onReset: G2 }), W2({ ourProps: S2, theirProps: P2, slot: X2, defaultTag: de$4, name: "Checkbox" }));
+  return window.wp.element.createElement(window.wp.element.Fragment, null, d2 != null && window.wp.element.createElement(j$6, { disabled: o4, data: { [d2]: g2 || "on" }, overrides: { type: "checkbox", checked: a3 }, form: E2, onReset: G2 }), W2({ ourProps: S2, theirProps: P2, slot: X2, defaultTag: de$3, name: "Checkbox" }));
 }
 let Ke$3 = Y(pe$1);
 let e$2 = window.wp.element.createContext(() => {
@@ -6923,7 +6923,7 @@ let y$3 = window.wp.element.createContext({ styles: void 0, setReference: () => 
 y$3.displayName = "FloatingContext";
 let $$1 = window.wp.element.createContext(null);
 $$1.displayName = "PlacementContext";
-function ye(e2) {
+function ye$1(e2) {
   return window.wp.element.useMemo(() => e2 ? typeof e2 == "string" ? { to: e2 } : e2 : null, [e2]);
 }
 function Fe$4() {
@@ -6936,7 +6936,7 @@ function Te$1() {
   let { getFloatingProps: e2, slot: t2 } = window.wp.element.useContext(y$3);
   return window.wp.element.useCallback((...n2) => Object.assign({}, e2(...n2), { "data-anchor": t2.anchor }), [e2, t2]);
 }
-function Re$3(e2 = null) {
+function Re$2(e2 = null) {
   e2 === false && (e2 = null), typeof e2 == "string" && (e2 = { to: e2 });
   let t2 = window.wp.element.useContext($$1), n2 = window.wp.element.useMemo(() => e2, [JSON.stringify(e2, (l2, o4) => {
     var u2;
@@ -6949,7 +6949,7 @@ function Re$3(e2 = null) {
   return window.wp.element.useMemo(() => [r2.setFloating, e2 ? r2.styles : {}], [r2.setFloating, e2, r2.styles]);
 }
 let D$3 = 4;
-function Ae$3({ children: e2, enabled: t2 = true }) {
+function Ae$4({ children: e2, enabled: t2 = true }) {
   let [n2, r2] = window.wp.element.useState(null), [l2, o4] = window.wp.element.useState(0), u2 = window.wp.element.useRef(null), [f2, s2] = window.wp.element.useState(null);
   ce$1(f2);
   let i2 = t2 && n2 !== null && f2 !== null, { to: F2 = "bottom", gap: E2 = 0, offset: A2 = 0, padding: c2 = 0, inner: h4 } = ge$2(n2, f2), [a3, p2 = "center"] = F2.split(" ");
@@ -7384,7 +7384,7 @@ function I$1(o4, t2) {
 }
 function ue$1(e2) {
   var t2;
-  return !!(e2.enter || e2.enterFrom || e2.enterTo || e2.leave || e2.leaveFrom || e2.leaveTo) || !b$4((t2 = e2.as) != null ? t2 : de$3) || window.wp.element.Children.count(e2.children) === 1;
+  return !!(e2.enter || e2.enterFrom || e2.enterTo || e2.leave || e2.leaveFrom || e2.leaveTo) || !b$4((t2 = e2.as) != null ? t2 : de$2) || window.wp.element.Children.count(e2.children) === 1;
 }
 let V = window.wp.element.createContext(null);
 V.displayName = "TransitionContext";
@@ -7394,7 +7394,7 @@ function He$3() {
   if (e2 === null) throw new Error("A <Transition.Child /> is used but it is missing a parent <Transition /> or <Transition.Root />.");
   return e2;
 }
-function Ae$2() {
+function Ae$3() {
   let e2 = window.wp.element.useContext(w$1);
   if (e2 === null) throw new Error("A <Transition.Child /> is used but it is missing a parent <Transition /> or <Transition.Root />.");
   return e2;
@@ -7432,10 +7432,10 @@ function Te(e2, t2) {
   });
   return window.wp.element.useMemo(() => ({ children: l2, register: y2, unregister: d2, onStart: g2, onStop: v2, wait: p2, chains: h4 }), [y2, d2, l2, g2, v2, h4, p2]);
 }
-let de$3 = window.wp.element.Fragment, fe = A$2.RenderStrategy;
+let de$2 = window.wp.element.Fragment, fe = A$2.RenderStrategy;
 function Fe$3(e2, t2) {
   var ee2, te2;
-  let { transition: n2 = true, beforeEnter: l2, afterEnter: S2, beforeLeave: R2, afterLeave: d2, enter: y2, enterFrom: C2, enterTo: p2, entered: h4, leave: g2, leaveFrom: v2, leaveTo: o4, ...i2 } = e2, [a3, s2] = window.wp.element.useState(null), r2 = window.wp.element.useRef(null), f2 = ue$1(e2), U2 = y$6(...f2 ? [r2, t2, s2] : t2 === null ? [] : [t2]), H2 = (ee2 = i2.unmount) == null || ee2 ? C$8.Unmount : C$8.Hidden, { show: u2, appear: z2, initial: K2 } = He$3(), [m3, j2] = window.wp.element.useState(u2 ? "visible" : "hidden"), Q2 = Ae$2(), { register: A2, unregister: F2 } = Q2;
+  let { transition: n2 = true, beforeEnter: l2, afterEnter: S2, beforeLeave: R2, afterLeave: d2, enter: y2, enterFrom: C2, enterTo: p2, entered: h4, leave: g2, leaveFrom: v2, leaveTo: o4, ...i2 } = e2, [a3, s2] = window.wp.element.useState(null), r2 = window.wp.element.useRef(null), f2 = ue$1(e2), U2 = y$6(...f2 ? [r2, t2, s2] : t2 === null ? [] : [t2]), H2 = (ee2 = i2.unmount) == null || ee2 ? C$8.Unmount : C$8.Hidden, { show: u2, appear: z2, initial: K2 } = He$3(), [m3, j2] = window.wp.element.useState(u2 ? "visible" : "hidden"), Q2 = Ae$3(), { register: A2, unregister: F2 } = Q2;
   n$6(() => A2(r2), [A2, r2]), n$6(() => {
     if (H2 === C$8.Hidden && r2.current) {
       if (u2 && m3 !== "visible") {
@@ -7469,9 +7469,9 @@ function Fe$3(e2, t2) {
   let pe2 = /* @__PURE__ */ (() => !(!n2 || !f2 || !G2 || ce2))(), [, T3] = N$1(pe2, a3, u2, { start: Z2, end: $2 }), Ce2 = m$4({ ref: U2, className: ((te2 = t$4(i2.className, Y2 && y2, Y2 && C2, T3.enter && y2, T3.enter && T3.closed && C2, T3.enter && !T3.closed && p2, T3.leave && g2, T3.leave && !T3.closed && v2, T3.leave && T3.closed && o4, !T3.transition && u2 && h4)) == null ? void 0 : te2.trim()) || void 0, ...x$4(T3) }), N2 = 0;
   m3 === "visible" && (N2 |= i$1.Open), m3 === "hidden" && (N2 |= i$1.Closed), u2 && m3 === "hidden" && (N2 |= i$1.Opening), !u2 && m3 === "visible" && (N2 |= i$1.Closing);
   let he2 = K$1();
-  return window.wp.element.createElement(w$1.Provider, { value: I2 }, window.wp.element.createElement(c$6, { value: N2 }, he2({ ourProps: Ce2, theirProps: i2, defaultTag: de$3, features: fe, visible: m3 === "visible", name: "Transition.Child" })));
+  return window.wp.element.createElement(w$1.Provider, { value: I2 }, window.wp.element.createElement(c$6, { value: N2 }, he2({ ourProps: Ce2, theirProps: i2, defaultTag: de$2, features: fe, visible: m3 === "visible", name: "Transition.Child" })));
 }
-function Ie$2(e2, t2) {
+function Ie$1(e2, t2) {
   let { show: n2, appear: l2 = false, unmount: S2 = true, ...R2 } = e2, d2 = window.wp.element.useRef(null), y2 = ue$1(e2), C2 = y$6(...y2 ? [d2, t2] : t2 === null ? [] : [t2]);
   l$2();
   let p2 = u$4();
@@ -7499,9 +7499,9 @@ function Le$1(e2, t2) {
   let n2 = window.wp.element.useContext(V) !== null, l2 = u$4() !== null;
   return window.wp.element.createElement(window.wp.element.Fragment, null, !n2 && l2 ? window.wp.element.createElement(X$3, { ref: t2, ...e2 }) : window.wp.element.createElement(me$1, { ref: t2, ...e2 }));
 }
-let X$3 = Y(Ie$2), me$1 = Y(Fe$3), Oe$2 = Y(Le$1), Ke$2 = Object.assign(X$3, { Child: Oe$2, Root: X$3 });
-var we$1 = ((o4) => (o4[o4.Open = 0] = "Open", o4[o4.Closed = 1] = "Closed", o4))(we$1 || {}), Be$2 = ((t2) => (t2[t2.SetTitleId = 0] = "SetTitleId", t2))(Be$2 || {});
-let Ue$2 = { [0](e2, t2) {
+let X$3 = Y(Ie$1), me$1 = Y(Fe$3), Oe$2 = Y(Le$1), Ke$2 = Object.assign(X$3, { Child: Oe$2, Root: X$3 });
+var we$1 = ((o4) => (o4[o4.Open = 0] = "Open", o4[o4.Closed = 1] = "Closed", o4))(we$1 || {}), Be$1 = ((t2) => (t2[t2.SetTitleId = 0] = "SetTitleId", t2))(Be$1 || {});
+let Ue$1 = { [0](e2, t2) {
   return e2.titleId === t2.id ? e2 : { ...e2, titleId: t2.id };
 } }, w = window.wp.element.createContext(null);
 w.displayName = "DialogContext";
@@ -7514,7 +7514,7 @@ function O(e2) {
   return t2;
 }
 function He$2(e2, t2) {
-  return u$e(t2.type, Ue$2, e2, t2);
+  return u$e(t2.type, Ue$1, e2, t2);
 }
 let z = Y(function(t2, o4) {
   let a3 = _global_window_wp_element_useId(), { id: n2 = `headlessui-dialog-${a3}`, open: i2, onClose: p2, initialFocus: d2, role: s2 = "dialog", autoFocus: f2 = true, __demoMode: u2 = false, unmount: y2 = false, ...S2 } = t2, R2 = window.wp.element.useRef(false);
@@ -7544,11 +7544,11 @@ let z = Y(function(t2, o4) {
   }), a$4(H2, F2 == null ? void 0 : F2.defaultView, (r2) => {
     r2.preventDefault(), r2.stopPropagation(), document.activeElement && "blur" in document.activeElement && typeof document.activeElement.blur == "function" && document.activeElement.blur(), m3();
   }), f$6(u2 || U2 ? false : D2, F2, M2), p$5(D2, T3, m3);
-  let [oe2, ne2] = H$3(), re2 = window.wp.element.useMemo(() => [{ dialogState: c2, close: m3, setTitleId: B$1, unmount: y2 }, b2], [c2, m3, B$1, y2, b2]), N2 = n$5({ open: c2 === 0 }), le$1 = { ref: I2, id: n2, role: s2, tabIndex: -1, "aria-modal": u2 ? void 0 : c2 === 0 ? true : void 0, "aria-labelledby": b2.titleId, "aria-describedby": oe2, unmount: y2 }, ae = !f$3(), E2 = G.None;
-  D2 && !u2 && (E2 |= G.RestoreFocus, E2 |= G.TabLock, f2 && (E2 |= G.AutoFocus), ae && (E2 |= G.InitialFocus));
+  let [oe2, ne2] = H$3(), re2 = window.wp.element.useMemo(() => [{ dialogState: c2, close: m3, setTitleId: B$1, unmount: y2 }, b2], [c2, m3, B$1, y2, b2]), N2 = n$5({ open: c2 === 0 }), le$1 = { ref: I2, id: n2, role: s2, tabIndex: -1, "aria-modal": u2 ? void 0 : c2 === 0 ? true : void 0, "aria-labelledby": b2.titleId, "aria-describedby": oe2, unmount: y2 }, ae2 = !f$3(), E2 = G.None;
+  D2 && !u2 && (E2 |= G.RestoreFocus, E2 |= G.TabLock, f2 && (E2 |= G.AutoFocus), ae2 && (E2 |= G.InitialFocus));
   let ie = K$1();
-  return window.wp.element.createElement(s$3, null, window.wp.element.createElement(l$1, { force: true }, window.wp.element.createElement(le, null, window.wp.element.createElement(w.Provider, { value: re2 }, window.wp.element.createElement(B, { target: T3 }, window.wp.element.createElement(l$1, { force: false }, window.wp.element.createElement(ne2, { slot: N2 }, window.wp.element.createElement(ee2, null, window.wp.element.createElement(ge$1, { initialFocus: d2, initialFocusFallback: T3, containers: M2, features: E2 }, window.wp.element.createElement(C$4, { value: m3 }, ie({ ourProps: le$1, theirProps: S2, slot: N2, defaultTag: Ne$2, features: We$1, visible: c2 === 0, name: "Dialog" })))))))))));
-}), Ne$2 = "div", We$1 = A$2.RenderStrategy | A$2.Static;
+  return window.wp.element.createElement(s$3, null, window.wp.element.createElement(l$1, { force: true }, window.wp.element.createElement(le, null, window.wp.element.createElement(w.Provider, { value: re2 }, window.wp.element.createElement(B, { target: T3 }, window.wp.element.createElement(l$1, { force: false }, window.wp.element.createElement(ne2, { slot: N2 }, window.wp.element.createElement(ee2, null, window.wp.element.createElement(ge$1, { initialFocus: d2, initialFocusFallback: T3, containers: M2, features: E2 }, window.wp.element.createElement(C$4, { value: m3 }, ie({ ourProps: le$1, theirProps: S2, slot: N2, defaultTag: Ne$3, features: We$2, visible: c2 === 0, name: "Dialog" })))))))))));
+}), Ne$3 = "div", We$2 = A$2.RenderStrategy | A$2.Static;
 function $e$1(e2, t2) {
   let { transition: o4 = false, open: a3, ...n2 } = e2, i2 = u$4(), p2 = e2.hasOwnProperty("open") || i2 !== null, d2 = e2.hasOwnProperty("onClose");
   if (!p2 && !d2) throw new Error("You have to provide an `open` and an `onClose` prop to the `Dialog` component.");
@@ -7571,15 +7571,15 @@ function Ke$1(e2, t2) {
   return window.wp.element.createElement(s2, { ...f2 }, u2({ ourProps: d2, theirProps: a3, slot: p2, defaultTag: Je$1, name: "Dialog.Backdrop" }));
 }
 let Xe$1 = "h2";
-function Ve$2(e2, t2) {
+function Ve$1(e2, t2) {
   let o4 = _global_window_wp_element_useId(), { id: a3 = `headlessui-dialog-title-${o4}`, ...n2 } = e2, [{ dialogState: i2, setTitleId: p2 }] = O("Dialog.Title"), d2 = y$6(t2);
   window.wp.element.useEffect(() => (p2(a3), () => p2(null)), [a3, p2]);
   let s2 = n$5({ open: i2 === 0 }), f2 = { ref: d2, id: a3 };
   return K$1()({ ourProps: f2, theirProps: n2, slot: s2, defaultTag: Xe$1, name: "Dialog.Title" });
 }
-let qe$2 = Y($e$1), ze$2 = Y(Ye$1);
+let qe$2 = Y($e$1), ze$1 = Y(Ye$1);
 Y(Ke$1);
-let Qe$1 = Y(Ve$2), ht$3 = Object.assign(qe$2, { Panel: ze$2, Title: Qe$1, Description: M$5 });
+let Qe$1 = Y(Ve$1), ht$3 = Object.assign(qe$2, { Panel: ze$1, Title: Qe$1, Description: M$5 });
 let _$1 = "div";
 function c$1(d2, l2) {
   let t2 = `headlessui-control-${_global_window_wp_element_useId()}`, [p2, n2] = V$1(), [s2, a3] = H$3(), m3 = a$f(), { disabled: r2 = m3 || false, ...o4 } = d2, i2 = n$5({ disabled: r2 }), f2 = { ref: l2, disabled: r2 || void 0, "aria-disabled": r2 || void 0 }, F2 = K$1();
@@ -7832,7 +7832,7 @@ function gt$3(b2, E2) {
   let r2 = n$5({ open: F2 === F$1.Open, disabled: O2, invalid: x2, value: c$12 }), [M2, ne2] = V$1({ inherit: true }), re2 = { ref: I2 }, q2 = window.wp.element.useCallback(() => {
     if (R2 !== void 0) return L2 == null ? void 0 : L2(R2);
   }, [L2, R2]), le2 = K$1();
-  return window.wp.element.createElement(ne2, { value: M2, props: { htmlFor: A2 == null ? void 0 : A2.id }, slot: { open: F2 === F$1.Open, disabled: O2 } }, window.wp.element.createElement(Ae$3, null, window.wp.element.createElement(c.Provider, { value: f2 }, window.wp.element.createElement(oe$1.Provider, { value: n2 }, window.wp.element.createElement(c$6, { value: u$e(F2, { [F$1.Open]: i$1.Open, [F$1.Closed]: i$1.Closed }) }, i2 != null && c$12 != null && window.wp.element.createElement(j$6, { disabled: O2, data: { [i2]: c$12 }, form: _2, onReset: q2 }), le2({ ourProps: re2, theirProps: S2, slot: r2, defaultTag: Pt$2, name: "Listbox" }))))));
+  return window.wp.element.createElement(ne2, { value: M2, props: { htmlFor: A2 == null ? void 0 : A2.id }, slot: { open: F2 === F$1.Open, disabled: O2 } }, window.wp.element.createElement(Ae$4, null, window.wp.element.createElement(c.Provider, { value: f2 }, window.wp.element.createElement(oe$1.Provider, { value: n2 }, window.wp.element.createElement(c$6, { value: u$e(F2, { [F$1.Open]: i$1.Open, [F$1.Closed]: i$1.Closed }) }, i2 != null && c$12 != null && window.wp.element.createElement(j$6, { disabled: O2, data: { [i2]: c$12 }, form: _2, onReset: q2 }), le2({ ourProps: re2, theirProps: S2, slot: r2, defaultTag: Pt$2, name: "Listbox" }))))));
 }
 let vt$3 = "button";
 function Et$3(b2, E2) {
@@ -7869,7 +7869,7 @@ function Et$3(b2, E2) {
 }
 let Oe$1 = window.wp.element.createContext(false), ht$2 = "div", At$2 = A$2.RenderStrategy | A$2.Static;
 function _t$2(b2, E2) {
-  let m3 = _global_window_wp_element_useId(), { id: u2 = `headlessui-listbox-options-${m3}`, anchor: s2, portal: a3 = false, modal: _2 = true, transition: i2 = false, ...y2 } = b2, o4 = ye(s2), [x2, O2] = window.wp.element.useState(null);
+  let m3 = _global_window_wp_element_useId(), { id: u2 = `headlessui-listbox-options-${m3}`, anchor: s2, portal: a3 = false, modal: _2 = true, transition: i2 = false, ...y2 } = b2, o4 = ye$1(s2), [x2, O2] = window.wp.element.useState(null);
   o4 && (a3 = true);
   let l2 = Q("Listbox.Options"), t2 = p$3("Listbox.Options"), [p2, S2, h4, I2] = S$5(t2, (e2) => [e2.listboxState, e2.buttonElement, e2.optionsElement, e2.__demoMode]), R$1 = u$7(S2), c2 = u$7(h4), L2 = u$4(), [f2, k2] = N$1(i2, x2, L2 !== null ? (L2 & i$1.Open) === i$1.Open : p2 === F$1.Open);
   p$5(f2, S2, t2.actions.closeListbox);
@@ -7887,7 +7887,7 @@ function _t$2(b2, E2) {
     if (A2 === null) return { ...o4, inner: void 0 };
     let e2 = Array.from(l2.listRef.current.values());
     return { ...o4, inner: { listRef: { current: e2 }, index: A2 } };
-  })(), [r2, M2] = Re$3($2), ne2 = Te$1(), re2 = y$6(E2, o4 ? r2 : null, t2.actions.setOptionsElement, O2), q2 = p$9();
+  })(), [r2, M2] = Re$2($2), ne2 = Te$1(), re2 = y$6(E2, o4 ? r2 : null, t2.actions.setOptionsElement, O2), q2 = p$9();
   window.wp.element.useEffect(() => {
     let e2 = h4;
     e2 && p2 === F$1.Open && (d$3(e2) || e2 == null || e2.focus({ preventScroll: true }));
@@ -8097,7 +8097,7 @@ function et$1(m3, y2) {
   let I2 = o$6(() => {
     s$12.send({ type: C.CloseMenu });
   }), b2 = n$5({ open: n2 === P.Open, close: I2 }), i2 = { ref: _2 }, g2 = K$1();
-  return window.wp.element.createElement(Ae$3, null, window.wp.element.createElement(a$1.Provider, { value: s$12 }, window.wp.element.createElement(c$6, { value: u$e(n2, { [P.Open]: i$1.Open, [P.Closed]: i$1.Closed }) }, g2({ ourProps: i2, theirProps: p2, slot: b2, defaultTag: Ze$2, name: "Menu" }))));
+  return window.wp.element.createElement(Ae$4, null, window.wp.element.createElement(a$1.Provider, { value: s$12 }, window.wp.element.createElement(c$6, { value: u$e(n2, { [P.Open]: i$1.Open, [P.Closed]: i$1.Closed }) }, g2({ ourProps: i2, theirProps: p2, slot: b2, defaultTag: Ze$2, name: "Menu" }))));
 }
 let tt$2 = "button";
 function ot$1(m3, y2) {
@@ -8132,7 +8132,7 @@ function ot$1(m3, y2) {
 }
 let nt$1 = "div", rt$1 = A$2.RenderStrategy | A$2.Static;
 function at(m3, y2) {
-  let l2 = _global_window_wp_element_useId(), { id: a3 = `headlessui-menu-items-${l2}`, anchor: p2, portal: s2 = false, modal: n2 = true, transition: M2 = false, ...f2 } = m3, _2 = ye(p2), o4 = p$2("Menu.Items"), [F2, I2] = Re$3(_2), b2 = Te$1(), [i2, g2] = window.wp.element.useState(null), d2 = y$6(y2, _2 ? F2 : null, o$6((e2) => o4.send({ type: C.SetItemsElement, element: e2 })), g2), [T3, P$12] = S$5(o4, (e2) => [e2.menuState, e2.buttonElement]), L2 = u$7(P$12), O2 = u$7(i2);
+  let l2 = _global_window_wp_element_useId(), { id: a3 = `headlessui-menu-items-${l2}`, anchor: p2, portal: s2 = false, modal: n2 = true, transition: M2 = false, ...f2 } = m3, _2 = ye$1(p2), o4 = p$2("Menu.Items"), [F2, I2] = Re$2(_2), b2 = Te$1(), [i2, g2] = window.wp.element.useState(null), d2 = y$6(y2, _2 ? F2 : null, o$6((e2) => o4.send({ type: C.SetItemsElement, element: e2 })), g2), [T3, P$12] = S$5(o4, (e2) => [e2.menuState, e2.buttonElement]), L2 = u$7(P$12), O2 = u$7(i2);
   _2 && (s2 = true);
   let v2 = u$4(), [D2, U2] = N$1(M2, i2, v2 !== null ? (v2 & i$1.Open) === i$1.Open : T3 === P.Open);
   p$5(D2, P$12, () => {
@@ -8304,10 +8304,10 @@ Fe$2.displayName = "PopoverGroupContext";
 function we() {
   return window.wp.element.useContext(Fe$2);
 }
-let de$2 = window.wp.element.createContext(null);
-de$2.displayName = "PopoverPanelContext";
+let de$1 = window.wp.element.createContext(null);
+de$1.displayName = "PopoverPanelContext";
 function mt$1() {
-  return window.wp.element.useContext(de$2);
+  return window.wp.element.useContext(de$1);
 }
 let vt$2 = "div";
 function Tt$1(E2, O2) {
@@ -8334,7 +8334,7 @@ function Tt$1(E2, O2) {
     n2.actions.close(), H$2(F2, I$3.Loose) || (r2.preventDefault(), d2 == null || d2.focus());
   });
   let Y2 = n$5({ open: A2 === v.Open, close: n2.actions.refocusableClose }), $2 = S$5(n2, window.wp.element.useCallback((r2) => u$e(r2.popoverState, { [v.Open]: i$1.Open, [v.Closed]: i$1.Closed }), [])), Q2 = { ref: t2 }, Z2 = K$1();
-  return window.wp.element.createElement(j$1, { node: V2 }, window.wp.element.createElement(Ae$3, null, window.wp.element.createElement(de$2.Provider, { value: null }, window.wp.element.createElement(a2.Provider, { value: n2 }, window.wp.element.createElement(C$4, { value: n2.actions.refocusableClose }, window.wp.element.createElement(c$6, { value: $2 }, window.wp.element.createElement(W2, null, Z2({ ourProps: Q2, theirProps: T3, slot: Y2, defaultTag: vt$2, name: "Popover" }))))))));
+  return window.wp.element.createElement(j$1, { node: V2 }, window.wp.element.createElement(Ae$4, null, window.wp.element.createElement(de$1.Provider, { value: null }, window.wp.element.createElement(a2.Provider, { value: n2 }, window.wp.element.createElement(C$4, { value: n2.actions.refocusableClose }, window.wp.element.createElement(c$6, { value: $2 }, window.wp.element.createElement(W2, null, Z2({ ourProps: Q2, theirProps: T3, slot: Y2, defaultTag: vt$2, name: "Popover" }))))))));
 }
 let Et$1 = "button";
 function bt(E2, O2) {
@@ -8381,18 +8381,18 @@ function bt(E2, O2) {
     s$7(e2.currentTarget) || T3 || (m3 ? (t2.actions.close(), (p2 = t2.state.button) == null || p2.focus()) : (e2.preventDefault(), e2.stopPropagation(), t2.state.popoverState === v.Closed ? (l2 == null || l2(t2.state.buttonId), t2.actions.open()) : t2.actions.close(), (i2 = t2.state.button) == null || i2.focus()));
   }), Q2 = o$6((e2) => {
     e2.preventDefault(), e2.stopPropagation();
-  }), { isFocusVisible: Z2, focusProps: M2 } = $0c4a58759813079a$export$4e328f61c538687f({ autoFocus: n2 }), { isHovered: r2, hoverProps: F2 } = $e969f22b6713ca4a$export$ae780daf29e6d456({ isDisabled: T3 }), { pressed: G2, pressProps: h4 } = w$7({ disabled: T3 }), k2 = A2 === v.Open, I2 = n$5({ open: k2, active: G2 || k2, disabled: T3, hover: r2, focus: Z2, autofocus: n2 }), H2 = e$1(E2, o4), fe2 = m3 ? V$2({ ref: j2, type: H2, onKeyDown: L2, onClick: $2, disabled: T3 || void 0, autoFocus: n2 }, M2, F2, h4) : V$2({ ref: V2, id: C2, type: H2, "aria-expanded": A2 === v.Open, "aria-controls": y2 ? D2 : void 0, disabled: T3 || void 0, autoFocus: n2, onKeyDown: L2, onKeyUp: Y2, onClick: $2, onMouseDown: Q2 }, M2, F2, h4), ae = u$2(), Pe2 = o$6(() => {
+  }), { isFocusVisible: Z2, focusProps: M2 } = $0c4a58759813079a$export$4e328f61c538687f({ autoFocus: n2 }), { isHovered: r2, hoverProps: F2 } = $e969f22b6713ca4a$export$ae780daf29e6d456({ isDisabled: T3 }), { pressed: G2, pressProps: h4 } = w$7({ disabled: T3 }), k2 = A2 === v.Open, I2 = n$5({ open: k2, active: G2 || k2, disabled: T3, hover: r2, focus: Z2, autofocus: n2 }), H2 = e$1(E2, o4), fe2 = m3 ? V$2({ ref: j2, type: H2, onKeyDown: L2, onClick: $2, disabled: T3 || void 0, autoFocus: n2 }, M2, F2, h4) : V$2({ ref: V2, id: C2, type: H2, "aria-expanded": A2 === v.Open, "aria-controls": y2 ? D2 : void 0, disabled: T3 || void 0, autoFocus: n2, onKeyDown: L2, onKeyUp: Y2, onClick: $2, onMouseDown: Q2 }, M2, F2, h4), ae2 = u$2(), Pe2 = o$6(() => {
     if (!n$4(t2.state.panel)) return;
     let e2 = t2.state.panel;
     function p2() {
-      u$e(ae.current, { [a$3.Forwards]: () => v$1(e2, T$3.First), [a$3.Backwards]: () => v$1(e2, T$3.Last) }) === A$1.Error && v$1(x$5(r$6(t2.state.button)).filter((x2) => x2.dataset.headlessuiFocusGuard !== "true"), u$e(ae.current, { [a$3.Forwards]: T$3.Next, [a$3.Backwards]: T$3.Previous }), { relativeTo: t2.state.button });
+      u$e(ae2.current, { [a$3.Forwards]: () => v$1(e2, T$3.First), [a$3.Backwards]: () => v$1(e2, T$3.Last) }) === A$1.Error && v$1(x$5(r$6(t2.state.button)).filter((x2) => x2.dataset.headlessuiFocusGuard !== "true"), u$e(ae2.current, { [a$3.Forwards]: T$3.Next, [a$3.Backwards]: T$3.Previous }), { relativeTo: t2.state.button });
     }
     p2();
   }), s2 = K$1();
   return window.wp.element.createElement(window.wp.element.Fragment, null, s2({ ourProps: fe2, theirProps: b2, slot: I2, defaultTag: Et$1, name: "Popover.Button" }), k2 && !m3 && d2 && window.wp.element.createElement(f$d, { id: u$12, ref: _2, features: s$8.Focusable, "data-headlessui-focus-guard": true, as: "button", type: "button", onFocus: Pe2 }));
 }
 let yt$2 = "div", gt$1 = A$2.RenderStrategy | A$2.Static;
-function Ne$1(E2, O2) {
+function Ne$2(E2, O2) {
   let R2 = _global_window_wp_element_useId(), { id: B2 = `headlessui-popover-backdrop-${R2}`, transition: T3 = false, ...n2 } = E2, b2 = u("Popover.Backdrop"), t2 = S$5(b2, window.wp.element.useCallback((l2) => l2.popoverState, [])), [A2, d2] = window.wp.element.useState(null), o4 = y$6(O2, d2), C2 = u$4(), [y2, D2] = N$1(T3, A2, C2 !== null ? (C2 & i$1.Open) === i$1.Open : t2 === v.Open), _2 = o$6((l2) => {
     if (s$7(l2.currentTarget)) return l2.preventDefault();
     b2.actions.close();
@@ -8401,7 +8401,7 @@ function Ne$1(E2, O2) {
 }
 let Rt$1 = "div", Ft$2 = A$2.RenderStrategy | A$2.Static;
 function Bt$1(E2, O2) {
-  let R2 = _global_window_wp_element_useId(), { id: B2 = `headlessui-popover-panel-${R2}`, focus: T3 = false, anchor: n2, portal: b2 = false, modal: t2 = false, transition: A2 = false, ...d2 } = E2, o4 = u("Popover.Panel"), C2 = S$5(o4, o4.selectors.isPortalled), [y2, D2, _2, a3, u$12] = S$5(o4, window.wp.element.useCallback((s2) => [s2.popoverState, s2.button, s2.__demoMode, s2.beforePanelSentinel, s2.afterPanelSentinel], [])), f2 = `headlessui-focus-sentinel-before-${R2}`, l2 = `headlessui-focus-sentinel-after-${R2}`, c2 = window.wp.element.useRef(null), m3 = ye(n2), [W2, V2] = Re$3(m3), j2 = Te$1();
+  let R2 = _global_window_wp_element_useId(), { id: B2 = `headlessui-popover-panel-${R2}`, focus: T3 = false, anchor: n2, portal: b2 = false, modal: t2 = false, transition: A2 = false, ...d2 } = E2, o4 = u("Popover.Panel"), C2 = S$5(o4, o4.selectors.isPortalled), [y2, D2, _2, a3, u$12] = S$5(o4, window.wp.element.useCallback((s2) => [s2.popoverState, s2.button, s2.__demoMode, s2.beforePanelSentinel, s2.afterPanelSentinel], [])), f2 = `headlessui-focus-sentinel-before-${R2}`, l2 = `headlessui-focus-sentinel-after-${R2}`, c2 = window.wp.element.useRef(null), m3 = ye$1(n2), [W2, V2] = Re$2(m3), j2 = Te$1();
   m3 && (b2 = true);
   let [L2, Y2] = window.wp.element.useState(null), $2 = y$6(c2, O2, m3 ? W2 : null, o4.actions.setPanel, Y2), Q2 = u$7(D2), Z2 = u$7(c2.current);
   n$6(() => (o4.actions.setPanelId(B2), () => o4.actions.setPanelId(null)), [B2, o4]);
@@ -8443,7 +8443,7 @@ function Bt$1(E2, O2) {
       } });
     }
     e2();
-  }), ae = o$6(() => {
+  }), ae2 = o$6(() => {
     let s2 = c2.current;
     if (!s2) return;
     function e2() {
@@ -8463,7 +8463,7 @@ function Bt$1(E2, O2) {
     }
     e2();
   }), Pe2 = K$1();
-  return window.wp.element.createElement(s$3, null, window.wp.element.createElement(de$2.Provider, { value: B2 }, window.wp.element.createElement(C$4, { value: o4.actions.refocusableClose }, window.wp.element.createElement(le, { enabled: b2 ? E2.static || r2 : false, ownerDocument: Q2 }, r2 && C2 && window.wp.element.createElement(f$d, { id: f2, ref: a3, features: s$8.Focusable, "data-headlessui-focus-guard": true, as: "button", type: "button", onFocus: fe2 }), Pe2({ ourProps: I2, theirProps: d2, slot: k2, defaultTag: Rt$1, features: Ft$2, visible: r2, name: "Popover.Panel" }), r2 && C2 && window.wp.element.createElement(f$d, { id: l2, ref: u$12, features: s$8.Focusable, "data-headlessui-focus-guard": true, as: "button", type: "button", onFocus: ae })))));
+  return window.wp.element.createElement(s$3, null, window.wp.element.createElement(de$1.Provider, { value: B2 }, window.wp.element.createElement(C$4, { value: o4.actions.refocusableClose }, window.wp.element.createElement(le, { enabled: b2 ? E2.static || r2 : false, ownerDocument: Q2 }, r2 && C2 && window.wp.element.createElement(f$d, { id: f2, ref: a3, features: s$8.Focusable, "data-headlessui-focus-guard": true, as: "button", type: "button", onFocus: fe2 }), Pe2({ ourProps: I2, theirProps: d2, slot: k2, defaultTag: Rt$1, features: Ft$2, visible: r2, name: "Popover.Panel" }), r2 && C2 && window.wp.element.createElement(f$d, { id: l2, ref: u$12, features: s$8.Focusable, "data-headlessui-focus-guard": true, as: "button", type: "button", onFocus: ae2 })))));
 }
 let At$1 = "div";
 function _t$1(E2, O2) {
@@ -8490,16 +8490,16 @@ function _t$1(E2, O2) {
   }), o4 = window.wp.element.useMemo(() => ({ registerPopover: t2, unregisterPopover: b2, isFocusWithinPopoverGroup: A2, closeOthers: d2 }), [t2, b2, A2, d2]), C2 = n$5({}), y2 = E2, D2 = { ref: B2 }, _2 = K$1();
   return window.wp.element.createElement(j$1, null, window.wp.element.createElement(Fe$2.Provider, { value: o4 }, _2({ ourProps: D2, theirProps: y2, slot: C2, defaultTag: At$1, name: "Popover.Group" })));
 }
-let Ct$2 = Y(Tt$1), Dt$1 = Y(bt), Ot$2 = Y(Ne$1), xt$1 = Y(Ne$1), Lt$1 = Y(Bt$1), ht$1 = Y(_t$1), vo = Object.assign(Ct$2, { Button: Dt$1, Backdrop: xt$1, Overlay: Ot$2, Panel: Lt$1, Group: ht$1 });
+let Ct$2 = Y(Tt$1), Dt$1 = Y(bt), Ot$2 = Y(Ne$2), xt$1 = Y(Ne$2), Lt$1 = Y(Bt$1), ht$1 = Y(_t$1), vo = Object.assign(Ct$2, { Button: Dt$1, Backdrop: xt$1, Overlay: Ot$2, Panel: Lt$1, Group: ht$1 });
 let E$1 = window.wp.element.createContext(null);
 E$1.displayName = "GroupContext";
-let ve$1 = window.wp.element.Fragment;
+let ve = window.wp.element.Fragment;
 function xe(n2) {
   var c2;
   let [t2, a3] = window.wp.element.useState(null), [f2, h4] = V$1(), [b2, o4] = H$3(), s2 = window.wp.element.useMemo(() => ({ switch: t2, setSwitch: a3 }), [t2, a3]), T3 = {}, y2 = n2, p2 = K$1();
   return window.wp.element.createElement(o4, { name: "Switch.Description", value: b2 }, window.wp.element.createElement(h4, { name: "Switch.Label", value: f2, props: { htmlFor: (c2 = s2.switch) == null ? void 0 : c2.id, onClick(u2) {
     t2 && (m$3(u2.currentTarget) && u2.preventDefault(), t2.click(), t2.focus({ preventScroll: true }));
-  } } }, window.wp.element.createElement(E$1.Provider, { value: s2 }, p2({ ourProps: T3, theirProps: y2, slot: {}, defaultTag: ve$1, name: "Switch.Group" }))));
+  } } }, window.wp.element.createElement(E$1.Provider, { value: s2 }, p2({ ourProps: T3, theirProps: y2, slot: {}, defaultTag: ve, name: "Switch.Group" }))));
 }
 let Ce$1 = "button";
 function Le(n2, t2) {
@@ -8518,7 +8518,7 @@ function Le(n2, t2) {
   }, [r2, l2]), q2 = K$1();
   return window.wp.element.createElement(window.wp.element.Fragment, null, p2 != null && window.wp.element.createElement(j$6, { disabled: o4, data: { [p2]: c2 || "on" }, overrides: { type: "checkbox", checked: d2 }, form: u2, onReset: $2 }), q2({ ourProps: j2, theirProps: C2, slot: X2, defaultTag: Ce$1, name: "Switch" }));
 }
-let Re$2 = Y(Le), Ge$1 = xe, Ae$1 = Z, Fe$1 = M$5, tt$1 = Object.assign(Re$2, { Group: Ge$1, Label: Ae$1, Description: Fe$1 });
+let Re$1 = Y(Le), Ge$2 = xe, Ae$2 = Z, Fe$1 = M$5, tt$1 = Object.assign(Re$1, { Group: Ge$2, Label: Ae$2, Description: Fe$1 });
 let L = "textarea";
 function H(a3, t2) {
   let s2 = _global_window_wp_element_useId(), l2 = u$d(), d2 = a$f(), { id: i2 = l2 || `headlessui-textarea-${s2}`, disabled: e2 = d2 || false, autoFocus: r2 = false, invalid: o4 = false, ...p2 } = a3, n2 = N$2(), T3 = w$6(), { isFocused: f2, focusProps: m3 } = $0c4a58759813079a$export$4e328f61c538687f({ autoFocus: r2 }), { isHovered: u2, hoverProps: b2 } = $e969f22b6713ca4a$export$ae780daf29e6d456({ isDisabled: e2 }), y2 = V$2({ ref: t2, id: i2, "aria-labelledby": n2, "aria-describedby": T3, "aria-invalid": o4 ? "true" : void 0, disabled: e2 || void 0, autoFocus: r2 }, m3, b2), x2 = n$5({ disabled: e2, invalid: o4, hover: u2, focus: f2, autofocus: r2 });
@@ -8600,18 +8600,18 @@ const createLucideIcon$1 = (iconName, iconNode) => {
   Component.displayName = toPascalCase$1(iconName);
   return Component;
 };
-const __iconNode$2R = [
+const __iconNode$2O = [
   ["path", { d: "M7 7h10v10", key: "1tivn9" }],
   ["path", { d: "M7 17 17 7", key: "1vkiza" }]
 ];
-const ArrowUpRight$1 = createLucideIcon$1("arrow-up-right", __iconNode$2R);
-const __iconNode$2Q = [
+const ArrowUpRight$1 = createLucideIcon$1("arrow-up-right", __iconNode$2O);
+const __iconNode$2N = [
   ["path", { d: "M5 3h14", key: "7usisc" }],
   ["path", { d: "m18 13-6-6-6 6", key: "1kf1n9" }],
   ["path", { d: "M12 7v14", key: "1akyts" }]
 ];
-const ArrowUpToLine = createLucideIcon$1("arrow-up-to-line", __iconNode$2Q);
-const __iconNode$2P = [
+const ArrowUpToLine = createLucideIcon$1("arrow-up-to-line", __iconNode$2N);
+const __iconNode$2M = [
   [
     "path",
     {
@@ -8621,8 +8621,8 @@ const __iconNode$2P = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const BadgeCheck$1 = createLucideIcon$1("badge-check", __iconNode$2P);
-const __iconNode$2O = [
+const BadgeCheck$1 = createLucideIcon$1("badge-check", __iconNode$2M);
+const __iconNode$2L = [
   ["path", { d: "M16 14v2.2l1.6 1", key: "fo4ql5" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5", key: "1osxxc" }],
@@ -8630,70 +8630,70 @@ const __iconNode$2O = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["circle", { cx: "16", cy: "16", r: "6", key: "qoo3c4" }]
 ];
-const CalendarClock$1 = createLucideIcon$1("calendar-clock", __iconNode$2O);
-const __iconNode$2N = [
+const CalendarClock$1 = createLucideIcon$1("calendar-clock", __iconNode$2L);
+const __iconNode$2K = [
   ["path", { d: "M18 6 7 17l-5-5", key: "116fxf" }],
   ["path", { d: "m22 10-7.5 7.5L13 16", key: "ke71qq" }]
 ];
-const CheckCheck = createLucideIcon$1("check-check", __iconNode$2N);
-const __iconNode$2M = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check$1 = createLucideIcon$1("check", __iconNode$2M);
-const __iconNode$2L = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown$1 = createLucideIcon$1("chevron-down", __iconNode$2L);
-const __iconNode$2K = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
-const ChevronRight$1 = createLucideIcon$1("chevron-right", __iconNode$2K);
-const __iconNode$2J = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp$1 = createLucideIcon$1("chevron-up", __iconNode$2J);
-const __iconNode$2I = [
+const CheckCheck = createLucideIcon$1("check-check", __iconNode$2K);
+const __iconNode$2J = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check$1 = createLucideIcon$1("check", __iconNode$2J);
+const __iconNode$2I = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown$1 = createLucideIcon$1("chevron-down", __iconNode$2I);
+const __iconNode$2H = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
+const ChevronRight$1 = createLucideIcon$1("chevron-right", __iconNode$2H);
+const __iconNode$2G = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp$1 = createLucideIcon$1("chevron-up", __iconNode$2G);
+const __iconNode$2F = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert$1 = createLucideIcon$1("circle-alert", __iconNode$2I);
-const __iconNode$2H = [
+const CircleAlert$1 = createLucideIcon$1("circle-alert", __iconNode$2F);
+const __iconNode$2E = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck$1 = createLucideIcon$1("circle-check", __iconNode$2H);
-const __iconNode$2G = [
+const CircleCheck$1 = createLucideIcon$1("circle-check", __iconNode$2E);
+const __iconNode$2D = [
   ["path", { d: "M12 13v8", key: "1l5pq0" }],
   ["path", { d: "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242", key: "1pljnt" }],
   ["path", { d: "m8 17 4-4 4 4", key: "1quai1" }]
 ];
-const CloudUpload = createLucideIcon$1("cloud-upload", __iconNode$2G);
-const __iconNode$2F = [
+const CloudUpload = createLucideIcon$1("cloud-upload", __iconNode$2D);
+const __iconNode$2C = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy$1 = createLucideIcon$1("copy", __iconNode$2F);
-const __iconNode$2E = [
+const Copy$1 = createLucideIcon$1("copy", __iconNode$2C);
+const __iconNode$2B = [
   ["path", { d: "M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z", key: "1rqfz7" }],
   ["path", { d: "M14 2v4a2 2 0 0 0 2 2h4", key: "tnqrlb" }],
   ["path", { d: "M12 18v-6", key: "17g6i2" }],
   ["path", { d: "m9 15 3 3 3-3", key: "1npd3o" }]
 ];
-const FileDown = createLucideIcon$1("file-down", __iconNode$2E);
-const __iconNode$2D = [
+const FileDown = createLucideIcon$1("file-down", __iconNode$2B);
+const __iconNode$2A = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", key: "13o1zl" }],
   ["path", { d: "M2 12h20", key: "9i4pu4" }]
 ];
-const Globe$1 = createLucideIcon$1("globe", __iconNode$2D);
-const __iconNode$2C = [
+const Globe$1 = createLucideIcon$1("globe", __iconNode$2A);
+const __iconNode$2z = [
   ["path", { d: "M16 5h6", key: "1vod17" }],
   ["path", { d: "M19 2v6", key: "4bpg5p" }],
   ["path", { d: "M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5", key: "1ue2ih" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }]
 ];
-const ImagePlus$1 = createLucideIcon$1("image-plus", __iconNode$2C);
-const __iconNode$2B = [
+const ImagePlus$1 = createLucideIcon$1("image-plus", __iconNode$2z);
+const __iconNode$2y = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 16v-4", key: "1dtifu" }],
   ["path", { d: "M12 8h.01", key: "e9boi3" }]
 ];
-const Info$1 = createLucideIcon$1("info", __iconNode$2B);
-const __iconNode$2A = [
+const Info$1 = createLucideIcon$1("info", __iconNode$2y);
+const __iconNode$2x = [
   [
     "path",
     {
@@ -8716,36 +8716,36 @@ const __iconNode$2A = [
     }
   ]
 ];
-const Layers$1 = createLucideIcon$1("layers", __iconNode$2A);
-const __iconNode$2z = [
+const Layers$1 = createLucideIcon$1("layers", __iconNode$2x);
+const __iconNode$2w = [
   ["path", { d: "M9 17H7A5 5 0 0 1 7 7h2", key: "8i5ue5" }],
   ["path", { d: "M15 7h2a5 5 0 1 1 0 10h-2", key: "1b9ql8" }],
   ["line", { x1: "8", x2: "16", y1: "12", y2: "12", key: "1jonct" }]
 ];
-const Link2$1 = createLucideIcon$1("link-2", __iconNode$2z);
-const __iconNode$2y = [
+const Link2$1 = createLucideIcon$1("link-2", __iconNode$2w);
+const __iconNode$2v = [
   ["path", { d: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71", key: "1cjeqo" }],
   ["path", { d: "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71", key: "19qd67" }]
 ];
-const Link$1 = createLucideIcon$1("link", __iconNode$2y);
-const __iconNode$2x = [
+const Link$1 = createLucideIcon$1("link", __iconNode$2v);
+const __iconNode$2u = [
   ["path", { d: "M21 12h-8", key: "1bmf0i" }],
   ["path", { d: "M21 6H8", key: "1pqkrb" }],
   ["path", { d: "M21 18h-8", key: "1tm79t" }],
   ["path", { d: "M3 6v4c0 1.1.9 2 2 2h3", key: "1ywdgy" }],
   ["path", { d: "M3 10v6c0 1.1.9 2 2 2h3", key: "2wc746" }]
 ];
-const ListTree = createLucideIcon$1("list-tree", __iconNode$2x);
-const __iconNode$2w = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
-const LoaderCircle$1 = createLucideIcon$1("loader-circle", __iconNode$2w);
-const __iconNode$2v = [
+const ListTree = createLucideIcon$1("list-tree", __iconNode$2u);
+const __iconNode$2t = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
+const LoaderCircle$1 = createLucideIcon$1("loader-circle", __iconNode$2t);
+const __iconNode$2s = [
   ["rect", { width: "18", height: "11", x: "3", y: "11", rx: "2", ry: "2", key: "1w4ew1" }],
   ["path", { d: "M7 11V7a5 5 0 0 1 10 0v4", key: "fwvmzm" }]
 ];
-const Lock$1 = createLucideIcon$1("lock", __iconNode$2v);
-const __iconNode$2u = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
-const Mountain = createLucideIcon$1("mountain", __iconNode$2u);
-const __iconNode$2t = [
+const Lock$1 = createLucideIcon$1("lock", __iconNode$2s);
+const __iconNode$2r = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
+const Mountain = createLucideIcon$1("mountain", __iconNode$2r);
+const __iconNode$2q = [
   [
     "path",
     {
@@ -8754,8 +8754,8 @@ const __iconNode$2t = [
     }
   ]
 ];
-const Paperclip$1 = createLucideIcon$1("paperclip", __iconNode$2t);
-const __iconNode$2s = [
+const Paperclip$1 = createLucideIcon$1("paperclip", __iconNode$2q);
+const __iconNode$2p = [
   ["path", { d: "M13 21h8", key: "1jsn5i" }],
   [
     "path",
@@ -8765,37 +8765,37 @@ const __iconNode$2s = [
     }
   ]
 ];
-const PenLine$1 = createLucideIcon$1("pen-line", __iconNode$2s);
-const __iconNode$2r = [
+const PenLine$1 = createLucideIcon$1("pen-line", __iconNode$2p);
+const __iconNode$2o = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "M12 5v14", key: "s699le" }]
 ];
-const Plus$1 = createLucideIcon$1("plus", __iconNode$2r);
-const __iconNode$2q = [
+const Plus$1 = createLucideIcon$1("plus", __iconNode$2o);
+const __iconNode$2n = [
   ["path", { d: "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8", key: "v9h5vc" }],
   ["path", { d: "M21 3v5h-5", key: "1q7to0" }],
   ["path", { d: "M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16", key: "3uifl3" }],
   ["path", { d: "M8 16H3v5", key: "1cv678" }]
 ];
-const RefreshCw$1 = createLucideIcon$1("refresh-cw", __iconNode$2q);
-const __iconNode$2p = [
+const RefreshCw$1 = createLucideIcon$1("refresh-cw", __iconNode$2n);
+const __iconNode$2m = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
 ];
-const RotateCcw$1 = createLucideIcon$1("rotate-ccw", __iconNode$2p);
-const __iconNode$2o = [
+const RotateCcw$1 = createLucideIcon$1("rotate-ccw", __iconNode$2m);
+const __iconNode$2l = [
   ["path", { d: "m13.5 8.5-5 5", key: "1cs55j" }],
   ["path", { d: "m8.5 8.5 5 5", key: "a8mexj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }],
   ["path", { d: "m21 21-4.3-4.3", key: "1qie3q" }]
 ];
-const SearchX$1 = createLucideIcon$1("search-x", __iconNode$2o);
-const __iconNode$2n = [
+const SearchX$1 = createLucideIcon$1("search-x", __iconNode$2l);
+const __iconNode$2k = [
   ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
 ];
-const Search$1 = createLucideIcon$1("search", __iconNode$2n);
-const __iconNode$2m = [
+const Search$1 = createLucideIcon$1("search", __iconNode$2k);
+const __iconNode$2j = [
   [
     "path",
     {
@@ -8806,8 +8806,8 @@ const __iconNode$2m = [
   ["rect", { x: "3", y: "14", width: "7", height: "7", rx: "1", key: "1bkyp8" }],
   ["circle", { cx: "17.5", cy: "17.5", r: "3.5", key: "w3z12y" }]
 ];
-const Shapes = createLucideIcon$1("shapes", __iconNode$2m);
-const __iconNode$2l = [
+const Shapes = createLucideIcon$1("shapes", __iconNode$2j);
+const __iconNode$2i = [
   [
     "path",
     {
@@ -8817,8 +8817,8 @@ const __iconNode$2l = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const ShieldCheck$1 = createLucideIcon$1("shield-check", __iconNode$2l);
-const __iconNode$2k = [
+const ShieldCheck$1 = createLucideIcon$1("shield-check", __iconNode$2i);
+const __iconNode$2h = [
   [
     "path",
     {
@@ -8830,8 +8830,8 @@ const __iconNode$2k = [
   ["path", { d: "M22 4h-4", key: "gwowj6" }],
   ["circle", { cx: "4", cy: "20", r: "2", key: "6kqj1y" }]
 ];
-const Sparkles$1 = createLucideIcon$1("sparkles", __iconNode$2k);
-const __iconNode$2j = [
+const Sparkles$1 = createLucideIcon$1("sparkles", __iconNode$2h);
+const __iconNode$2g = [
   ["polyline", { points: "14.5 17.5 3 6 3 3 6 3 17.5 14.5", key: "1hfsw2" }],
   ["line", { x1: "13", x2: "19", y1: "19", y2: "13", key: "1vrmhu" }],
   ["line", { x1: "16", x2: "20", y1: "16", y2: "20", key: "1bron3" }],
@@ -8841,27 +8841,27 @@ const __iconNode$2j = [
   ["line", { x1: "7", x2: "4", y1: "17", y2: "20", key: "pidxm4" }],
   ["line", { x1: "3", x2: "5", y1: "19", y2: "21", key: "1pehsh" }]
 ];
-const Swords = createLucideIcon$1("swords", __iconNode$2j);
-const __iconNode$2i = [
+const Swords = createLucideIcon$1("swords", __iconNode$2g);
+const __iconNode$2f = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["circle", { cx: "12", cy: "12", r: "6", key: "1vlfrh" }],
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }]
 ];
-const Target$1 = createLucideIcon$1("target", __iconNode$2i);
-const __iconNode$2h = [
+const Target$1 = createLucideIcon$1("target", __iconNode$2f);
+const __iconNode$2e = [
   ["path", { d: "M10 11v6", key: "nco0om" }],
   ["path", { d: "M14 11v6", key: "outv1u" }],
   ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6", key: "miytrc" }],
   ["path", { d: "M3 6h18", key: "d0wm0j" }],
   ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", key: "e791ji" }]
 ];
-const Trash2$1 = createLucideIcon$1("trash-2", __iconNode$2h);
-const __iconNode$2g = [
+const Trash2$1 = createLucideIcon$1("trash-2", __iconNode$2e);
+const __iconNode$2d = [
   ["path", { d: "M16 7h6v6", key: "box55l" }],
   ["path", { d: "m22 7-8.5 8.5-5-5L2 17", key: "1t1m79" }]
 ];
-const TrendingUp$1 = createLucideIcon$1("trending-up", __iconNode$2g);
-const __iconNode$2f = [
+const TrendingUp$1 = createLucideIcon$1("trending-up", __iconNode$2d);
+const __iconNode$2c = [
   [
     "path",
     {
@@ -8872,43 +8872,43 @@ const __iconNode$2f = [
   ["path", { d: "M12 9v4", key: "juzpu7" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const TriangleAlert$1 = createLucideIcon$1("triangle-alert", __iconNode$2f);
-const __iconNode$2e = [
+const TriangleAlert$1 = createLucideIcon$1("triangle-alert", __iconNode$2c);
+const __iconNode$2b = [
   ["path", { d: "M12 4v16", key: "1654pz" }],
   ["path", { d: "M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2", key: "e0r10z" }],
   ["path", { d: "M9 20h6", key: "s66wpe" }]
 ];
-const Type$1 = createLucideIcon$1("type", __iconNode$2e);
-const __iconNode$2d = [
+const Type$1 = createLucideIcon$1("type", __iconNode$2b);
+const __iconNode$2a = [
   ["path", { d: "M9 14 4 9l5-5", key: "102s5s" }],
   ["path", { d: "M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", key: "f3b9sd" }]
 ];
-const Undo2 = createLucideIcon$1("undo-2", __iconNode$2d);
-const __iconNode$2c = [
+const Undo2 = createLucideIcon$1("undo-2", __iconNode$2a);
+const __iconNode$29 = [
   ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
   ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
 ];
-const X$1 = createLucideIcon$1("x", __iconNode$2c);
-function _e(e2) {
+const X$1 = createLucideIcon$1("x", __iconNode$29);
+function _e$1(e2) {
   var r2, t2, o4 = "";
   if (typeof e2 == "string" || typeof e2 == "number") o4 += e2;
   else if (typeof e2 == "object") if (Array.isArray(e2)) {
     var n2 = e2.length;
-    for (r2 = 0; r2 < n2; r2++) e2[r2] && (t2 = _e(e2[r2])) && (o4 && (o4 += " "), o4 += t2);
+    for (r2 = 0; r2 < n2; r2++) e2[r2] && (t2 = _e$1(e2[r2])) && (o4 && (o4 += " "), o4 += t2);
   } else for (t2 in e2) e2[t2] && (o4 && (o4 += " "), o4 += t2);
   return o4;
 }
 function Ee$1() {
-  for (var e2, r2, t2 = 0, o4 = "", n2 = arguments.length; t2 < n2; t2++) (e2 = arguments[t2]) && (r2 = _e(e2)) && (o4 && (o4 += " "), o4 += r2);
+  for (var e2, r2, t2 = 0, o4 = "", n2 = arguments.length; t2 < n2; t2++) (e2 = arguments[t2]) && (r2 = _e$1(e2)) && (o4 && (o4 += " "), o4 += r2);
   return o4;
 }
-const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce = Ee$1, I = (e2, r2) => (t2) => {
+const ze = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce = Ee$1, I = (e2, r2) => (t2) => {
   var o4;
   if (r2?.variants == null) return Ce(e2, t2?.class, t2?.className);
   const { variants: n2, defaultVariants: a3 } = r2, s2 = Object.keys(n2).map((m3) => {
     const f2 = t2?.[m3], h4 = a3?.[m3];
     if (f2 === null) return null;
-    const x2 = ze$1(f2) || ze$1(h4);
+    const x2 = ze(f2) || ze(h4);
     return n2[m3][x2];
   }), c2 = t2 && Object.entries(t2).reduce((m3, f2) => {
     let [h4, x2] = f2;
@@ -9015,7 +9015,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
   }
   St(e2, r2, t2, o4);
 }, zt = (e2, r2, t2) => {
-  const o4 = e2 === "" ? r2 : Ge(r2, e2);
+  const o4 = e2 === "" ? r2 : Ge$1(r2, e2);
   o4.classGroupId = t2;
 }, Ct$1 = (e2, r2, t2, o4) => {
   if (Nt$1(e2)) {
@@ -9027,9 +9027,9 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
   const n2 = Object.entries(e2), a3 = n2.length;
   for (let s2 = 0; s2 < a3; s2++) {
     const [c2, d2] = n2[s2];
-    ue(d2, Ge(r2, c2), t2, o4);
+    ue(d2, Ge$1(r2, c2), t2, o4);
   }
-}, Ge = (e2, r2) => {
+}, Ge$1 = (e2, r2) => {
   let t2 = e2;
   const o4 = r2.split(re), n2 = o4.length;
   for (let a3 = 0; a3 < n2; a3++) {
@@ -9062,7 +9062,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
       a3 in t2 ? t2[a3] = s2 : n2(a3, s2);
     }
   };
-}, me = "!", Ne = ":", At = [], Re$1 = (e2, r2, t2, o4, n2) => ({
+}, me = "!", Ne$1 = ":", At = [], Re = (e2, r2, t2, o4, n2) => ({
   modifiers: e2,
   hasImportantModifier: r2,
   baseClassName: t2,
@@ -9080,7 +9080,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
     for (let S2 = 0; S2 < f2; S2++) {
       const v2 = n2[S2];
       if (s2 === 0 && c2 === 0) {
-        if (v2 === Ne) {
+        if (v2 === Ne$1) {
           a3.push(n2.slice(d2, S2)), d2 = S2 + 1;
           continue;
         }
@@ -9101,11 +9101,11 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
       h4.startsWith(me) && (x2 = h4.slice(1), P2 = true)
     );
     const L2 = m3 && m3 > d2 ? m3 - d2 : void 0;
-    return Re$1(a3, P2, x2, L2);
+    return Re(a3, P2, x2, L2);
   };
   if (r2) {
-    const n2 = r2 + Ne, a3 = o4;
-    o4 = (s2) => s2.startsWith(n2) ? a3(s2.slice(n2.length)) : Re$1(At, false, s2, void 0, true);
+    const n2 = r2 + Ne$1, a3 = o4;
+    o4 = (s2) => s2.startsWith(n2) ? a3(s2.slice(n2.length)) : Re(At, false, s2, void 0, true);
   }
   if (t2) {
     const n2 = o4;
@@ -9205,18 +9205,18 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
 }, Et = [], y = (e2) => {
   const r2 = (t2) => t2[e2] || Et;
   return r2.isThemeGetter = true, r2;
-}, We = /^\[(?:(\w[\w-]*):)?(.+)\]$/i, Be$1 = /^\((?:(\w[\w-]*):)?(.+)\)$/i, Mt = /^\d+(?:\.\d+)?\/\d+(?:\.\d+)?$/, Ot$1 = /^(\d+(\.\d+)?)?(xs|sm|md|lg|xl)$/, Gt = /\d+(%|px|r?em|[sdl]?v([hwib]|min|max)|pt|pc|in|cm|mm|cap|ch|ex|r?lh|cq(w|h|i|b|min|max))|\b(calc|min|max|clamp)\(.+\)|^0$/, Ft$1 = /^(rgba?|hsla?|hwb|(ok)?(lab|lch)|color-mix)\(.+\)$/, Wt = /^(inset_)?-?((\d+)?\.?(\d+)[a-z]+|0)_-?((\d+)?\.?(\d+)[a-z]+|0)/, Bt = /^(url|image|image-set|cross-fade|element|(repeating-)?(linear|radial|conic)-gradient)\(.+\)$/, T2 = (e2) => Mt.test(e2), p = (e2) => !!e2 && !Number.isNaN(Number(e2)), _ = (e2) => !!e2 && Number.isInteger(Number(e2)), de$1 = (e2) => e2.endsWith("%") && p(e2.slice(0, -1)), j = (e2) => Ot$1.test(e2), $e = () => true, $t = (e2) => (
+}, We$1 = /^\[(?:(\w[\w-]*):)?(.+)\]$/i, Be = /^\((?:(\w[\w-]*):)?(.+)\)$/i, Mt = /^\d+(?:\.\d+)?\/\d+(?:\.\d+)?$/, Ot$1 = /^(\d+(\.\d+)?)?(xs|sm|md|lg|xl)$/, Gt = /\d+(%|px|r?em|[sdl]?v([hwib]|min|max)|pt|pc|in|cm|mm|cap|ch|ex|r?lh|cq(w|h|i|b|min|max))|\b(calc|min|max|clamp)\(.+\)|^0$/, Ft$1 = /^(rgba?|hsla?|hwb|(ok)?(lab|lch)|color-mix)\(.+\)$/, Wt = /^(inset_)?-?((\d+)?\.?(\d+)[a-z]+|0)_-?((\d+)?\.?(\d+)[a-z]+|0)/, Bt = /^(url|image|image-set|cross-fade|element|(repeating-)?(linear|radial|conic)-gradient)\(.+\)$/, T2 = (e2) => Mt.test(e2), p = (e2) => !!e2 && !Number.isNaN(Number(e2)), _ = (e2) => !!e2 && Number.isInteger(Number(e2)), de = (e2) => e2.endsWith("%") && p(e2.slice(0, -1)), j = (e2) => Ot$1.test(e2), $e = () => true, $t = (e2) => (
   // `colorFunctionRegex` check is necessary because color functions can have percentages in them which which would be incorrectly classified as lengths.
   // For example, `hsl(0 0% 0%)` would be classified as a length without this check.
   // I could also use lookbehind assertion in `lengthUnitRegex` but that isn't supported widely enough.
   Gt.test(e2) && !Ft$1.test(e2)
-), be = () => false, Dt = (e2) => Wt.test(e2), Ut$1 = (e2) => Bt.test(e2), Yt = (e2) => !i(e2) && !l(e2), qt = (e2) => E(e2, Ye, be), i = (e2) => We.test(e2), F = (e2) => E(e2, qe$1, $t), Ae = (e2) => E(e2, tr, p), Ht$1 = (e2) => E(e2, Xe, $e), Xt = (e2) => E(e2, He$1, be), Ve$1 = (e2) => E(e2, De, be), Zt$1 = (e2) => E(e2, Ue$1, Ut$1), ee = (e2) => E(e2, Ze$1, Dt), l = (e2) => Be$1.test(e2), q = (e2) => W(e2, qe$1), Jt$1 = (e2) => W(e2, He$1), Ie$1 = (e2) => W(e2, De), Kt = (e2) => W(e2, Ye), Qt$1 = (e2) => W(e2, Ue$1), te = (e2) => W(e2, Ze$1, true), er = (e2) => W(e2, Xe, true), E = (e2, r2, t2) => {
-  const o4 = We.exec(e2);
+), be = () => false, Dt = (e2) => Wt.test(e2), Ut$1 = (e2) => Bt.test(e2), Yt = (e2) => !i(e2) && !l(e2), qt = (e2) => E(e2, Ye, be), i = (e2) => We$1.test(e2), F = (e2) => E(e2, qe$1, $t), Ae$1 = (e2) => E(e2, tr, p), Ht$1 = (e2) => E(e2, Xe, $e), Xt = (e2) => E(e2, He$1, be), Ve = (e2) => E(e2, De, be), Zt = (e2) => E(e2, Ue, Ut$1), ee = (e2) => E(e2, Ze$1, Dt), l = (e2) => Be.test(e2), q = (e2) => W(e2, qe$1), Jt$1 = (e2) => W(e2, He$1), Ie = (e2) => W(e2, De), Kt$1 = (e2) => W(e2, Ye), Qt$1 = (e2) => W(e2, Ue), te = (e2) => W(e2, Ze$1, true), er = (e2) => W(e2, Xe, true), E = (e2, r2, t2) => {
+  const o4 = We$1.exec(e2);
   return o4 ? o4[1] ? r2(o4[1]) : t2(o4[2]) : false;
 }, W = (e2, r2, t2 = false) => {
-  const o4 = Be$1.exec(e2);
+  const o4 = Be.exec(e2);
   return o4 ? o4[1] ? r2(o4[1]) : t2 : false;
-}, De = (e2) => e2 === "position" || e2 === "percentage", Ue$1 = (e2) => e2 === "image" || e2 === "url", Ye = (e2) => e2 === "length" || e2 === "size" || e2 === "bg-size", qe$1 = (e2) => e2 === "length", tr = (e2) => e2 === "number", He$1 = (e2) => e2 === "family-name", Xe = (e2) => e2 === "number" || e2 === "weight", Ze$1 = (e2) => e2 === "shadow", rr = () => {
+}, De = (e2) => e2 === "position" || e2 === "percentage", Ue = (e2) => e2 === "image" || e2 === "url", Ye = (e2) => e2 === "length" || e2 === "size" || e2 === "bg-size", qe$1 = (e2) => e2 === "length", tr = (e2) => e2 === "number", He$1 = (e2) => e2 === "family-name", Xe = (e2) => e2 === "number" || e2 === "weight", Ze$1 = (e2) => e2 === "shadow", rr = () => {
   const e2 = y("color"), r2 = y("font"), t2 = y("text"), o4 = y("font-weight"), n2 = y("tracking"), a3 = y("leading"), s2 = y("breakpoint"), c2 = y("container"), d2 = y("spacing"), m3 = y("radius"), f2 = y("shadow"), h4 = y("inset-shadow"), x2 = y("text-shadow"), P2 = y("drop-shadow"), L2 = y("blur"), S2 = y("perspective"), v2 = y("aspect"), M2 = y("ease"), H2 = y("animate"), U2 = () => ["auto", "avoid", "all", "avoid-page", "page", "left", "right", "column"], B2 = () => [
     "center",
     "top",
@@ -9237,13 +9237,13 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
     "left-bottom"
   ], $2 = () => [...B2(), l, i], O2 = () => ["auto", "hidden", "clip", "visible", "scroll"], Y2 = () => ["auto", "contain", "none"], u2 = () => [l, i, d2], R2 = () => [T2, "full", "auto", ...u2()], fe2 = () => [_, "none", "subgrid", l, i], ge2 = () => ["auto", {
     span: ["full", _, l, i]
-  }, _, l, i], X2 = () => [_, "auto", l, i], he2 = () => ["auto", "min", "max", "fr", l, i], ne2 = () => ["start", "end", "center", "between", "around", "evenly", "stretch", "baseline", "center-safe", "end-safe"], D2 = () => ["start", "end", "center", "stretch", "center-safe", "end-safe"], A2 = () => ["auto", ...u2()], G2 = () => [T2, "auto", "full", "dvw", "dvh", "lvw", "lvh", "svw", "svh", "min", "max", "fit", ...u2()], ae = () => [T2, "screen", "full", "dvw", "lvw", "svw", "min", "max", "fit", ...u2()], se = () => [T2, "screen", "full", "lh", "dvh", "lvh", "svh", "min", "max", "fit", ...u2()], b2 = () => [e2, l, i], xe2 = () => [...B2(), Ie$1, Ve$1, {
+  }, _, l, i], X2 = () => [_, "auto", l, i], he2 = () => ["auto", "min", "max", "fr", l, i], ne2 = () => ["start", "end", "center", "between", "around", "evenly", "stretch", "baseline", "center-safe", "end-safe"], D2 = () => ["start", "end", "center", "stretch", "center-safe", "end-safe"], A2 = () => ["auto", ...u2()], G2 = () => [T2, "auto", "full", "dvw", "dvh", "lvw", "lvh", "svw", "svh", "min", "max", "fit", ...u2()], ae2 = () => [T2, "screen", "full", "dvw", "lvw", "svw", "min", "max", "fit", ...u2()], se = () => [T2, "screen", "full", "lh", "dvh", "lvh", "svh", "min", "max", "fit", ...u2()], b2 = () => [e2, l, i], xe2 = () => [...B2(), Ie, Ve, {
     position: [l, i]
   }], ye2 = () => ["no-repeat", {
     repeat: ["", "x", "y", "space", "round"]
-  }], ke = () => ["auto", "cover", "contain", Kt, qt, {
+  }], ke2 = () => ["auto", "cover", "contain", Kt$1, qt, {
     size: [l, i]
-  }], ie = () => [de$1, q, F], w2 = () => [
+  }], ie = () => [de, q, F], w2 = () => [
     // Deprecated since Tailwind CSS v4.0.0
     "",
     "none",
@@ -9251,7 +9251,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
     m3,
     l,
     i
-  ], z2 = () => ["", p, q, F], Z2 = () => ["solid", "dashed", "dotted", "double"], ve2 = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], k2 = () => [p, de$1, Ie$1, Ve$1], we2 = () => [
+  ], z2 = () => ["", p, q, F], Z2 = () => ["solid", "dashed", "dotted", "double"], ve2 = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], k2 = () => [p, de, Ie, Ve], we2 = () => [
     // Deprecated since Tailwind CSS v4.0.0
     "",
     "none",
@@ -9943,21 +9943,21 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/width
        */
       "inline-size": [{
-        inline: ["auto", ...ae()]
+        inline: ["auto", ...ae2()]
       }],
       /**
        * Min-Inline Size
        * @see https://tailwindcss.com/docs/min-width
        */
       "min-inline-size": [{
-        "min-inline": ["auto", ...ae()]
+        "min-inline": ["auto", ...ae2()]
       }],
       /**
        * Max-Inline Size
        * @see https://tailwindcss.com/docs/max-width
        */
       "max-inline-size": [{
-        "max-inline": ["none", ...ae()]
+        "max-inline": ["none", ...ae2()]
       }],
       /**
        * Block Size
@@ -10071,7 +10071,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/font-stretch
        */
       "font-stretch": [{
-        "font-stretch": ["ultra-condensed", "extra-condensed", "condensed", "semi-condensed", "normal", "semi-expanded", "expanded", "extra-expanded", "ultra-expanded", de$1, i]
+        "font-stretch": ["ultra-condensed", "extra-condensed", "condensed", "semi-condensed", "normal", "semi-expanded", "expanded", "extra-expanded", "ultra-expanded", de, i]
       }],
       /**
        * Font Family
@@ -10129,7 +10129,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/line-clamp
        */
       "line-clamp": [{
-        "line-clamp": [p, "none", l, Ae]
+        "line-clamp": [p, "none", l, Ae$1]
       }],
       /**
        * Line Height
@@ -10327,7 +10327,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/background-size
        */
       "bg-size": [{
-        bg: ke()
+        bg: ke2()
       }],
       /**
        * Background Image
@@ -10340,7 +10340,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
           }, _, l, i],
           radial: ["", l, i],
           conic: [_, l, i]
-        }, Qt$1, Zt$1]
+        }, Qt$1, Zt]
       }],
       /**
        * Background Color
@@ -11032,7 +11032,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/mask-size
        */
       "mask-size": [{
-        mask: ke()
+        mask: ke2()
       }],
       /**
        * Mask Type
@@ -11770,7 +11770,7 @@ const ze$1 = (e2) => typeof e2 == "boolean" ? `${e2}` : e2 === 0 ? "0" : e2, Ce 
        * @see https://tailwindcss.com/docs/stroke-width
        */
       "stroke-w": [{
-        stroke: [p, q, F, Ae]
+        stroke: [p, q, F, Ae$1]
       }],
       /**
        * Stroke
@@ -12123,7 +12123,9 @@ const gr = I(
   }
 ), Vr$1 = I(
   // Placeholder tones: gray-400 was 2.6:1 on white, under AA (2026-11-08 contrast audit).
-  "w-full !bg-transparent !border-0 !shadow-none !outline-none !ring-0 leading-none focus:outline-none placeholder:text-gray-500 dark:placeholder:text-gray-400 dark:text-white",
+  // The dark text and placeholder need `!`: forms.css colors them #2c3338 and #646970,
+  // which read 1.4:1 and 3.2:1 on the dark field in wp-admin (2026-11-21).
+  "w-full !bg-transparent !border-0 !shadow-none !outline-none !ring-0 leading-none focus:outline-none placeholder:text-gray-500 dark:placeholder:text-gray-400! dark:text-white!",
   {
     variants: {
       size: {
@@ -12702,7 +12704,7 @@ const WP_LOCALE_CATALOG = [
 function otherWpLocales() {
   return WP_LOCALE_CATALOG.filter((entry) => resolveLanguageSupport(entry.value) === "ai_only");
 }
-const Yn = I(
+const Qn = I(
   "relative flex shrink-0 overflow-hidden rounded-full",
   {
     variants: {
@@ -12717,15 +12719,15 @@ const Yn = I(
       size: "md"
     }
   }
-), _r = window.wp.element.forwardRef(
-  ({ className: t2, size: r2, ...a3 }, l2) => /* @__PURE__ */ window.wp.element.jsx("span", { ref: l2, className: N(Yn({ size: r2 }), t2), ...a3 })
+), Ar = window.wp.element.forwardRef(
+  ({ className: t2, size: r2, ...a3 }, l2) => /* @__PURE__ */ window.wp.element.jsx("span", { ref: l2, className: N(Qn({ size: r2 }), t2), ...a3 })
 );
-_r.displayName = "Avatar";
-const Ar = window.wp.element.forwardRef(
+Ar.displayName = "Avatar";
+const Ir = window.wp.element.forwardRef(
   ({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx("img", { ref: a3, className: N("aspect-square h-full w-full", t2), alt: "", ...r2 })
 );
-Ar.displayName = "AvatarImage";
-const Ir = window.wp.element.forwardRef(
+Ir.displayName = "AvatarImage";
+const Sr = window.wp.element.forwardRef(
   ({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
     "span",
     {
@@ -12738,12 +12740,12 @@ const Ir = window.wp.element.forwardRef(
     }
   )
 );
-Ir.displayName = "AvatarFallback";
-Object.assign(_r, {
-  Image: Ar,
-  Fallback: Ir
+Sr.displayName = "AvatarFallback";
+Object.assign(Ar, {
+  Image: Ir,
+  Fallback: Sr
 });
-const Er = window.wp.element.createContext({ size: "md" }), Sr = ({
+const Er = window.wp.element.createContext({ size: "md" }), Dr = ({
   open: t2,
   onClose: r2,
   children: a3,
@@ -12770,12 +12772,12 @@ const Er = window.wp.element.createContext({ size: "md" }), Sr = ({
   ),
   /* @__PURE__ */ window.wp.element.jsx("div", { className: "fixed inset-0 overflow-y-auto", children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex min-h-full w-full items-center justify-center p-4", children: a3 }) })
 ] }) }) });
-Sr.displayName = "Dialog.Root";
-const Dr = window.wp.element.forwardRef(
+Dr.displayName = "Dialog.Root";
+const Mr = window.wp.element.forwardRef(
   (t2, r2) => /* @__PURE__ */ window.wp.element.jsx(Rr, { ref: r2, ...t2 })
 );
-Dr.displayName = "Dialog.Trigger";
-const Mr = window.wp.element.forwardRef(
+Mr.displayName = "Dialog.Trigger";
+const Pr = window.wp.element.forwardRef(
   ({ className: t2, children: r2, ...a3 }, l2) => {
     const { size: i2 } = window.wp.element.useContext(Er);
     return (
@@ -12791,7 +12793,7 @@ const Mr = window.wp.element.forwardRef(
           leaveFrom: "opacity-100 scale-100 translate-y-0",
           leaveTo: "opacity-0 scale-95 translate-y-4 sm:translate-y-0",
           children: /* @__PURE__ */ window.wp.element.jsx(
-            ze$2,
+            ze$1,
             {
               ref: l2,
               className: N(
@@ -12820,10 +12822,10 @@ const Mr = window.wp.element.forwardRef(
     );
   }
 );
-Mr.displayName = "Dialog.Content";
-const Pr = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mb-5 text-center sm:text-left", t2), ...r2 });
-Pr.displayName = "Dialog.Header";
-const $r = window.wp.element.forwardRef(
+Pr.displayName = "Dialog.Content";
+const $r = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mb-5 text-center sm:text-left", t2), ...r2 });
+$r.displayName = "Dialog.Header";
+const Br = window.wp.element.forwardRef(
   ({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
     Qe$1,
     {
@@ -12838,8 +12840,8 @@ const $r = window.wp.element.forwardRef(
     }
   )
 );
-$r.displayName = "Dialog.Title";
-const Br = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
+Br.displayName = "Dialog.Title";
+const Fr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
   M$5,
   {
     ref: a3,
@@ -12847,10 +12849,10 @@ const Br = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__
     ...r2
   }
 ));
-Br.displayName = "Dialog.Description";
-const Fr = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mt-4", t2), ...r2 });
-Fr.displayName = "Dialog.Body";
-const jr = ({ className: t2, ...r2 }) => (
+Fr.displayName = "Dialog.Description";
+const jr = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mt-4", t2), ...r2 });
+jr.displayName = "Dialog.Body";
+const Or = ({ className: t2, ...r2 }) => (
   // flex-wrap: buttons never shrink (`text-nowrap`) and the panel clips
   // (`overflow-hidden`), so a footer row that outgrows a `md` panel —
   // long labels, longer de/fr translations — must wrap to a second row
@@ -12866,20 +12868,20 @@ const jr = ({ className: t2, ...r2 }) => (
     }
   )
 );
-jr.displayName = "Dialog.Footer";
-const Or = window.wp.element.forwardRef(
+Or.displayName = "Dialog.Footer";
+const Hr = window.wp.element.forwardRef(
   ({ ...t2 }, r2) => /* @__PURE__ */ window.wp.element.jsx(cr, { ref: r2, ...t2 })
 );
-Or.displayName = "Dialog.Close";
-const de = {
-  Root: Sr,
-  Content: Mr,
-  Header: Pr,
-  Title: $r,
-  Description: Br,
-  Body: Fr,
-  Footer: jr
-}, xs = ({
+Hr.displayName = "Dialog.Close";
+const ae = {
+  Root: Dr,
+  Content: Pr,
+  Header: $r,
+  Title: Br,
+  Description: Fr,
+  Body: jr,
+  Footer: Or
+}, bs = ({
   isOpen: t2,
   onClose: r2,
   onConfirm: a3,
@@ -12889,13 +12891,13 @@ const de = {
   icon: o4,
   size: d2 = "md",
   children: u2,
-  loading: m3 = false,
+  loading: h4 = false,
   confirmButtonProps: k2 = {},
-  cancelButtonProps: h4 = {},
-  initialFocus: y2
+  cancelButtonProps: m3 = {},
+  initialFocus: w2
 }) => {
-  const p2 = o4 ?? (s2 === "primary" ? ShieldCheck$1 : TriangleAlert$1), L2 = k2.label || "Confirm", f2 = k2.variant || (s2 === "danger" ? "danger" : s2 === "neutral" ? "secondary" : "primary"), g2 = h4.label || "Cancel";
-  return /* @__PURE__ */ window.wp.element.jsx(de.Root, { open: t2, onClose: r2, size: d2, children: /* @__PURE__ */ window.wp.element.jsxs(de.Content, { children: [
+  const p2 = o4 ?? (s2 === "primary" ? ShieldCheck$1 : TriangleAlert$1), T3 = k2.label || "Confirm", b2 = k2.variant || (s2 === "danger" ? "danger" : s2 === "neutral" ? "secondary" : "primary"), g2 = m3.label || "Cancel";
+  return /* @__PURE__ */ window.wp.element.jsx(ae.Root, { open: t2, onClose: r2, size: d2, children: /* @__PURE__ */ window.wp.element.jsxs(ae.Content, { children: [
     /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex gap-4", children: [
       /* @__PURE__ */ window.wp.element.jsx(
         "div",
@@ -12918,30 +12920,30 @@ const de = {
         }
       ),
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "grow", children: [
-        /* @__PURE__ */ window.wp.element.jsx(de.Header, { className: "mb-2 text-left", children: /* @__PURE__ */ window.wp.element.jsx(de.Title, { children: l2 }) }),
-        /* @__PURE__ */ window.wp.element.jsx(de.Description, { children: i2 }),
+        /* @__PURE__ */ window.wp.element.jsx(ae.Header, { className: "mb-2 text-left", children: /* @__PURE__ */ window.wp.element.jsx(ae.Title, { children: l2 }) }),
+        /* @__PURE__ */ window.wp.element.jsx(ae.Description, { children: i2 }),
         u2
       ] })
     ] }),
-    /* @__PURE__ */ window.wp.element.jsxs(de.Footer, { children: [
+    /* @__PURE__ */ window.wp.element.jsxs(ae.Footer, { children: [
       /* @__PURE__ */ window.wp.element.jsx(
         Rr,
         {
           variant: "secondary",
           onClick: r2,
-          disabled: m3,
-          ...y2 === "cancel" ? { "data-autofocus": true } : {},
+          disabled: h4,
+          ...w2 === "cancel" ? { "data-autofocus": true } : {},
           children: g2
         }
       ),
-      /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: f2, onClick: a3, loading: m3, children: [
+      /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: b2, onClick: a3, loading: h4, children: [
         k2.icon && /* @__PURE__ */ window.wp.element.jsx("span", { className: "mr-2", children: k2.icon }),
-        m3 ? "Loading..." : L2
+        h4 ? "Loading..." : T3
       ] })
     ] })
   ] }) });
 }, he = 8;
-function Qn(t2, r2, a3) {
+function Jn(t2, r2, a3) {
   let l2 = 0, i2 = 0;
   switch (a3) {
     case "top":
@@ -12983,51 +12985,51 @@ function Qn(t2, r2, a3) {
   }
   return { top: l2, left: i2 };
 }
-const ve = ({
+const ye = ({
   children: t2,
   title: r2,
   position: a3 = "bottom",
   className: l2 = ""
 }) => {
-  const i2 = window.wp.element.useRef(null), s2 = window.wp.element.useRef(null), [o4, d2] = window.wp.element.useState(false), u2 = window.wp.element.useRef(Nr()).current, m3 = () => d2(true), k2 = () => d2(false);
+  const i2 = window.wp.element.useRef(null), s2 = window.wp.element.useRef(null), [o4, d2] = window.wp.element.useState(false), u2 = window.wp.element.useRef(Nr()).current, h4 = () => d2(true), k2 = () => d2(false);
   window.wp.element.useEffect(() => {
     if (!o4 || !i2.current) return;
-    const f2 = i2.current, g2 = s2.current, b2 = () => {
-      const T3 = f2.getBoundingClientRect(), N2 = g2.getBoundingClientRect(), { top: E2, left: S2 } = Qn(
-        T3,
+    const b2 = i2.current, g2 = s2.current, f2 = () => {
+      const C2 = b2.getBoundingClientRect(), N2 = g2.getBoundingClientRect(), { top: S2, left: E2 } = Jn(
+        C2,
         N2,
         a3
       );
-      g2.style.top = `${E2}px`, g2.style.left = `${S2}px`;
+      g2.style.top = `${S2}px`, g2.style.left = `${E2}px`;
     };
-    b2();
-    const z2 = new ResizeObserver(b2);
-    return z2.observe(f2), window.addEventListener("scroll", b2, true), window.addEventListener("resize", b2), () => {
-      z2.disconnect(), window.removeEventListener("scroll", b2, true), window.removeEventListener("resize", b2);
+    f2();
+    const z2 = new ResizeObserver(f2);
+    return z2.observe(b2), window.addEventListener("scroll", f2, true), window.addEventListener("resize", f2), () => {
+      z2.disconnect(), window.removeEventListener("scroll", f2, true), window.removeEventListener("resize", f2);
     };
   }, [o4, a3]);
-  function h4(f2, g2) {
-    return (b2) => {
-      t2.props[f2]?.(b2), g2(b2);
+  function m3(b2, g2) {
+    return (f2) => {
+      t2.props[b2]?.(f2), g2(f2);
     };
   }
-  const y2 = {
-    onMouseEnter: h4("onMouseEnter", (f2) => {
-      i2.current = f2.currentTarget, m3();
+  const w2 = {
+    onMouseEnter: m3("onMouseEnter", (b2) => {
+      i2.current = b2.currentTarget, h4();
     }),
-    onMouseLeave: h4("onMouseLeave", k2),
-    onFocus: h4("onFocus", (f2) => {
-      i2.current = f2.currentTarget, m3();
+    onMouseLeave: m3("onMouseLeave", k2),
+    onFocus: m3("onFocus", (b2) => {
+      i2.current = b2.currentTarget, h4();
     }),
-    onBlur: h4("onBlur", k2),
+    onBlur: m3("onBlur", k2),
     "aria-describedby": u2,
     // Pass the forwarded ref if the child supports it – harmless if not
-    ref: (f2) => {
-      i2.current = f2;
+    ref: (b2) => {
+      i2.current = b2;
       const { ref: g2 } = t2;
-      typeof g2 == "function" ? g2(f2) : g2 && typeof g2 == "object" && (g2.current = f2);
+      typeof g2 == "function" ? g2(b2) : g2 && typeof g2 == "object" && (g2.current = b2);
     }
-  }, p2 = window.wp.element.cloneElement(t2, y2), L2 = o4 && typeof document < "u" && window.wp.element.createPortal(
+  }, p2 = window.wp.element.cloneElement(t2, w2), T3 = o4 && typeof document < "u" && window.wp.element.createPortal(
     /* @__PURE__ */ window.wp.element.jsx(
       "div",
       {
@@ -13047,9 +13049,9 @@ const ve = ({
   );
   return /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
     p2,
-    L2
+    T3
   ] });
-}, Jn = I(
+}, el = I(
   [
     // Layout — shape only. Padding moves into the size axis so `sm`
     // can breathe a little more than `xs`.
@@ -13217,12 +13219,12 @@ const ve = ({
       size: "xs"
     }
   }
-), Be = window.wp.element.forwardRef(
+), He = window.wp.element.forwardRef(
   ({ className: t2, intent: r2, variant: a3, size: l2, dot: i2, dotPulse: s2, children: o4, ...d2 }, u2) => /* @__PURE__ */ window.wp.element.jsxs(
     "span",
     {
       ref: u2,
-      className: N(Jn({ intent: r2, variant: a3, size: l2 }), t2),
+      className: N(el({ intent: r2, variant: a3, size: l2 }), t2),
       ...d2,
       children: [
         (i2 || s2) && /* @__PURE__ */ window.wp.element.jsx(
@@ -13241,8 +13243,8 @@ const ve = ({
     }
   )
 );
-Be.displayName = "Badge";
-const Hr = ({ children: t2, className: r2, ...a3 }) => {
+He.displayName = "Badge";
+const Vr = ({ children: t2, className: r2, ...a3 }) => {
   const l2 = window.wp.element.Children.toArray(t2).filter(Boolean);
   return /* @__PURE__ */ window.wp.element.jsx(
     "nav",
@@ -13264,8 +13266,8 @@ const Hr = ({ children: t2, className: r2, ...a3 }) => {
     }
   );
 };
-Hr.displayName = "Breadcrumbs";
-const Vr = ({ children: t2, current: r2, asChild: a3, className: l2 }) => {
+Vr.displayName = "Breadcrumbs";
+const Ur = ({ children: t2, current: r2, asChild: a3, className: l2 }) => {
   if (r2)
     return /* @__PURE__ */ window.wp.element.jsx("li", { className: "flex min-w-0 items-center", children: /* @__PURE__ */ window.wp.element.jsx(
       "span",
@@ -13281,9 +13283,9 @@ const Vr = ({ children: t2, current: r2, asChild: a3, className: l2 }) => {
   );
   return /* @__PURE__ */ window.wp.element.jsx("li", { className: "flex shrink-0 items-center", children: a3 ? /* @__PURE__ */ window.wp.element.jsx(cr, { className: i2, children: t2 }) : /* @__PURE__ */ window.wp.element.jsx("span", { className: i2, children: t2 }) });
 };
-Vr.displayName = "Breadcrumbs.Item";
-Object.assign(Hr, { Item: Vr });
-const el = I(
+Ur.displayName = "Breadcrumbs.Item";
+Object.assign(Vr, { Item: Ur });
+const tl = I(
   [
     "pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded-xl border p-4 shadow-lg",
     // Transitions — ease-out for entrance, ease-in for exit
@@ -13309,7 +13311,7 @@ const el = I(
       intent: "default"
     }
   }
-), tl = {
+), rl = {
   default: "text-gray-500 dark:text-gray-400",
   success: "text-emerald-500 dark:text-emerald-400",
   error: "text-red-500 dark:text-red-400",
@@ -13321,7 +13323,7 @@ const el = I(
   warning: TriangleAlert$1,
   info: Info$1,
   default: Info$1
-}, rl = 300, al = window.wp.element.memo(function({
+}, al = 300, nl = window.wp.element.memo(function({
   id: r2,
   title: a3,
   message: l2,
@@ -13332,38 +13334,38 @@ const el = I(
   dismissible: d2,
   onDismiss: u2
 }) {
-  const [m3, k2] = window.wp.element.useState(false), [h4, y2] = window.wp.element.useState(false), [p2, L2] = window.wp.element.useState(null), f2 = window.wp.element.useCallback(() => {
-    k2(false), setTimeout(() => u2(r2), rl);
+  const [h4, k2] = window.wp.element.useState(false), [m3, w2] = window.wp.element.useState(false), [p2, T3] = window.wp.element.useState(null), b2 = window.wp.element.useCallback(() => {
+    k2(false), setTimeout(() => u2(r2), al);
   }, [r2, u2]);
   window.wp.element.useEffect(() => {
-    const b2 = setTimeout(() => k2(true), 10);
-    return () => clearTimeout(b2);
+    const f2 = setTimeout(() => k2(true), 10);
+    return () => clearTimeout(f2);
   }, []), window.wp.element.useEffect(() => {
-    if (h4 || !s2) {
-      p2 && (clearTimeout(p2), L2(null));
+    if (m3 || !s2) {
+      p2 && (clearTimeout(p2), T3(null));
       return;
     }
-    const b2 = setTimeout(() => {
-      f2();
+    const f2 = setTimeout(() => {
+      b2();
     }, s2);
-    return L2(b2), () => {
-      clearTimeout(b2);
+    return T3(f2), () => {
+      clearTimeout(f2);
     };
-  }, [r2, s2, f2, h4]);
+  }, [r2, s2, b2, m3]);
   const g2 = Ft[i2] || Ft.default;
   return /* @__PURE__ */ window.wp.element.jsxs(
     "div",
     {
       role: "status",
       "aria-live": "polite",
-      onMouseEnter: () => y2(true),
-      onMouseLeave: () => y2(false),
+      onMouseEnter: () => w2(true),
+      onMouseLeave: () => w2(false),
       className: N(
-        el({ intent: i2 }),
-        m3 ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0"
+        tl({ intent: i2 }),
+        h4 ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0"
       ),
       children: [
-        /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mt-0.5 shrink-0", tl[i2]), children: /* @__PURE__ */ window.wp.element.jsx(g2, { size: 20, strokeWidth: 2.5 }) }),
+        /* @__PURE__ */ window.wp.element.jsx("div", { className: N("mt-0.5 shrink-0", rl[i2]), children: /* @__PURE__ */ window.wp.element.jsx(g2, { size: 20, strokeWidth: 2.5 }) }),
         /* @__PURE__ */ window.wp.element.jsxs("div", { className: "min-w-0 flex-1", children: [
           a3 && /* @__PURE__ */ window.wp.element.jsx("div", { className: "mb-1 text-sm leading-tight font-bold", children: a3 }),
           /* @__PURE__ */ window.wp.element.jsx("div", { className: "text-sm leading-relaxed text-neutral-600 dark:text-neutral-300", children: l2 }),
@@ -13380,7 +13382,7 @@ const el = I(
           "button",
           {
             "aria-label": "Close",
-            onClick: f2,
+            onClick: b2,
             className: "-mt-1 -mr-1 shrink-0 cursor-pointer rounded-lg p-1.5 text-neutral-400 transition-all duration-fast ease-out hover:bg-neutral-100 hover:text-neutral-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:shadow-[0_0_0_4px_rgba(99,102,241,0.15)] dark:hover:bg-neutral-800 dark:hover:text-white",
             children: /* @__PURE__ */ window.wp.element.jsx(X$1, { size: 16 })
           }
@@ -13388,7 +13390,7 @@ const el = I(
       ]
     }
   );
-}), nl = (t2) => ({
+}), ll = (t2) => ({
   "top-left": "top-8 left-0",
   "top-center": "top-8 left-1/2 -translate-x-1/2",
   "top-right": "top-8 right-0",
@@ -13396,7 +13398,7 @@ const el = I(
   "bottom-center": "bottom-0 left-1/2 -translate-x-1/2",
   "bottom-right": "bottom-0 right-0"
 })[t2];
-function ll({ toasts: t2, onDismiss: r2, placement: a3, offset: l2 = 4 }) {
+function il({ toasts: t2, onDismiss: r2, placement: a3, offset: l2 = 4 }) {
   if (t2.length === 0)
     return null;
   const i2 = {
@@ -13410,16 +13412,16 @@ function ll({ toasts: t2, onDismiss: r2, placement: a3, offset: l2 = 4 }) {
       className: N(
         "pointer-events-none fixed z-100 flex w-full max-w-105 flex-col gap-3",
         // pointer-events-none lets clicks pass through gaps
-        nl(a3),
+        ll(a3),
         a3.includes("bottom") ? "flex-col-reverse" : "flex-col"
         // Stack direction
       ),
       style: i2,
-      children: t2.map((s2) => /* @__PURE__ */ window.wp.element.jsx(al, { ...s2, onDismiss: r2 }, s2.id))
+      children: t2.map((s2) => /* @__PURE__ */ window.wp.element.jsx(nl, { ...s2, onDismiss: r2 }, s2.id))
     }
   );
 }
-class il {
+class sl {
   listeners = [];
   on = (r2) => {
     this.listeners.push(r2);
@@ -13431,24 +13433,24 @@ class il {
     this.listeners.forEach((a3) => a3(r2));
   };
 }
-const ze = new il(), gs = {
-  show: (t2) => ze.emit(t2),
-  success: (t2, r2) => ze.emit({ ...r2, message: t2, severity: "success" }),
-  error: (t2, r2) => ze.emit({ ...r2, message: t2, severity: "error" }),
-  warning: (t2, r2) => ze.emit({ ...r2, message: t2, severity: "warning" }),
-  info: (t2, r2) => ze.emit({ ...r2, message: t2, severity: "info" })
-}, jt = ze, Ur = window.wp.element.createContext(null), sl = 5e3, dl = 5, ol = 4;
-function ks({
+const Ae = new sl(), vs = {
+  show: (t2) => Ae.emit(t2),
+  success: (t2, r2) => Ae.emit({ ...r2, message: t2, severity: "success" }),
+  error: (t2, r2) => Ae.emit({ ...r2, message: t2, severity: "error" }),
+  warning: (t2, r2) => Ae.emit({ ...r2, message: t2, severity: "warning" }),
+  info: (t2, r2) => Ae.emit({ ...r2, message: t2, severity: "info" })
+}, jt = Ae, Kr = window.wp.element.createContext(null), dl = 5e3, ol = 5, cl = 4;
+function ys({
   children: t2,
   placement: r2 = "top-right",
-  defaultDuration: a3 = sl,
-  maxToasts: l2 = dl,
-  offset: i2 = ol
+  defaultDuration: a3 = dl,
+  maxToasts: l2 = ol,
+  offset: i2 = cl
 }) {
   const [s2, o4] = window.wp.element.useState([]), d2 = window.wp.element.useCallback(
     (k2) => {
-      const h4 = Nr(), y2 = {
-        id: h4,
+      const m3 = Nr(), w2 = {
+        id: m3,
         title: k2.title,
         message: k2.message,
         severity: k2.severity ?? "default",
@@ -13456,36 +13458,36 @@ function ks({
         action: k2.action,
         dismissible: k2.dismissible ?? true
       };
-      return o4((p2) => [...p2.length >= l2 ? p2.slice(1) : p2, y2]), h4;
+      return o4((p2) => [...p2.length >= l2 ? p2.slice(1) : p2, w2]), m3;
     },
     [a3, l2]
   );
   window.wp.element.useEffect(() => {
-    const k2 = (h4) => {
-      d2(h4);
+    const k2 = (m3) => {
+      d2(m3);
     };
     return jt.on(k2), () => {
       jt.off(k2);
     };
   }, [d2]);
   const u2 = window.wp.element.useCallback((k2) => {
-    o4((h4) => h4.filter((y2) => y2.id !== k2));
-  }, []), m3 = window.wp.element.useMemo(
+    o4((m3) => m3.filter((w2) => w2.id !== k2));
+  }, []), h4 = window.wp.element.useMemo(
     () => ({
       showToast: d2,
       dismissToast: u2,
-      successToast: (k2, h4) => d2({ ...h4, message: k2, severity: "success" }),
-      errorToast: (k2, h4) => d2({ ...h4, message: k2, severity: "error" }),
-      warningToast: (k2, h4) => d2({ ...h4, message: k2, severity: "warning" }),
-      infoToast: (k2, h4) => d2({ ...h4, message: k2, severity: "info" })
+      successToast: (k2, m3) => d2({ ...m3, message: k2, severity: "success" }),
+      errorToast: (k2, m3) => d2({ ...m3, message: k2, severity: "error" }),
+      warningToast: (k2, m3) => d2({ ...m3, message: k2, severity: "warning" }),
+      infoToast: (k2, m3) => d2({ ...m3, message: k2, severity: "info" })
     }),
     [d2, u2]
   );
-  return /* @__PURE__ */ window.wp.element.jsxs(Ur.Provider, { value: m3, children: [
+  return /* @__PURE__ */ window.wp.element.jsxs(Kr.Provider, { value: h4, children: [
     t2,
     typeof document < "u" && window.wp.element.createPortal(
       /* @__PURE__ */ window.wp.element.jsx(
-        ll,
+        il,
         {
           toasts: s2,
           onDismiss: u2,
@@ -13497,13 +13499,13 @@ function ks({
     )
   ] });
 }
-function vs() {
-  const t2 = window.wp.element.useContext(Ur);
+function ws() {
+  const t2 = window.wp.element.useContext(Kr);
   if (!t2)
     throw new Error("useToast must be used within a ToastProvider");
   return t2;
 }
-const cl = I(
+const ul = I(
   [
     "relative w-full rounded-xl border p-4 shadow-sm",
     // Transitions — ease-out at duration-normal.
@@ -13558,7 +13560,7 @@ const cl = I(
     {
       ref: o4,
       role: "alert",
-      className: N(cl({ variant: r2 }), a3 && "pr-12", t2),
+      className: N(ul({ variant: r2 }), a3 && "pr-12", t2),
       ...s2,
       children: [
         i2,
@@ -13584,7 +13586,7 @@ const cl = I(
   )
 );
 Zr.displayName = "Alert";
-const Kr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
+const Gr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
   "h5",
   {
     ref: a3,
@@ -13595,8 +13597,8 @@ const Kr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__
     ...r2
   }
 ));
-Kr.displayName = "AlertTitle";
-const Gr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
+Gr.displayName = "AlertTitle";
+const Wr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx(
   "div",
   {
     ref: a3,
@@ -13604,14 +13606,14 @@ const Gr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__
     ...r2
   }
 ));
-Gr.displayName = "AlertDescription";
-const Wr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: a3, className: N("mt-4", t2), ...r2 }));
-Wr.displayName = "AlertAction";
-const ul = Object.assign(Zr, {
-  Title: Kr,
-  Description: Gr,
-  Action: Wr
-}), qr = window.wp.element.forwardRef(
+Wr.displayName = "AlertDescription";
+const qr = window.wp.element.forwardRef(({ className: t2, ...r2 }, a3) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: a3, className: N("mt-4", t2), ...r2 }));
+qr.displayName = "AlertAction";
+const ml = Object.assign(Zr, {
+  Title: Gr,
+  Description: Wr,
+  Action: qr
+}), Xr = window.wp.element.forwardRef(
   ({
     value: t2,
     copyValue: r2,
@@ -13622,19 +13624,19 @@ const ul = Object.assign(Zr, {
     truncate: o4 = false,
     title: d2,
     maxHeight: u2,
-    wrap: m3 = true,
+    wrap: h4 = true,
     onCopied: k2,
-    className: h4,
-    ...y2
+    className: m3,
+    ...w2
   }, p2) => {
-    const [L2, f2] = window.wp.element.useState(false), g2 = window.wp.element.useId(), b2 = window.wp.element.useRef(null);
+    const [T3, b2] = window.wp.element.useState(false), g2 = window.wp.element.useId(), f2 = window.wp.element.useRef(null);
     window.wp.element.useEffect(() => () => {
-      b2.current && clearTimeout(b2.current);
+      f2.current && clearTimeout(f2.current);
     }, []);
     const z2 = window.wp.element.useCallback(() => {
       navigator.clipboard && navigator.clipboard.writeText(r2 ?? t2).then(
         () => {
-          f2(true), k2?.(), b2.current && clearTimeout(b2.current), b2.current = setTimeout(() => f2(false), s2);
+          b2(true), k2?.(), f2.current && clearTimeout(f2.current), f2.current = setTimeout(() => b2(false), s2);
         },
         // A refused write leaves the idle label; the value stays selectable.
         () => {
@@ -13642,7 +13644,7 @@ const ul = Object.assign(Zr, {
       );
     }, [t2, r2, s2, k2]);
     if (d2 != null) {
-      const S2 = u2 != null || !m3;
+      const E2 = u2 != null || !h4;
       return /* @__PURE__ */ window.wp.element.jsxs(
         "div",
         {
@@ -13650,9 +13652,9 @@ const ul = Object.assign(Zr, {
           className: N(
             "flex w-full max-w-full flex-col overflow-hidden rounded-lg border",
             "border-neutral-200 bg-neutral-50 dark:border-neutral-700 dark:bg-neutral-900",
-            h4
+            m3
           ),
-          ...y2,
+          ...w2,
           children: [
             /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center justify-between gap-3 border-b border-neutral-200 px-3 py-2 dark:border-neutral-700", children: [
               /* @__PURE__ */ window.wp.element.jsx(
@@ -13664,19 +13666,19 @@ const ul = Object.assign(Zr, {
                 }
               ),
               /* @__PURE__ */ window.wp.element.jsxs(Rr, { type: "button", variant: "secondary", size: "sm", onClick: z2, children: [
-                L2 ? /* @__PURE__ */ window.wp.element.jsx(Check$1, { className: "text-emerald-600 dark:text-emerald-400" }) : /* @__PURE__ */ window.wp.element.jsx(Copy$1, {}),
-                L2 ? i2 : l2
+                T3 ? /* @__PURE__ */ window.wp.element.jsx(Check$1, { className: "text-emerald-600 dark:text-emerald-400" }) : /* @__PURE__ */ window.wp.element.jsx(Copy$1, {}),
+                T3 ? i2 : l2
               ] })
             ] }),
             /* @__PURE__ */ window.wp.element.jsx(
               "div",
               {
-                role: S2 ? "region" : void 0,
-                "aria-labelledby": S2 ? g2 : void 0,
-                tabIndex: S2 ? 0 : void 0,
+                role: E2 ? "region" : void 0,
+                "aria-labelledby": E2 ? g2 : void 0,
+                tabIndex: E2 ? 0 : void 0,
                 style: u2 != null ? { maxHeight: u2 } : void 0,
                 className: N(
-                  S2 && "overflow-auto",
+                  E2 && "overflow-auto",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-500/40"
                 ),
                 children: /* @__PURE__ */ window.wp.element.jsx(
@@ -13685,19 +13687,19 @@ const ul = Object.assign(Zr, {
                     className: N(
                       "m-0 px-3 py-2 font-mono text-neutral-800 dark:text-neutral-100",
                       a3 === "md" ? "text-sm" : "text-xs",
-                      m3 ? "whitespace-pre-wrap [overflow-wrap:anywhere]" : "w-max min-w-full whitespace-pre"
+                      h4 ? "whitespace-pre-wrap [overflow-wrap:anywhere]" : "w-max min-w-full whitespace-pre"
                     ),
                     children: t2
                   }
                 )
               }
             ),
-            /* @__PURE__ */ window.wp.element.jsx("span", { "aria-live": "polite", className: "sr-only", children: L2 ? i2 : "" })
+            /* @__PURE__ */ window.wp.element.jsx("span", { "aria-live": "polite", className: "sr-only", children: T3 ? i2 : "" })
           ]
         }
       );
     }
-    const T3 = a3 === "md" ? "px-3 py-2 text-sm gap-2" : "px-2 py-1 text-xs gap-1.5", N$12 = t2.includes(`
+    const C2 = a3 === "md" ? "px-3 py-2 text-sm gap-2" : "px-2 py-1 text-xs gap-1.5", N$12 = t2.includes(`
 `);
     return /* @__PURE__ */ window.wp.element.jsxs(
       "div",
@@ -13717,10 +13719,10 @@ const ul = Object.assign(Zr, {
           // Dark mode: matched against the gray-900 / neutral-900
           // surfaces the rest of the SPA uses for cards.
           "dark:bg-gray-800 dark:text-gray-100 dark:ring-white/10",
-          T3,
-          h4
+          C2,
+          m3
         ),
-        ...y2,
+        ...w2,
         children: [
           /* @__PURE__ */ window.wp.element.jsx(
             "span",
@@ -13738,7 +13740,7 @@ const ul = Object.assign(Zr, {
             {
               type: "button",
               onClick: z2,
-              "aria-label": L2 ? i2 : l2,
+              "aria-label": T3 ? i2 : l2,
               "aria-live": "polite",
               className: N(
                 "inline-flex items-center justify-center rounded-md cursor-pointer shrink-0",
@@ -13750,7 +13752,7 @@ const ul = Object.assign(Zr, {
                 // button is comfortable on touch devices.
                 a3 === "md" ? "h-7 w-7" : "h-5 w-5"
               ),
-              children: L2 ? /* @__PURE__ */ window.wp.element.jsx(
+              children: T3 ? /* @__PURE__ */ window.wp.element.jsx(
                 Check$1,
                 {
                   className: N(a3 === "md" ? "size-4" : "size-3.5", "text-emerald-600 dark:text-emerald-400"),
@@ -13770,8 +13772,8 @@ const ul = Object.assign(Zr, {
     );
   }
 );
-qr.displayName = "CodeBlock";
-const ml = { autoComplete: "off", "data-1p-ignore": "" }, hl = window.wp.element.forwardRef(
+Xr.displayName = "CodeBlock";
+const hl = { autoComplete: "off", "data-1p-ignore": "" }, pl = window.wp.element.forwardRef(
   ({
     value: t2,
     label: r2,
@@ -13782,52 +13784,52 @@ const ml = { autoComplete: "off", "data-1p-ignore": "" }, hl = window.wp.element
     copyFailedMessage: o4,
     onCopied: d2,
     resetMs: u2 = 2e3,
-    className: m3
+    className: h4
   }, k2) => {
-    const [h4, y2] = window.wp.element.useState(false), [p2, L2] = window.wp.element.useState(false), f2 = window.wp.element.useRef(null), g2 = window.wp.element.useRef(null), b2 = window.wp.element.useId(), z2 = window.wp.element.useId();
+    const [m3, w2] = window.wp.element.useState(false), [p2, T3] = window.wp.element.useState(false), b2 = window.wp.element.useRef(null), g2 = window.wp.element.useRef(null), f2 = window.wp.element.useId(), z2 = window.wp.element.useId();
     window.wp.element.useEffect(
       () => () => {
         g2.current && clearTimeout(g2.current);
       },
       []
     );
-    const T3 = window.wp.element.useCallback(() => {
-      const S2 = f2.current, x2 = typeof window < "u" ? window.getSelection() : null;
-      S2 && x2 && x2.selectAllChildren(S2);
+    const C2 = window.wp.element.useCallback(() => {
+      const E2 = b2.current, x2 = typeof window < "u" ? window.getSelection() : null;
+      E2 && x2 && x2.selectAllChildren(E2);
     }, []), N$12 = window.wp.element.useCallback(() => {
-      y2(false), L2(true), f2.current?.focus(), T3();
-    }, [T3]), E2 = window.wp.element.useCallback(() => {
+      w2(false), T3(true), b2.current?.focus(), C2();
+    }, [C2]), S2 = window.wp.element.useCallback(() => {
       if (!navigator.clipboard?.writeText) {
         N$12();
         return;
       }
       navigator.clipboard.writeText(t2).then(() => {
-        L2(false), y2(true), d2?.(), g2.current && clearTimeout(g2.current), g2.current = setTimeout(() => y2(false), u2);
+        T3(false), w2(true), d2?.(), g2.current && clearTimeout(g2.current), g2.current = setTimeout(() => w2(false), u2);
       }, N$12);
     }, [t2, u2, d2, N$12]);
-    return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: k2, className: m3, children: [
+    return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: k2, className: h4, children: [
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "mb-2 flex items-center justify-between gap-3", children: [
-        /* @__PURE__ */ window.wp.element.jsx("span", { id: b2, className: "text-[13px] font-bold text-neutral-900 dark:text-white", children: r2 }),
+        /* @__PURE__ */ window.wp.element.jsx("span", { id: f2, className: "text-[13px] font-bold text-neutral-900 dark:text-white", children: r2 }),
         a3 && /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[10px] font-medium tracking-wide text-neutral-500 uppercase dark:text-neutral-400", children: a3 })
       ] }),
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-2 sm:flex-row sm:items-stretch", children: [
         /* @__PURE__ */ window.wp.element.jsx(
           "div",
           {
-            ref: f2,
+            ref: b2,
             role: "textbox",
             "aria-readonly": "true",
-            "aria-labelledby": b2,
+            "aria-labelledby": f2,
             "aria-describedby": p2 ? z2 : void 0,
             tabIndex: 0,
-            onFocus: T3,
-            ...ml,
+            onFocus: C2,
+            ...hl,
             className: N(
               "min-w-0 flex-1 cursor-text rounded-xl border px-3 py-2.5 font-mono text-[13px] leading-5 break-all select-all",
               "text-neutral-800 dark:text-neutral-100",
               // Copied flash: in fast, out over the slower duration.
               "transition-colors ease-in-out",
-              h4 ? "border-emerald-200 bg-emerald-500/12 duration-(--duration-fast) dark:border-emerald-500/30 dark:bg-emerald-400/12" : "border-neutral-200 bg-neutral-50 duration-(--duration-slower) dark:border-neutral-700 dark:bg-neutral-900",
+              m3 ? "border-emerald-200 bg-emerald-500/12 duration-(--duration-fast) dark:border-emerald-500/30 dark:bg-emerald-400/12" : "border-neutral-200 bg-neutral-50 duration-(--duration-slower) dark:border-neutral-700 dark:bg-neutral-900",
               p2 && "border-red-300 dark:border-red-500/50",
               "focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:shadow-[0_0_0_4px_rgba(99,102,241,0.15)] focus-visible:outline-none"
             ),
@@ -13839,11 +13841,11 @@ const ml = { autoComplete: "off", "data-1p-ignore": "" }, hl = window.wp.element
           {
             type: "button",
             variant: "secondary",
-            onClick: E2,
+            onClick: S2,
             className: "min-h-11 w-full shrink-0 sm:min-h-0 sm:w-auto",
             children: [
-              h4 ? /* @__PURE__ */ window.wp.element.jsx(Check$1, { className: "text-emerald-600 dark:text-emerald-400" }) : /* @__PURE__ */ window.wp.element.jsx(Copy$1, {}),
-              h4 ? i2 : l2
+              m3 ? /* @__PURE__ */ window.wp.element.jsx(Check$1, { className: "text-emerald-600 dark:text-emerald-400" }) : /* @__PURE__ */ window.wp.element.jsx(Copy$1, {}),
+              m3 ? i2 : l2
             ]
           }
         )
@@ -13860,12 +13862,12 @@ const ml = { autoComplete: "off", "data-1p-ignore": "" }, hl = window.wp.element
           ]
         }
       ),
-      /* @__PURE__ */ window.wp.element.jsx("span", { "aria-live": "polite", className: "sr-only", children: h4 ? s2 : "" })
+      /* @__PURE__ */ window.wp.element.jsx("span", { "aria-live": "polite", className: "sr-only", children: m3 ? s2 : "" })
     ] });
   }
 );
-hl.displayName = "SecretField";
-const Xr = ({
+pl.displayName = "SecretField";
+const Yr = ({
   items: t2,
   value: r2,
   onChange: a3,
@@ -13876,15 +13878,15 @@ const Xr = ({
   className: d2,
   ...u2
 }) => {
-  const m3 = window.wp.element.useId(), k2 = l2 === "xs", h4 = s2 === "radio", y2 = o4 ? "cursor-not-allowed" : "cursor-pointer", p2 = t2.filter((g2) => !g2.disabled), L2 = (g2, b2) => {
-    h4 && b2.ownerDocument.getElementById(`${m3}-${g2}`)?.focus();
-  }, f2 = (g2, b2) => {
-    const z2 = t2.findIndex((T3) => T3.id === r2);
+  const h4 = window.wp.element.useId(), k2 = l2 === "xs", m3 = s2 === "radio", w2 = o4 ? "cursor-not-allowed" : "cursor-pointer", p2 = t2.filter((g2) => !g2.disabled), T3 = (g2, f2) => {
+    m3 && f2.ownerDocument.getElementById(`${h4}-${g2}`)?.focus();
+  }, b2 = (g2, f2) => {
+    const z2 = t2.findIndex((C2) => C2.id === r2);
     if (!(z2 < 0))
-      for (let T3 = 1; T3 <= t2.length; T3++) {
-        const N2 = t2[(z2 + g2 * T3 + t2.length * T3) % t2.length];
+      for (let C2 = 1; C2 <= t2.length; C2++) {
+        const N2 = t2[(z2 + g2 * C2 + t2.length * C2) % t2.length];
         if (!N2.disabled) {
-          N2.id !== r2 && a3(N2.id), L2(N2.id, b2);
+          N2.id !== r2 && a3(N2.id), T3(N2.id, f2);
           return;
         }
       }
@@ -13892,7 +13894,7 @@ const Xr = ({
   return /* @__PURE__ */ window.wp.element.jsx(
     "div",
     {
-      role: h4 ? "radiogroup" : "tablist",
+      role: m3 ? "radiogroup" : "tablist",
       "aria-label": u2["aria-label"],
       className: N(
         i2 ? "flex w-full" : "inline-flex max-w-full",
@@ -13906,33 +13908,33 @@ const Xr = ({
       ),
       onKeyDown: (g2) => {
         if (!o4) {
-          if (g2.key === "ArrowRight" || h4 && g2.key === "ArrowDown")
-            g2.preventDefault(), f2(1, g2.currentTarget);
-          else if (g2.key === "ArrowLeft" || h4 && g2.key === "ArrowUp")
-            g2.preventDefault(), f2(-1, g2.currentTarget);
+          if (g2.key === "ArrowRight" || m3 && g2.key === "ArrowDown")
+            g2.preventDefault(), b2(1, g2.currentTarget);
+          else if (g2.key === "ArrowLeft" || m3 && g2.key === "ArrowUp")
+            g2.preventDefault(), b2(-1, g2.currentTarget);
           else if (g2.key === "Home")
-            g2.preventDefault(), p2[0] && (a3(p2[0].id), L2(p2[0].id, g2.currentTarget));
+            g2.preventDefault(), p2[0] && (a3(p2[0].id), T3(p2[0].id, g2.currentTarget));
           else if (g2.key === "End") {
             g2.preventDefault();
-            const b2 = p2[p2.length - 1];
-            b2 && (a3(b2.id), L2(b2.id, g2.currentTarget));
+            const f2 = p2[p2.length - 1];
+            f2 && (a3(f2.id), T3(f2.id, g2.currentTarget));
           }
         }
       },
       children: t2.map((g2) => {
-        const b2 = g2.id === r2, z2 = o4 || g2.disabled;
+        const f2 = g2.id === r2, z2 = o4 || g2.disabled;
         return /* @__PURE__ */ window.wp.element.jsxs(
           "button",
           {
             type: "button",
-            role: h4 ? "radio" : "tab",
-            id: `${m3}-${g2.id}`,
+            role: m3 ? "radio" : "tab",
+            id: `${h4}-${g2.id}`,
             title: g2.title,
-            "aria-checked": h4 ? b2 : void 0,
-            "aria-selected": h4 ? void 0 : b2,
-            "aria-controls": h4 ? void 0 : g2.controls,
+            "aria-checked": m3 ? f2 : void 0,
+            "aria-selected": m3 ? void 0 : f2,
+            "aria-controls": m3 ? void 0 : g2.controls,
             "aria-disabled": z2 || void 0,
-            tabIndex: b2 && !z2 ? 0 : -1,
+            tabIndex: f2 && !z2 ? 0 : -1,
             onClick: z2 ? void 0 : () => a3(g2.id),
             className: N(
               i2 ? "flex flex-1 justify-center" : "inline-flex shrink-0",
@@ -13940,14 +13942,14 @@ const Xr = ({
               k2 ? "gap-1 rounded-md px-2 py-1 text-[11px]" : "gap-1.5 rounded-lg px-3 py-1.5 text-xs",
               "transition-all duration-150 ease-out",
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40",
-              g2.disabled ? "cursor-not-allowed text-neutral-300 dark:text-neutral-600" : b2 ? N(
-                y2,
+              g2.disabled ? "cursor-not-allowed text-neutral-300 dark:text-neutral-600" : f2 ? N(
+                w2,
                 "bg-white shadow-sm dark:bg-neutral-700",
                 // xs: neutral-800/100 — quieter than the page strip's
                 // full-contrast chip (handoff "Switcher" note).
                 k2 ? "text-neutral-800 dark:text-neutral-100" : "text-neutral-900 dark:text-white"
               ) : N(
-                y2,
+                w2,
                 "text-neutral-500 dark:text-neutral-400",
                 !o4 && (k2 ? "hover:text-neutral-700 dark:hover:text-neutral-200" : "hover:text-neutral-800 dark:hover:text-neutral-100")
               )
@@ -14020,7 +14022,7 @@ const bl = I("animate-spin", {
       )
     ]
   }
-), fl = I(
+), gl = I(
   "flex flex-col items-center justify-center gap-3 text-neutral-500 dark:text-neutral-400",
   {
     variants: {
@@ -14049,7 +14051,7 @@ const bl = I("animate-spin", {
       padding: "md"
     }
   }
-), ys = ({
+), Cs = ({
   label: t2,
   srOnlyLabel: r2 = "Loading…",
   size: a3 = "md",
@@ -14061,17 +14063,17 @@ const bl = I("animate-spin", {
     role: "status",
     "aria-live": "polite",
     "aria-busy": "true",
-    className: N(fl({ padding: l2 }), i2),
+    className: N(gl({ padding: l2 }), i2),
     children: [
       /* @__PURE__ */ window.wp.element.jsx(vt, { size: a3 }),
       t2 ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-sm text-neutral-600 dark:text-neutral-300", children: t2 }) : /* @__PURE__ */ window.wp.element.jsx("span", { className: "sr-only", children: r2 })
     ]
   }
-), gl = [32, 40, 48, 64, 96, 128];
-function kl(t2) {
-  return gl.find((r2) => r2 >= t2 * 2) ?? 128;
+), kl = [32, 40, 48, 64, 96, 128];
+function vl(t2) {
+  return kl.find((r2) => r2 >= t2 * 2) ?? 128;
 }
-function wt({
+function yt({
   domain: t2,
   size: r2 = 14,
   className: a3,
@@ -14083,7 +14085,7 @@ function wt({
     {
       src: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(
         t2
-      )}&sz=${kl(r2)}`,
+      )}&sz=${vl(r2)}`,
       alt: "",
       width: r2,
       height: r2,
@@ -14096,12 +14098,12 @@ function wt({
     }
   );
 }
-const Yr = window.wp.element.forwardRef(({ extraDescribedBy: t2, "aria-describedby": r2, ...a3 }, l2) => {
+const Qr = window.wp.element.forwardRef(({ extraDescribedBy: t2, "aria-describedby": r2, ...a3 }, l2) => {
   const i2 = [r2, t2].filter(Boolean).join(" ");
   return /* @__PURE__ */ window.wp.element.jsx("input", { ref: l2, "aria-describedby": i2 || void 0, ...a3 });
 });
-Yr.displayName = "DescribedInput";
-const Ie = window.wp.element.forwardRef(
+Qr.displayName = "DescribedInput";
+const Ne = window.wp.element.forwardRef(
   ({
     label: t2,
     id: r2,
@@ -14112,37 +14114,37 @@ const Ie = window.wp.element.forwardRef(
     loading: o4,
     size: d2 = "md",
     type: u2 = "text",
-    leftAdornment: m3,
+    leftAdornment: h4,
     rightAdornment: k2,
-    className: h4,
-    inputClassName: y2,
+    className: m3,
+    inputClassName: w2,
     labelStyle: p2 = "default",
-    description: L2,
-    labelAdornment: f2,
+    description: T3,
+    labelAdornment: b2,
     "aria-describedby": g2,
-    ...b2
+    ...f2
   }, z2) => {
-    const [T3, N$12] = window.wp.element.useState(false), E2 = /* @__PURE__ */ window.wp.element.jsx(
+    const [C2, N$12] = window.wp.element.useState(false), S2 = /* @__PURE__ */ window.wp.element.jsx(
       Z,
       {
         className: N(xr({ labelStyle: p2 }), {
-          "mb-0": f2 != null,
+          "mb-0": b2 != null,
           "sr-only": l2
         }),
         children: a3 ? `${t2} *` : t2
       }
-    ), S2 = !i2 || s2 !== "default" && s2 !== "tooltip" ? "hidden" : s2;
+    ), E2 = !i2 || s2 !== "default" && s2 !== "tooltip" ? "hidden" : s2;
     return /* @__PURE__ */ window.wp.element.jsxs(
       W$1,
       {
         as: "div",
-        disabled: b2.disabled,
+        disabled: f2.disabled,
         className: "group/field relative data-disabled:opacity-40",
         children: [
-          f2 != null ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: Lr({ labelStyle: p2 }), children: [
-            E2,
-            f2
-          ] }) : E2,
+          b2 != null ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: Lr({ labelStyle: p2 }), children: [
+            S2,
+            b2
+          ] }) : S2,
           /* @__PURE__ */ window.wp.element.jsxs(
             "div",
             {
@@ -14150,26 +14152,26 @@ const Ie = window.wp.element.forwardRef(
                 Ar$1({
                   intent: i2 ? "error" : "default"
                 }),
-                h4
+                m3
               ),
               children: [
-                m3 && /* @__PURE__ */ window.wp.element.jsx("div", { className: Ir$1({ size: d2 }), children: m3 }),
+                h4 && /* @__PURE__ */ window.wp.element.jsx("div", { className: Ir$1({ size: d2 }), children: h4 }),
                 /* @__PURE__ */ window.wp.element.jsx(
                   X$2,
                   {
-                    as: Yr,
+                    as: Qr,
                     extraDescribedBy: g2,
                     id: r2,
                     ref: z2,
                     type: u2,
-                    className: N(Vr$1({ size: d2 }), y2),
+                    className: N(Vr$1({ size: d2 }), w2),
                     onFocus: (x2) => {
-                      N$12(true), b2.onFocus?.(x2);
+                      N$12(true), f2.onFocus?.(x2);
                     },
                     onBlur: (x2) => {
-                      N$12(false), b2.onBlur?.(x2);
+                      N$12(false), f2.onBlur?.(x2);
                     },
-                    ...b2
+                    ...f2
                   }
                 ),
                 o4 && /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex items-center px-3", children: /* @__PURE__ */ window.wp.element.jsx(vt, {}) }),
@@ -14184,21 +14186,21 @@ const Ie = window.wp.element.forwardRef(
               className: N(
                 jr$1({
                   intent: "error",
-                  view: S2
+                  view: E2
                 }),
-                s2 === "tooltip" && T3 && "block!"
+                s2 === "tooltip" && C2 && "block!"
               ),
               children: i2
             }
           ),
-          L2 && /* @__PURE__ */ window.wp.element.jsx(M$5, { as: "div", className: jr$1({ intent: "default" }), children: L2 })
+          T3 && /* @__PURE__ */ window.wp.element.jsx(M$5, { as: "div", className: jr$1({ intent: "default" }), children: T3 })
         ]
       }
     );
   }
 );
-Ie.displayName = "InputField";
-function vl(t2) {
+Ne.displayName = "InputField";
+function yl(t2) {
   const r2 = /* @__PURE__ */ new Set(), a3 = [];
   for (const l2 of t2.split(/[,\n]/)) {
     const i2 = l2.trim();
@@ -14206,31 +14208,31 @@ function vl(t2) {
   }
   return a3;
 }
-const Qr = {
+const Jr = {
   add: "Add",
   addCount: (t2) => `Add ${t2}`,
   separatorHint: "Add several at once: separate them with commas."
 }, wl = window.wp.element.forwardRef(
   function({ onAdd: r2, label: a3, placeholder: l2, error: i2, disabled: s2 = false, labels: o4, ...d2 }, u2) {
-    const m3 = { ...Qr, ...o4 }, [k2, h4] = window.wp.element.useState(""), y2 = window.wp.element.useRef(null);
-    window.wp.element.useImperativeHandle(u2, () => y2.current);
-    const p2 = vl(k2), L2 = () => {
+    const h4 = { ...Jr, ...o4 }, [k2, m3] = window.wp.element.useState(""), w2 = window.wp.element.useRef(null);
+    window.wp.element.useImperativeHandle(u2, () => w2.current);
+    const p2 = yl(k2), T3 = () => {
       if (p2.length === 0 || s2) return;
-      const f2 = r2(p2) ?? [];
-      h4(f2.join(", ")), y2.current?.focus();
+      const b2 = r2(p2) ?? [];
+      m3(b2.join(", ")), w2.current?.focus();
     };
     return /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-1.5", children: [
       /* @__PURE__ */ window.wp.element.jsx(
-        Ie,
+        Ne,
         {
-          ref: y2,
+          ref: w2,
           label: a3,
           hiddenLabel: true,
           size: "sm",
           value: k2,
-          onChange: (f2) => h4(f2.target.value),
-          onKeyDown: (f2) => {
-            f2.key === "Enter" && (f2.preventDefault(), L2());
+          onChange: (b2) => m3(b2.target.value),
+          onKeyDown: (b2) => {
+            b2.key === "Enter" && (b2.preventDefault(), T3());
           },
           placeholder: l2,
           disabled: s2,
@@ -14241,44 +14243,44 @@ const Qr = {
             {
               variant: "transparent",
               size: "sm",
-              onClick: L2,
+              onClick: T3,
               disabled: p2.length === 0 || s2,
               children: [
                 /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 14, className: "mr-1" }),
-                p2.length > 1 ? m3.addCount(p2.length) : m3.add
+                p2.length > 1 ? h4.addCount(p2.length) : h4.add
               ]
             }
           )
         }
       ),
-      m3.separatorHint ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "block text-xs text-neutral-400 dark:text-neutral-500", children: m3.separatorHint }) : null
+      h4.separatorHint ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "block text-xs text-neutral-400 dark:text-neutral-500", children: h4.separatorHint }) : null
     ] });
   }
-), yl = {
-  ...Qr,
+), Nl = {
+  ...Jr,
   remove: (t2) => `Remove ${t2}`,
   addAll: "Add all",
   suggested: "Suggested — tap to add",
   discover: "AI suggest",
   addItem: "Add an item"
 };
-function Nl(t2) {
+function Cl(t2) {
   try {
     return new URL(t2).hostname.replace(/^www\./, "");
   } catch {
     return t2;
   }
 }
-function Cl(t2) {
+function Ll(t2) {
   return t2 >= 1e3 ? `${Math.round(t2 / 1e3)}k` : String(t2);
 }
-const Ll = {
+const Tl = {
   high: "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-400",
   medium: "bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-400",
   low: "bg-neutral-200/70 text-neutral-500 dark:bg-neutral-700 dark:text-neutral-400",
   neutral: "bg-neutral-200/70 text-neutral-500 dark:bg-neutral-700 dark:text-neutral-400"
 };
-function Cs({
+function Ts({
   kind: t2,
   leadingIcon: r2,
   added: a3,
@@ -14288,24 +14290,24 @@ function Cs({
   onAddAll: o4,
   onDiscover: d2,
   discoverLabel: u2,
-  discovering: m3 = false,
+  discovering: h4 = false,
   discoverPrimary: k2 = false,
-  suggestedLabel: h4,
-  suggestedNotice: y2,
+  suggestedLabel: m3,
+  suggestedNotice: w2,
   emptyText: p2,
-  inputPlaceholder: L2,
-  chipBadges: f2,
+  inputPlaceholder: T3,
+  chipBadges: b2,
   onAddManual: g2,
-  addManualError: b2,
+  addManualError: f2,
   disabled: z2 = false,
-  ariaLabel: T3,
+  ariaLabel: C2,
   hideInput: N$12 = false,
-  labels: E2,
-  readOnly: S2 = false
+  labels: S2,
+  readOnly: E2 = false
 }) {
-  const x2 = { ...yl, ...E2 }, H2 = (v2) => t2 === "domain" ? /* @__PURE__ */ window.wp.element.jsx(wt, { domain: S2 ? Nl(v2.value) : v2.label }) : r2 ? /* @__PURE__ */ window.wp.element.jsx(r2, { size: 12, className: "shrink-0", "aria-hidden": "true" }) : null;
+  const x2 = { ...Nl, ...S2 }, H2 = (v2) => t2 === "domain" ? /* @__PURE__ */ window.wp.element.jsx(yt, { domain: E2 ? Cl(v2.value) : v2.label }) : r2 ? /* @__PURE__ */ window.wp.element.jsx(r2, { size: 12, className: "shrink-0", "aria-hidden": "true" }) : null;
   return /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-4", children: [
-    S2 && a3.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("ul", { "aria-label": T3, className: "flex flex-wrap gap-2", children: a3.map((v2) => /* @__PURE__ */ window.wp.element.jsx("li", { className: "max-w-full", children: /* @__PURE__ */ window.wp.element.jsxs(
+    E2 && a3.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("ul", { "aria-label": C2, className: "flex flex-wrap gap-2", children: a3.map((v2) => /* @__PURE__ */ window.wp.element.jsx("li", { className: "max-w-full", children: /* @__PURE__ */ window.wp.element.jsxs(
       "a",
       {
         href: v2.value,
@@ -14323,8 +14325,8 @@ function Cs({
           /* @__PURE__ */ window.wp.element.jsx(ArrowUpRight$1, { size: 12, className: "shrink-0 opacity-70", "aria-hidden": "true" })
         ]
       }
-    ) }, v2.value)) }) : a3.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("ul", { "aria-label": T3, className: "flex flex-wrap gap-2", children: a3.map((v2) => {
-      const P2 = f2?.[v2.value];
+    ) }, v2.value)) }) : a3.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("ul", { "aria-label": C2, className: "flex flex-wrap gap-2", children: a3.map((v2) => {
+      const P2 = b2?.[v2.value];
       return /* @__PURE__ */ window.wp.element.jsxs(
         "li",
         {
@@ -14337,7 +14339,7 @@ function Cs({
               {
                 className: N(
                   "shrink-0 rounded px-1 py-px text-[9px] font-bold uppercase",
-                  Ll[P2.tone]
+                  Tl[P2.tone]
                 ),
                 children: P2.label
               }
@@ -14357,10 +14359,10 @@ function Cs({
         v2.value
       );
     }) }) : p2 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "rounded-md border border-dashed border-neutral-200 px-4 py-6 text-center dark:border-neutral-700", children: /* @__PURE__ */ window.wp.element.jsx("span", { className: "block text-sm text-neutral-500 dark:text-neutral-400", children: p2 }) }) : null,
-    !S2 && (l2.length > 0 || d2) ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-2 rounded-md border border-dashed border-neutral-200 bg-neutral-50 p-4 dark:border-neutral-800 dark:bg-neutral-900/50", children: [
-      y2,
+    !E2 && (l2.length > 0 || d2) ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-2 rounded-md border border-dashed border-neutral-200 bg-neutral-50 p-4 dark:border-neutral-800 dark:bg-neutral-900/50", children: [
+      w2,
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center justify-between gap-3", children: [
-        /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400", children: h4 ?? x2.suggested }),
+        /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400", children: m3 ?? x2.suggested }),
         /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center gap-1", children: [
           o4 && l2.length > 0 ? /* @__PURE__ */ window.wp.element.jsxs(
             Rr,
@@ -14381,9 +14383,9 @@ function Cs({
               variant: k2 ? "primary" : "transparent",
               size: "sm",
               onClick: d2,
-              disabled: m3,
+              disabled: h4,
               children: [
-                m3 ? /* @__PURE__ */ window.wp.element.jsx(LoaderCircle$1, { size: 14, className: "mr-1.5 animate-spin" }) : k2 ? /* @__PURE__ */ window.wp.element.jsx(Sparkles$1, { size: 14, className: "mr-1.5" }) : /* @__PURE__ */ window.wp.element.jsx(RefreshCw$1, { size: 14, className: "mr-1.5" }),
+                h4 ? /* @__PURE__ */ window.wp.element.jsx(LoaderCircle$1, { size: 14, className: "mr-1.5 animate-spin" }) : k2 ? /* @__PURE__ */ window.wp.element.jsx(Sparkles$1, { size: 14, className: "mr-1.5" }) : /* @__PURE__ */ window.wp.element.jsx(RefreshCw$1, { size: 14, className: "mr-1.5" }),
                 u2 ?? x2.discover
               ]
             }
@@ -14405,30 +14407,30 @@ function Cs({
               /* @__PURE__ */ window.wp.element.jsx("span", { children: v2.label }),
               typeof v2.count == "number" ? /* @__PURE__ */ window.wp.element.jsxs("span", { className: "text-neutral-400 dark:text-neutral-500", children: [
                 "· ",
-                Cl(v2.count)
+                Ll(v2.count)
               ] }) : null,
               /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 12, className: "ml-0.5 shrink-0 text-neutral-400" })
             ]
           },
           v2.value
         );
-        return v2.tooltip ? /* @__PURE__ */ window.wp.element.jsx(ve, { title: v2.tooltip, children: P2 }, v2.value) : P2;
+        return v2.tooltip ? /* @__PURE__ */ window.wp.element.jsx(ye, { title: v2.tooltip, children: P2 }, v2.value) : P2;
       }) }) : null
     ] }) : null,
-    S2 || N$12 || !g2 ? null : /* @__PURE__ */ window.wp.element.jsx(
+    E2 || N$12 || !g2 ? null : /* @__PURE__ */ window.wp.element.jsx(
       wl,
       {
-        label: L2 ?? x2.addItem,
-        placeholder: L2,
+        label: T3 ?? x2.addItem,
+        placeholder: T3,
         disabled: z2,
-        error: b2 ?? void 0,
+        error: f2 ?? void 0,
         onAdd: g2,
         labels: x2
       }
     )
   ] });
 }
-const Tl = window.wp.element.forwardRef(
+const Rl = window.wp.element.forwardRef(
   ({ pressed: t2, onPressedChange: r2, children: a3, disabled: l2, className: i2, "aria-label": s2 }, o4) => /* @__PURE__ */ window.wp.element.jsxs(
     "button",
     {
@@ -14460,20 +14462,20 @@ const Tl = window.wp.element.forwardRef(
     }
   )
 );
-Tl.displayName = "ToggleChip";
-const Rl = 20;
-function Jr(t2, r2) {
-  return r2 == null || t2 == null ? "winnable" : t2 > r2 ? "pillar" : t2 > r2 - Rl ? "stretch" : "winnable";
+Rl.displayName = "ToggleChip";
+const zl = 20;
+function ea(t2, r2) {
+  return r2 == null || t2 == null ? "winnable" : t2 > r2 ? "pillar" : t2 > r2 - zl ? "stretch" : "winnable";
 }
-const zl = {
+const _l = {
   winnable: "text-emerald-600 dark:text-emerald-400",
   stretch: "text-amber-600 dark:text-amber-400",
   pillar: "text-purple-600 dark:text-purple-400"
-}, _l = {
+}, Al = {
   winnable: "bg-emerald-600 dark:bg-emerald-400",
   stretch: "bg-amber-600 dark:bg-amber-400",
   pillar: "bg-purple-600 dark:bg-purple-400"
-}, ea = window.wp.element.forwardRef(
+}, ta = window.wp.element.forwardRef(
   ({ kd: t2, state: r2, className: a3, ...l2 }, i2) => {
     const s2 = Math.max(0, Math.min(100, t2));
     return /* @__PURE__ */ window.wp.element.jsxs(
@@ -14496,20 +14498,20 @@ const zl = {
               children: /* @__PURE__ */ window.wp.element.jsx(
                 "span",
                 {
-                  className: N("absolute inset-y-0 left-0 rounded-full", _l[r2]),
+                  className: N("absolute inset-y-0 left-0 rounded-full", Al[r2]),
                   style: { width: `${s2}%` }
                 }
               )
             }
           ),
-          /* @__PURE__ */ window.wp.element.jsx("span", { className: N("font-mono text-[11px] font-medium tabular-nums", zl[r2]), children: t2 })
+          /* @__PURE__ */ window.wp.element.jsx("span", { className: N("font-mono text-[11px] font-medium tabular-nums", _l[r2]), children: t2 })
         ]
       }
     );
   }
 );
-ea.displayName = "MetricChip";
-const He = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx(
+ta.displayName = "MetricChip";
+const ge = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx(
   "div",
   {
     "aria-hidden": true,
@@ -14520,7 +14522,7 @@ const He = ({ className: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx(
     ...r2
   }
 );
-function Ls(t2) {
+function Rs(t2) {
   switch (t2) {
     case "ranking":
     case "near_ranking":
@@ -14538,7 +14540,7 @@ function Ls(t2) {
       return "manual";
   }
 }
-const ta = {
+const ra = {
   remove: (t2) => `Remove ${t2}`,
   moveToTop: (t2) => `Move ${t2} to the top of the publish order`,
   provenance: {
@@ -14556,14 +14558,14 @@ const ta = {
   bucket: { high: "High", medium: "Medium", low: "Low" },
   bucketEstimated: "Estimated volume bucket — no live search data",
   pending: "Looking up search data…"
-}, Al = {
+}, Il = {
   related_search: Search$1,
   people_also_ask: Search$1,
   competitor_gap: Swords,
   already_ranking: TrendingUp$1,
   ai_generated: Sparkles$1,
   manual: Plus$1
-}, Il = {
+}, Sl = {
   high: "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-400",
   medium: "bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-400",
   low: "bg-neutral-200/70 text-neutral-500 dark:bg-neutral-700 dark:text-neutral-400"
@@ -14585,7 +14587,7 @@ function Ot(t2, r2) {
 function El(t2) {
   return t2 >= 1e3 ? "high" : t2 >= 100 ? "medium" : "low";
 }
-const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-lg border-0 bg-transparent p-1.5 text-neutral-400 transition-colors duration-fast ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:shadow-[0_0_0_4px_rgba(99,102,241,0.15)] @max-[600px]:min-h-11 @max-[600px]:min-w-11", ra = window.wp.element.forwardRef(
+const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-lg border-0 bg-transparent p-1.5 text-neutral-400 transition-colors duration-fast ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:shadow-[0_0_0_4px_rgba(99,102,241,0.15)] @max-[600px]:min-h-11 @max-[600px]:min-w-11", aa = window.wp.element.forwardRef(
   ({
     position: t2,
     keyword: r2,
@@ -14596,22 +14598,22 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
     pillar: o4,
     estimated: d2 = false,
     pending: u2 = false,
-    onRemove: m3,
+    onRemove: h4,
     onMoveToTop: k2,
-    locale: h4,
-    animationDelayMs: y2,
+    locale: m3,
+    animationDelayMs: w2,
     labels: p2,
-    className: L2,
-    trailing: f2
+    className: T3,
+    trailing: b2
   }, g2) => {
-    const b2 = { ...ta, ...p2 }, z2 = Jr(a3?.kd, l2), T3 = o4 ?? z2 === "pillar", N$12 = u2 ? "manual" : d2 ? "ai_generated" : i2, E2 = Al[N$12], S2 = typeof a3?.volumeNumber == "number" || typeof a3?.kd == "number" || !!a3?.intent, x2 = a3?.volumeBucket ?? (typeof a3?.volumeNumber == "number" ? El(a3.volumeNumber) : void 0);
+    const f2 = { ...ra, ...p2 }, z2 = ea(a3?.kd, l2), C2 = o4 ?? z2 === "pillar", N$12 = u2 ? "manual" : d2 ? "ai_generated" : i2, S2 = Il[N$12], E2 = typeof a3?.volumeNumber == "number" || typeof a3?.kd == "number" || !!a3?.intent, x2 = a3?.volumeBucket ?? (typeof a3?.volumeNumber == "number" ? El(a3.volumeNumber) : void 0);
     return /* @__PURE__ */ window.wp.element.jsxs(
       "li",
       {
         ref: g2,
         "data-keyword": r2,
         "data-position": t2,
-        "data-pillar": T3 ? "" : void 0,
+        "data-pillar": C2 ? "" : void 0,
         "data-pending": u2 ? "" : void 0,
         className: N(
           // Spec §1/§8 row rhythm. `group` drives the hover-reveal actions.
@@ -14622,10 +14624,10 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
           // Narrow (container ≤600px): metrics wrap under the keyword.
           "@max-[600px]:min-h-12 @max-[600px]:grid-cols-[26px_minmax(0,1fr)_max-content] @max-[600px]:gap-y-px @max-[600px]:py-[9px]",
           // Entrance — fadeInUp with the list's stagger; static under reduced motion.
-          y2 !== void 0 && "animate-in [animation-fill-mode:both] motion-reduce:animate-none",
-          L2
+          w2 !== void 0 && "animate-in [animation-fill-mode:both] motion-reduce:animate-none",
+          T3
         ),
-        style: y2 !== void 0 ? { animationDelay: `${y2}ms` } : void 0,
+        style: w2 !== void 0 ? { animationDelay: `${w2}ms` } : void 0,
         children: [
           /* @__PURE__ */ window.wp.element.jsx(
             "span",
@@ -14646,25 +14648,25 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                 children: r2
               }
             ),
-            /* @__PURE__ */ window.wp.element.jsx(ve, { title: b2.provenance[N$12], children: /* @__PURE__ */ window.wp.element.jsx(
+            /* @__PURE__ */ window.wp.element.jsx(ye, { title: f2.provenance[N$12], children: /* @__PURE__ */ window.wp.element.jsx(
               "span",
               {
                 tabIndex: 0,
                 role: "img",
-                "aria-label": b2.provenance[N$12],
+                "aria-label": f2.provenance[N$12],
                 "data-provenance": N$12,
                 className: N(
                   "inline-flex shrink-0 items-center rounded-sm text-neutral-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 dark:text-neutral-600",
                   N$12 === "ai_generated" && "text-amber-500 dark:text-amber-400"
                 ),
-                children: /* @__PURE__ */ window.wp.element.jsx(E2, { size: 12, "aria-hidden": "true" })
+                children: /* @__PURE__ */ window.wp.element.jsx(S2, { size: 12, "aria-hidden": "true" })
               }
             ) }),
-            !d2 && !u2 && s2 > 0 ? /* @__PURE__ */ window.wp.element.jsx(ve, { title: b2.variants(s2), children: /* @__PURE__ */ window.wp.element.jsxs(
+            !d2 && !u2 && s2 > 0 ? /* @__PURE__ */ window.wp.element.jsx(ye, { title: f2.variants(s2), children: /* @__PURE__ */ window.wp.element.jsxs(
               "span",
               {
                 tabIndex: 0,
-                "aria-label": b2.variants(s2),
+                "aria-label": f2.variants(s2),
                 "data-variants": s2,
                 className: "inline-flex shrink-0 items-center gap-0.5 rounded-sm font-mono text-[10px] text-neutral-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 dark:text-neutral-500",
                 children: [
@@ -14681,18 +14683,18 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
               "data-metrics": "",
               className: "flex items-center gap-3 @max-[600px]:col-start-2 @max-[600px]:row-start-2 @max-[600px]:gap-2.5",
               children: u2 ? /* @__PURE__ */ window.wp.element.jsx(
-                He,
+                ge,
                 {
                   "aria-hidden": void 0,
                   role: "status",
-                  "aria-label": b2.pending,
+                  "aria-label": f2.pending,
                   className: "h-3.5 w-[130px] rounded-md"
                 }
-              ) : d2 ? x2 ? /* @__PURE__ */ window.wp.element.jsx(ve, { title: b2.bucketEstimated, children: /* @__PURE__ */ window.wp.element.jsx(
+              ) : d2 ? x2 ? /* @__PURE__ */ window.wp.element.jsx(ye, { title: f2.bucketEstimated, children: /* @__PURE__ */ window.wp.element.jsx(
                 "span",
                 {
                   tabIndex: 0,
-                  "aria-label": `${b2.bucket[x2]} — ${b2.bucketEstimated}`,
+                  "aria-label": `${f2.bucket[x2]} — ${f2.bucketEstimated}`,
                   "data-bucket": x2,
                   className: "inline-flex w-[64px] justify-end rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40",
                   children: /* @__PURE__ */ window.wp.element.jsxs(
@@ -14700,16 +14702,16 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                     {
                       className: N(
                         "rounded px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide",
-                        Il[x2]
+                        Sl[x2]
                       ),
                       children: [
                         "~ ",
-                        b2.bucket[x2]
+                        f2.bucket[x2]
                       ]
                     }
                   )
                 }
-              ) }) : null : S2 ? (
+              ) }) : null : E2 ? (
                 // Three FIXED-width slots whenever the row has any live metric, so
                 // a keyword with only a KD (or only a volume) keeps its number in
                 // the same column as its neighbours instead of sliding into the
@@ -14724,21 +14726,21 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                         "span",
                         {
                           "data-volume": a3.volumeNumber,
-                          "aria-label": b2.volume(
-                            Ot(a3.volumeNumber, h4),
+                          "aria-label": f2.volume(
+                            Ot(a3.volumeNumber, m3),
                             a3.volumeNumber
                           ),
-                          children: Ot(a3.volumeNumber, h4)
+                          children: Ot(a3.volumeNumber, m3)
                         }
                       ) : null
                     }
                   ),
-                  /* @__PURE__ */ window.wp.element.jsx("span", { "data-kd-slot": "", className: "inline-flex w-[62px]", children: typeof a3?.kd == "number" ? /* @__PURE__ */ window.wp.element.jsx(ve, { title: b2.kd(a3.kd, z2, l2), children: /* @__PURE__ */ window.wp.element.jsx(
-                    ea,
+                  /* @__PURE__ */ window.wp.element.jsx("span", { "data-kd-slot": "", className: "inline-flex w-[62px]", children: typeof a3?.kd == "number" ? /* @__PURE__ */ window.wp.element.jsx(ye, { title: f2.kd(a3.kd, z2, l2), children: /* @__PURE__ */ window.wp.element.jsx(
+                    ta,
                     {
                       kd: a3.kd,
                       state: z2,
-                      "aria-label": b2.kd(a3.kd, z2, l2)
+                      "aria-label": f2.kd(a3.kd, z2, l2)
                     }
                   ) }) : null }),
                   /* @__PURE__ */ window.wp.element.jsx("span", { "data-intent-slot": "", className: "inline-flex w-[60px] justify-start", children: a3?.intent ? /* @__PURE__ */ window.wp.element.jsx(
@@ -14746,7 +14748,7 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                     {
                       "data-intent": a3.intent,
                       className: "rounded bg-neutral-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400",
-                      children: b2.intent[a3.intent]
+                      children: f2.intent[a3.intent]
                     }
                   ) : null })
                 ] })
@@ -14765,13 +14767,13 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                 "@max-[600px]:col-start-3 @max-[600px]:row-span-2 @max-[600px]:row-start-1 @max-[600px]:opacity-100"
               ),
               children: [
-                k2 && !T3 ? /* @__PURE__ */ window.wp.element.jsx(
+                k2 && !C2 ? /* @__PURE__ */ window.wp.element.jsx(
                   "button",
                   {
                     type: "button",
                     onClick: k2,
-                    "aria-label": b2.moveToTop(r2),
-                    title: b2.moveToTop(r2),
+                    "aria-label": f2.moveToTop(r2),
+                    title: f2.moveToTop(r2),
                     "data-kb-move-top": "",
                     className: N(
                       Ht,
@@ -14784,8 +14786,8 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                   "button",
                   {
                     type: "button",
-                    onClick: m3,
-                    "aria-label": b2.remove(r2),
+                    onClick: h4,
+                    "aria-label": f2.remove(r2),
                     "data-kb-remove": "",
                     className: N(
                       Ht,
@@ -14794,7 +14796,7 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
                     children: /* @__PURE__ */ window.wp.element.jsx(X$1, { size: 14, "aria-hidden": "true" })
                   }
                 ),
-                f2
+                b2
               ]
             }
           )
@@ -14803,8 +14805,8 @@ const Ht = "inline-flex shrink-0 cursor-pointer items-center justify-center roun
     );
   }
 );
-ra.displayName = "KeywordRow";
-const Sl = {
+aa.displayName = "KeywordRow";
+const Dl = {
   listAria: "Keyword bank, in publish order",
   pillarsAria: "Pillar keywords",
   publishOrder: "Publish order · best winnable volume first",
@@ -14816,8 +14818,8 @@ const Sl = {
   pillarsBody: "Long-term targets above your difficulty ceiling — published after the winnable ones.",
   variantsLine: (t2) => `${t2} long-tail variants ready — each post gets its own keyphrase, so seeds can safely repeat.`,
   movedToTop: "Moved to position 1"
-}, Dl = 15, Ml = 22, Pl = 440;
-function Ts({
+}, Ml = 15, Pl = 22, $l = 440;
+function zs({
   items: t2,
   kdCeiling: r2 = null,
   estimated: a3 = false,
@@ -14826,24 +14828,24 @@ function Ts({
   onRemove: s2,
   onMoveToTop: o4,
   addInputRef: d2,
-  collapseAt: u2 = Dl,
-  locale: m3,
+  collapseAt: u2 = Ml,
+  locale: h4,
   labels: k2,
-  rowLabels: h4,
-  className: y2
+  rowLabels: m3,
+  className: w2
 }) {
-  const p2 = { ...Sl, ...k2 }, L2 = { ...ta, ...h4 }, f2 = window.wp.element.useId(), [g2, b2] = window.wp.element.useState(false), [z2, T3] = window.wp.element.useState(""), N$12 = window.wp.element.useRef(null), E2 = window.wp.element.useRef(null), { regular: S2, pillars: x2 } = window.wp.element.useMemo(() => {
+  const p2 = { ...Dl, ...k2 }, T3 = { ...ra, ...m3 }, b2 = window.wp.element.useId(), [g2, f2] = window.wp.element.useState(false), [z2, C2] = window.wp.element.useState(""), N$12 = window.wp.element.useRef(null), S2 = window.wp.element.useRef(null), { regular: E2, pillars: x2 } = window.wp.element.useMemo(() => {
     const A2 = [], j2 = [];
     for (const O2 of t2)
-      (!a3 && !O2.pending && (O2.pillar ?? Jr(O2.metrics?.kd, r2) === "pillar") ? j2 : A2).push(O2);
+      (!a3 && !O2.pending && (O2.pillar ?? ea(O2.metrics?.kd, r2) === "pillar") ? j2 : A2).push(O2);
     return { regular: A2, pillars: j2 };
-  }, [t2, a3, r2]), H2 = S2.length + x2.length, v2 = H2 > u2, P2 = v2 && !g2, K2 = P2 ? S2.slice(0, u2) : S2, V2 = H2 - K2.length, R2 = a3 ? 0 : t2.reduce((A2, j2) => A2 + (j2.variantCount ?? 0), 0), M2 = (A2, j2) => {
-    E2.current = j2, s2(A2);
+  }, [t2, a3, r2]), H2 = E2.length + x2.length, v2 = H2 > u2, P2 = v2 && !g2, G2 = P2 ? E2.slice(0, u2) : E2, V2 = H2 - G2.length, R2 = a3 ? 0 : t2.reduce((A2, j2) => A2 + (j2.variantCount ?? 0), 0), M2 = (A2, j2) => {
+    S2.current = j2, s2(A2);
   };
   window.wp.element.useEffect(() => {
-    const A2 = E2.current;
+    const A2 = S2.current;
     if (A2 === null) return;
-    E2.current = null;
+    S2.current = null;
     const j2 = Array.from(
       N$12.current?.querySelectorAll("[data-kb-remove]") ?? []
     );
@@ -14854,9 +14856,9 @@ function Ts({
     j2[Math.min(A2, j2.length - 1)]?.focus();
   }, [t2, d2]);
   const I2 = (A2) => {
-    o4?.(A2), T3(""), requestAnimationFrame(() => T3(p2.movedToTop));
+    o4?.(A2), C2(""), requestAnimationFrame(() => C2(p2.movedToTop));
   }, B2 = (A2, j2, O2, te2) => /* @__PURE__ */ window.wp.element.jsx(
-    ra,
+    aa,
     {
       position: j2,
       keyword: A2.keyword,
@@ -14869,16 +14871,16 @@ function Ts({
       pending: A2.pending,
       onRemove: () => M2(A2.keyword, O2),
       onMoveToTop: o4 && !te2 ? () => I2(A2.keyword) : void 0,
-      locale: m3,
-      animationDelayMs: Math.min(O2 * Ml, Pl),
-      labels: L2
+      locale: h4,
+      animationDelayMs: Math.min(O2 * Pl, $l),
+      labels: T3
     },
     A2.keyword
   );
-  return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: N$12, className: N("flex flex-col", y2), "data-keyword-bank": "", children: [
+  return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: N$12, className: N("flex flex-col", w2), "data-keyword-bank": "", children: [
     /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center justify-between gap-3 px-2 pb-1.5", children: [
       /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[10px] font-black uppercase leading-none tracking-widest text-neutral-400 dark:text-neutral-500", children: p2.publishOrder }),
-      a3 ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[10px] text-neutral-400 dark:text-neutral-500", children: p2.orderEstimated }) : l2 ? i2 ? /* @__PURE__ */ window.wp.element.jsx(ve, { title: i2, position: "top-end", children: /* @__PURE__ */ window.wp.element.jsx(
+      a3 ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[10px] text-neutral-400 dark:text-neutral-500", children: p2.orderEstimated }) : l2 ? i2 ? /* @__PURE__ */ window.wp.element.jsx(ye, { title: i2, position: "top-end", children: /* @__PURE__ */ window.wp.element.jsx(
         "span",
         {
           tabIndex: 0,
@@ -14893,11 +14895,11 @@ function Ts({
       /* @__PURE__ */ window.wp.element.jsx(
         "ul",
         {
-          id: f2,
+          id: b2,
           "aria-label": p2.listAria,
           className: "@container flex flex-col",
           "data-collapsed": P2 ? "" : void 0,
-          children: K2.map((A2, j2) => B2(A2, j2 + 1, j2, false))
+          children: G2.map((A2, j2) => B2(A2, j2 + 1, j2, false))
         }
       ),
       P2 ? (
@@ -14925,7 +14927,7 @@ function Ts({
             /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[11px] text-neutral-500 dark:text-neutral-400", children: p2.pillarsBody })
           ] }),
           /* @__PURE__ */ window.wp.element.jsx("ul", { "aria-label": p2.pillarsAria, className: "@container flex flex-col", children: x2.map(
-            (A2, j2) => B2(A2, S2.length + j2 + 1, S2.length + j2, true)
+            (A2, j2) => B2(A2, E2.length + j2 + 1, E2.length + j2, true)
           ) })
         ]
       }
@@ -14942,9 +14944,9 @@ function Ts({
             "button",
             {
               type: "button",
-              onClick: () => b2((A2) => !A2),
+              onClick: () => f2((A2) => !A2),
               "aria-expanded": !P2,
-              "aria-controls": f2,
+              "aria-controls": b2,
               "data-kb-toggle": "",
               className: N(
                 "inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 px-4 py-1.5 text-xs font-bold transition-all duration-fast ease-out hover:scale-[1.02] active:scale-[0.98]",
@@ -14983,7 +14985,7 @@ function Ts({
     /* @__PURE__ */ window.wp.element.jsx("span", { "aria-live": "polite", className: "sr-only", children: z2 })
   ] });
 }
-const $l = {
+const Bl = {
   sectionTitle: "Referral links",
   optionalTag: "optional",
   siteHelper: "Your tracking links, woven into posts where they fit. Links added here seed every new campaign on this site.",
@@ -15016,7 +15018,7 @@ function Vt(t2) {
   const r2 = t2.trim().replace(/^https?:\/\//i, "").split("/")[0];
   return r2.includes(".") ? r2 : "";
 }
-function Bl(t2) {
+function Fl(t2) {
   try {
     const r2 = new URL(t2);
     return r2.protocol === "http:" || r2.protocol === "https:";
@@ -15024,8 +15026,8 @@ function Bl(t2) {
     return false;
   }
 }
-const Fl = () => ({ url: "", label: "", relevanceKeywords: [] });
-function Rs({
+const jl = () => ({ url: "", label: "", relevanceKeywords: [] });
+function _s({
   value: t2,
   onChange: r2,
   binding: a3,
@@ -15034,47 +15036,47 @@ function Rs({
   disabled: s2 = false,
   labels: o4
 }) {
-  const d2 = { ...$l, ...o4 }, u2 = window.wp.element.useRef(0), m3 = window.wp.element.useRef([]);
-  for (; m3.current.length < t2.length; ) m3.current.push(u2.current++);
-  m3.current.length > t2.length && (m3.current.length = t2.length);
-  const [k2, h4] = window.wp.element.useState({}), [y2, p2] = window.wp.element.useState({}), [L2, f2] = window.wp.element.useState(/* @__PURE__ */ new Set()), g2 = (R2) => {
+  const d2 = { ...Bl, ...o4 }, u2 = window.wp.element.useRef(0), h4 = window.wp.element.useRef([]);
+  for (; h4.current.length < t2.length; ) h4.current.push(u2.current++);
+  h4.current.length > t2.length && (h4.current.length = t2.length);
+  const [k2, m3] = window.wp.element.useState({}), [w2, p2] = window.wp.element.useState({}), [T3, b2] = window.wp.element.useState(/* @__PURE__ */ new Set()), g2 = (R2) => {
     requestAnimationFrame(() => {
       document.querySelector(`[data-referral-label="${R2}"]`)?.focus();
     });
-  }, b2 = () => {
+  }, f2 = () => {
     if (s2) return;
     const R2 = u2.current++;
-    m3.current = [...m3.current, R2], r2([...t2, Fl()]), g2(R2);
+    h4.current = [...h4.current, R2], r2([...t2, jl()]), g2(R2);
   }, z2 = (R2) => {
-    s2 || (m3.current = m3.current.filter((M2, I2) => I2 !== R2), r2(t2.filter((M2, I2) => I2 !== R2)));
-  }, T3 = (R2, M2) => {
+    s2 || (h4.current = h4.current.filter((M2, I2) => I2 !== R2), r2(t2.filter((M2, I2) => I2 !== R2)));
+  }, C2 = (R2, M2) => {
     r2(t2.map((I2, B2) => B2 === R2 ? { ...I2, ...M2 } : I2));
   }, N$12 = (R2, M2, I2) => {
-    h4((B2) => {
+    m3((B2) => {
       const A2 = { ...B2[R2] ?? {} };
       return I2 ? A2[M2] = true : delete A2[M2], { ...B2, [R2]: A2 };
     });
-  }, E2 = (R2, M2) => {
-    const I2 = (y2[M2] ?? "").trim();
+  }, S2 = (R2, M2) => {
+    const I2 = (w2[M2] ?? "").trim();
     if (!I2) return;
     const B2 = t2[R2].relevanceKeywords ?? [];
-    B2.includes(I2) || T3(R2, { relevanceKeywords: [...B2, I2] }), p2((A2) => ({ ...A2, [M2]: "" }));
-  }, S2 = (R2, M2) => {
+    B2.includes(I2) || C2(R2, { relevanceKeywords: [...B2, I2] }), p2((A2) => ({ ...A2, [M2]: "" }));
+  }, E2 = (R2, M2) => {
     const I2 = t2[R2].relevanceKeywords ?? [];
-    T3(R2, { relevanceKeywords: I2.filter((B2) => B2 !== M2) });
+    C2(R2, { relevanceKeywords: I2.filter((B2) => B2 !== M2) });
   }, x2 = (R2, M2, I2) => {
     if (R2.key === "Enter")
-      R2.preventDefault(), E2(M2, I2);
-    else if (R2.key === "Backspace" && (y2[I2] ?? "") === "") {
+      R2.preventDefault(), S2(M2, I2);
+    else if (R2.key === "Backspace" && (w2[I2] ?? "") === "") {
       const B2 = t2[M2].relevanceKeywords ?? [];
-      B2.length > 0 && (R2.preventDefault(), S2(M2, B2[B2.length - 1]));
+      B2.length > 0 && (R2.preventDefault(), E2(M2, B2[B2.length - 1]));
     }
-  }, H2 = (R2) => f2((M2) => new Set(M2).add(R2)), v2 = (R2, M2) => {
-    T3(R2, { anchorText: void 0 }), f2((I2) => {
+  }, H2 = (R2) => b2((M2) => new Set(M2).add(R2)), v2 = (R2, M2) => {
+    C2(R2, { anchorText: void 0 }), b2((I2) => {
       const B2 = new Set(I2);
       return B2.delete(M2), B2;
     });
-  }, P2 = a3 === "site" ? d2.siteHelper : d2.campaignHelper, K2 = i2 || l2 ? /* @__PURE__ */ window.wp.element.jsx(
+  }, P2 = a3 === "site" ? d2.siteHelper : d2.campaignHelper, G2 = i2 || l2 ? /* @__PURE__ */ window.wp.element.jsx(
     "a",
     {
       href: l2 ?? "#",
@@ -15088,7 +15090,7 @@ function Rs({
     /* @__PURE__ */ window.wp.element.jsx(Info$1, { size: 13, className: "mt-px shrink-0", "aria-hidden": "true" }),
     /* @__PURE__ */ window.wp.element.jsxs("span", { children: [
       d2.ftcBefore,
-      K2,
+      G2,
       d2.ftcAfter
     ] })
   ] });
@@ -15116,13 +15118,13 @@ function Rs({
           t2.length === 0 ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col items-center gap-3 rounded-xl border border-dashed border-neutral-200 px-6 py-9 text-center dark:border-neutral-700", children: [
             /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex size-10 items-center justify-center rounded-full bg-neutral-100 text-neutral-400 dark:bg-white/[.06] dark:text-neutral-500", children: /* @__PURE__ */ window.wp.element.jsx(Link$1, { size: 17, "aria-hidden": "true" }) }),
             /* @__PURE__ */ window.wp.element.jsx("p", { className: "max-w-xs text-sm leading-relaxed text-neutral-500 dark:text-neutral-400", children: d2.emptyText }),
-            /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: "secondary", size: "sm", onClick: b2, disabled: s2, children: [
+            /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: "secondary", size: "sm", onClick: f2, disabled: s2, children: [
               /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 14 }),
               d2.addLink
             ] })
           ] }) : /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
             t2.map((R2, M2) => {
-              const I2 = m3.current[M2], B2 = k2[I2] ?? {}, A2 = R2.relevanceKeywords ?? [], j2 = L2.has(I2) || typeof R2.anchorText == "string" && R2.anchorText.length > 0;
+              const I2 = h4.current[M2], B2 = k2[I2] ?? {}, A2 = R2.relevanceKeywords ?? [], j2 = T3.has(I2) || typeof R2.anchorText == "string" && R2.anchorText.length > 0;
               return /* @__PURE__ */ window.wp.element.jsx(
                 "div",
                 {
@@ -15136,7 +15138,7 @@ function Rs({
                           style: { gridTemplateColumns: "minmax(0,2fr) minmax(0,3fr)" },
                           children: [
                             /* @__PURE__ */ window.wp.element.jsx(
-                              Ie,
+                              Ne,
                               {
                                 label: d2.labelLabel,
                                 required: true,
@@ -15147,12 +15149,12 @@ function Rs({
                                 disabled: s2,
                                 "aria-invalid": B2.label ? true : void 0,
                                 error: B2.label ? d2.errorLabelRequired : void 0,
-                                onChange: (O2) => T3(M2, { label: O2.target.value }),
+                                onChange: (O2) => C2(M2, { label: O2.target.value }),
                                 onBlur: () => N$12(I2, "label", R2.label.trim() === "")
                               }
                             ),
                             /* @__PURE__ */ window.wp.element.jsx(
-                              Ie,
+                              Ne,
                               {
                                 label: d2.urlLabel,
                                 required: true,
@@ -15163,12 +15165,12 @@ function Rs({
                                 disabled: s2,
                                 "aria-invalid": B2.url ? true : void 0,
                                 error: B2.url ? d2.errorUrlInvalid : void 0,
-                                leftAdornment: Vt(R2.url) ? /* @__PURE__ */ window.wp.element.jsx(wt, { domain: Vt(R2.url), size: 14 }) : /* @__PURE__ */ window.wp.element.jsx(Globe$1, { size: 14, className: "shrink-0 text-neutral-400", "aria-hidden": "true" }),
-                                onChange: (O2) => T3(M2, { url: O2.target.value }),
+                                leftAdornment: Vt(R2.url) ? /* @__PURE__ */ window.wp.element.jsx(yt, { domain: Vt(R2.url), size: 14 }) : /* @__PURE__ */ window.wp.element.jsx(Globe$1, { size: 14, className: "shrink-0 text-neutral-400", "aria-hidden": "true" }),
+                                onChange: (O2) => C2(M2, { url: O2.target.value }),
                                 onBlur: () => N$12(
                                   I2,
                                   "url",
-                                  R2.url.trim() !== "" && !Bl(R2.url.trim())
+                                  R2.url.trim() !== "" && !Fl(R2.url.trim())
                                 )
                               }
                             )
@@ -15205,7 +15207,7 @@ function Rs({
                                       {
                                         type: "button",
                                         "aria-label": d2.removeKeyword(O2),
-                                        onClick: () => S2(M2, O2),
+                                        onClick: () => E2(M2, O2),
                                         disabled: s2,
                                         className: "ml-0.5 shrink-0 cursor-pointer rounded text-brand-500 transition-colors hover:text-red-600 dark:text-brand-400",
                                         children: /* @__PURE__ */ window.wp.element.jsx(X$1, { size: 11 })
@@ -15219,13 +15221,13 @@ function Rs({
                                 "input",
                                 {
                                   type: "text",
-                                  value: y2[I2] ?? "",
+                                  value: w2[I2] ?? "",
                                   placeholder: A2.length ? "" : d2.keywordsPlaceholder,
                                   "aria-label": d2.keywordsAddAria,
                                   disabled: s2,
                                   onChange: (O2) => p2((te2) => ({ ...te2, [I2]: O2.target.value })),
                                   onKeyDown: (O2) => x2(O2, M2, I2),
-                                  onBlur: () => E2(M2, I2),
+                                  onBlur: () => S2(M2, I2),
                                   className: "min-w-[130px] flex-1 border-0 bg-transparent px-1.5 py-0.5 text-sm text-neutral-900 outline-none placeholder:text-neutral-400 dark:text-white dark:placeholder:text-neutral-600"
                                 }
                               )
@@ -15234,14 +15236,14 @@ function Rs({
                         )
                       ] }),
                       j2 ? /* @__PURE__ */ window.wp.element.jsx(
-                        Ie,
+                        Ne,
                         {
                           label: d2.anchorLabel,
                           size: "sm",
                           placeholder: d2.anchorPlaceholder,
                           value: R2.anchorText ?? "",
                           disabled: s2,
-                          onChange: (O2) => T3(M2, { anchorText: O2.target.value || void 0 }),
+                          onChange: (O2) => C2(M2, { anchorText: O2.target.value || void 0 }),
                           rightAdornment: R2.anchorText ? /* @__PURE__ */ window.wp.element.jsx(
                             Rr,
                             {
@@ -15287,7 +15289,7 @@ function Rs({
                 I2
               );
             }),
-            /* @__PURE__ */ window.wp.element.jsx("div", { children: /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: "secondary", size: "sm", onClick: b2, disabled: s2, children: [
+            /* @__PURE__ */ window.wp.element.jsx("div", { children: /* @__PURE__ */ window.wp.element.jsxs(Rr, { variant: "secondary", size: "sm", onClick: f2, disabled: s2, children: [
               /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 14 }),
               d2.addLink
             ] }) })
@@ -15298,7 +15300,7 @@ function Rs({
     }
   );
 }
-const jl = window.wp.element.forwardRef(
+const Ol = window.wp.element.forwardRef(
   ({ icon: t2, title: r2, description: a3, action: l2, iconTone: i2 = "brand", className: s2, ...o4 }, d2) => /* @__PURE__ */ window.wp.element.jsxs(
     "div",
     {
@@ -15328,8 +15330,8 @@ const jl = window.wp.element.forwardRef(
     }
   )
 );
-jl.displayName = "EmptyState";
-const yt = window.wp.element.forwardRef(
+Ol.displayName = "EmptyState";
+const wt = window.wp.element.forwardRef(
   ({ children: t2, className: r2, variant: a3 = "default", interactive: l2 = false, ...i2 }, s2) => /* @__PURE__ */ window.wp.element.jsx(
     "div",
     {
@@ -15359,8 +15361,8 @@ const yt = window.wp.element.forwardRef(
     }
   )
 );
-yt.displayName = "Card";
-const Hl = ({
+wt.displayName = "Card";
+const Vl = ({
   open: t2,
   onClose: r2,
   src: a3,
@@ -15380,7 +15382,7 @@ const Hl = ({
     leave: "duration-normal ease-in",
     leaveFrom: "opacity-100",
     leaveTo: "opacity-0",
-    children: /* @__PURE__ */ window.wp.element.jsxs(ze$2, { className: "fixed inset-0 flex items-center justify-center overflow-y-auto bg-neutral-950/95 p-4 sm:p-10", children: [
+    children: /* @__PURE__ */ window.wp.element.jsxs(ze$1, { className: "fixed inset-0 flex items-center justify-center overflow-y-auto bg-neutral-950/95 p-4 sm:p-10", children: [
       /* @__PURE__ */ window.wp.element.jsx(
         "button",
         {
@@ -15415,9 +15417,9 @@ const Hl = ({
     ] })
   }
 ) }) });
-Hl.displayName = "MediaLightbox";
-const Vl = ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"];
-function As({
+Vl.displayName = "MediaLightbox";
+const Ul = ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"];
+function Ss({
   options: t2,
   value: r2,
   onChange: a3,
@@ -15426,47 +15428,47 @@ function As({
   disabled: s2,
   layout: o4 = "card"
 }) {
-  const d2 = o4 === "row", u2 = window.wp.element.useRef([]), m3 = t2.findIndex((h4) => h4.value === r2);
+  const d2 = o4 === "row", u2 = window.wp.element.useRef([]), h4 = t2.findIndex((m3) => m3.value === r2);
   return /* @__PURE__ */ window.wp.element.jsx(
     "div",
     {
       role: "radiogroup",
       "aria-label": l2,
-      onKeyDown: (h4) => {
-        if (s2 || !Vl.includes(h4.key)) return;
-        h4.preventDefault();
-        const y2 = t2.flatMap((f2, g2) => f2.disabled ? [] : [g2]);
-        if (y2.length === 0) return;
+      onKeyDown: (m3) => {
+        if (s2 || !Ul.includes(m3.key)) return;
+        m3.preventDefault();
+        const w2 = t2.flatMap((b2, g2) => b2.disabled ? [] : [g2]);
+        if (w2.length === 0) return;
         let p2;
-        if (h4.key === "Home")
-          p2 = y2[0];
-        else if (h4.key === "End")
-          p2 = y2[y2.length - 1];
+        if (m3.key === "Home")
+          p2 = w2[0];
+        else if (m3.key === "End")
+          p2 = w2[w2.length - 1];
         else {
-          const f2 = h4.key === "ArrowRight" || h4.key === "ArrowDown" ? 1 : -1, g2 = y2.indexOf(m3);
-          p2 = g2 === -1 ? y2[0] : y2[(g2 + f2 + y2.length) % y2.length];
+          const b2 = m3.key === "ArrowRight" || m3.key === "ArrowDown" ? 1 : -1, g2 = w2.indexOf(h4);
+          p2 = g2 === -1 ? w2[0] : w2[(g2 + b2 + w2.length) % w2.length];
         }
-        const L2 = t2[p2];
-        L2 && (L2.value !== r2 && a3(L2.value), u2.current[p2]?.focus());
+        const T3 = t2[p2];
+        T3 && (T3.value !== r2 && a3(T3.value), u2.current[p2]?.focus());
       },
       className: N(
         "grid gap-2",
         d2 ? "grid-cols-1" : "grid-cols-2 sm:grid-cols-4",
         i2
       ),
-      children: t2.map((h4, y2) => {
-        const p2 = h4.value === r2, L2 = h4.icon, f2 = !!h4.disabled, g2 = p2 && h4.detail != null, b2 = /* @__PURE__ */ window.wp.element.jsxs(
+      children: t2.map((m3, w2) => {
+        const p2 = m3.value === r2, T3 = m3.icon, b2 = !!m3.disabled, g2 = p2 && m3.detail != null, f2 = /* @__PURE__ */ window.wp.element.jsxs(
           "button",
           {
             ref: (z2) => {
-              u2.current[y2] = z2;
+              u2.current[w2] = z2;
             },
             type: "button",
             role: "radio",
             "aria-checked": p2,
-            disabled: s2 || f2,
-            tabIndex: p2 || m3 === -1 && y2 === 0 ? 0 : -1,
-            onClick: () => a3(h4.value),
+            disabled: s2 || b2,
+            tabIndex: p2 || h4 === -1 && w2 === 0 ? 0 : -1,
+            onClick: () => a3(m3.value),
             className: N(
               "relative flex cursor-pointer rounded-xl border p-3 text-left transition-all duration-fast",
               // Spec: specs/article-delivery-connect-flow.md §10.2 (row layout).
@@ -15482,23 +15484,23 @@ function As({
             ),
             children: [
               p2 && !d2 && /* @__PURE__ */ window.wp.element.jsx(Check$1, { size: 14, className: "absolute top-2 right-2 text-brand-500", "aria-hidden": "true" }),
-              h4.media != null ? /* @__PURE__ */ window.wp.element.jsx(
+              m3.media != null ? /* @__PURE__ */ window.wp.element.jsx(
                 "span",
                 {
                   "data-slot": "media",
                   "aria-hidden": "true",
                   className: "flex size-8 shrink-0 items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-900 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white",
-                  children: h4.media
+                  children: m3.media
                 }
-              ) : L2 && /* @__PURE__ */ window.wp.element.jsx(L2, { size: 16, className: p2 ? "text-brand-500" : "text-neutral-400" }),
+              ) : T3 && /* @__PURE__ */ window.wp.element.jsx(T3, { size: 16, className: p2 ? "text-brand-500" : "text-neutral-400" }),
               /* @__PURE__ */ window.wp.element.jsxs("span", { className: N("flex min-w-0 flex-col gap-0.5", d2 && "flex-1"), children: [
-                /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[12.5px] font-bold text-neutral-900 dark:text-white", children: h4.label }),
-                h4.description != null && // 12px neutral-500: the old 10px neutral-400 was 2.54:1
+                /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[12.5px] font-bold text-neutral-900 dark:text-white", children: m3.label }),
+                m3.description != null && // 12px neutral-500: the old 10px neutral-400 was 2.54:1
                 // (specs/article-delivery-connect-flow.md §7).
-                /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-xs leading-snug text-neutral-500 dark:text-neutral-400", children: h4.description })
+                /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-xs leading-snug text-neutral-500 dark:text-neutral-400", children: m3.description })
               ] }),
               p2 && d2 && /* @__PURE__ */ window.wp.element.jsx(Check$1, { size: 16, className: "shrink-0 text-brand-500", "aria-hidden": "true" }),
-              f2 && /* @__PURE__ */ window.wp.element.jsx(
+              b2 && /* @__PURE__ */ window.wp.element.jsx(
                 Lock$1,
                 {
                   "data-slot": "locked",
@@ -15511,55 +15513,55 @@ function As({
           }
         );
         return /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
-          h4.divider,
+          m3.divider,
           g2 ? /* @__PURE__ */ window.wp.element.jsxs(
             "div",
             {
               "data-slot": "option-frame",
               className: "rounded-xl border border-brand-400 bg-brand-50/60 dark:border-brand-500/50 dark:bg-brand-500/10",
               children: [
-                b2,
-                /* @__PURE__ */ window.wp.element.jsx("div", { className: "px-3 pb-3 motion-safe:animate-slide-in-bottom", children: h4.detail })
+                f2,
+                /* @__PURE__ */ window.wp.element.jsx("div", { className: "px-3 pb-3 motion-safe:animate-slide-in-bottom", children: m3.detail })
               ]
             }
-          ) : b2
-        ] }, h4.value);
+          ) : f2
+        ] }, m3.value);
       })
     }
   );
 }
-const na = window.wp.element.createContext(
+const la = window.wp.element.createContext(
   null
 );
-function la(t2) {
-  const r2 = window.wp.element.useContext(na);
+function ia(t2) {
+  const r2 = window.wp.element.useContext(la);
   if (!r2)
     throw new Error(`${t2} must be used within a PresetRadioCardGroup.`);
   return r2;
 }
-const ql = ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"], ia = window.wp.element.forwardRef(
+const Xl = ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"], sa = window.wp.element.forwardRef(
   ({ value: t2, onValueChange: r2, className: a3, onKeyDown: l2, children: i2, ...s2 }, o4) => {
     const d2 = (u2) => {
-      if (l2?.(u2), u2.defaultPrevented || !ql.includes(u2.key)) return;
-      const m3 = Array.from(
+      if (l2?.(u2), u2.defaultPrevented || !Xl.includes(u2.key)) return;
+      const h4 = Array.from(
         u2.currentTarget.querySelectorAll('[role="radio"]')
       ).filter((p2) => !p2.disabled);
-      if (m3.length === 0) return;
+      if (h4.length === 0) return;
       const k2 = u2.target.closest('[role="radio"]');
       if (!k2) return;
-      const h4 = m3.indexOf(k2);
-      let y2;
+      const m3 = h4.indexOf(k2);
+      let w2;
       if (u2.key === "Home")
-        y2 = 0;
+        w2 = 0;
       else if (u2.key === "End")
-        y2 = m3.length - 1;
+        w2 = h4.length - 1;
       else {
         const p2 = u2.key === "ArrowRight" || u2.key === "ArrowDown" ? 1 : -1;
-        y2 = h4 === -1 ? 0 : (h4 + p2 + m3.length) % m3.length;
+        w2 = m3 === -1 ? 0 : (m3 + p2 + h4.length) % h4.length;
       }
-      u2.preventDefault(), m3[y2].focus(), m3[y2].click();
+      u2.preventDefault(), h4[w2].focus(), h4[w2].click();
     };
-    return /* @__PURE__ */ window.wp.element.jsx(na.Provider, { value: { value: t2, onValueChange: r2 }, children: /* @__PURE__ */ window.wp.element.jsx(
+    return /* @__PURE__ */ window.wp.element.jsx(la.Provider, { value: { value: t2, onValueChange: r2 }, children: /* @__PURE__ */ window.wp.element.jsx(
       "div",
       {
         ref: o4,
@@ -15572,8 +15574,8 @@ const ql = ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"], i
     ) });
   }
 );
-ia.displayName = "PresetRadioCardGroup";
-const Xl = window.wp.element.forwardRef(
+sa.displayName = "PresetRadioCardGroup";
+const Yl = window.wp.element.forwardRef(
   ({
     value: t2,
     name: r2,
@@ -15584,16 +15586,16 @@ const Xl = window.wp.element.forwardRef(
     className: o4,
     onClick: d2,
     ...u2
-  }, m3) => {
-    const k2 = la("PresetRadioCard"), h4 = k2.value === t2, y2 = k2.value == null || h4 ? 0 : -1;
+  }, h4) => {
+    const k2 = ia("PresetRadioCard"), m3 = k2.value === t2, w2 = k2.value == null || m3 ? 0 : -1;
     return /* @__PURE__ */ window.wp.element.jsxs(
       "button",
       {
-        ref: m3,
+        ref: h4,
         type: "button",
         role: "radio",
-        "aria-checked": h4,
-        tabIndex: y2,
+        "aria-checked": m3,
+        tabIndex: w2,
         onClick: (p2) => {
           d2?.(p2), p2.defaultPrevented || k2.onValueChange(t2);
         },
@@ -15603,7 +15605,7 @@ const Xl = window.wp.element.forwardRef(
           // offset measured about 1.7:1 against white (visual-signatures handoff §10).
           "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-neutral-900",
           "disabled:cursor-not-allowed disabled:opacity-55",
-          h4 ? "border-brand-600 bg-brand-50/60 shadow-glow-brand dark:border-brand-400 dark:bg-brand-500/10" : "border-neutral-200 bg-white hover:border-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-neutral-600",
+          m3 ? "border-brand-600 bg-brand-50/60 shadow-glow-brand dark:border-brand-400 dark:bg-brand-500/10" : "border-neutral-200 bg-white hover:border-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-neutral-600",
           o4
         ),
         ...u2,
@@ -15611,7 +15613,7 @@ const Xl = window.wp.element.forwardRef(
           /* @__PURE__ */ window.wp.element.jsx("span", { className: "block h-24 w-full overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-800", children: s2 ?? (l2 ? /* @__PURE__ */ window.wp.element.jsx("img", { src: l2, alt: i2, className: "h-full w-full object-cover" }) : null) }),
           /* @__PURE__ */ window.wp.element.jsxs("span", { className: "mt-2 flex items-center justify-between gap-1", children: [
             /* @__PURE__ */ window.wp.element.jsx("span", { className: "truncate text-xs font-bold text-neutral-900 dark:text-neutral-100", children: r2 }),
-            h4 && /* @__PURE__ */ window.wp.element.jsx(
+            m3 && /* @__PURE__ */ window.wp.element.jsx(
               Check$1,
               {
                 className: "size-[13px] shrink-0 text-brand-600 dark:text-brand-400",
@@ -15625,8 +15627,8 @@ const Xl = window.wp.element.forwardRef(
     );
   }
 );
-Xl.displayName = "PresetRadioCard";
-function sa(t2, r2) {
+Yl.displayName = "PresetRadioCard";
+function da(t2, r2) {
   return N(
     "flex h-full min-w-0 flex-col rounded-xl border p-2 transition-all duration-fast ease-out",
     // Ring and hover follow the card's own control, so a focused or hovered
@@ -15641,8 +15643,8 @@ function sa(t2, r2) {
     r2
   );
 }
-const da = "flex w-full cursor-pointer flex-col items-stretch rounded-lg text-left focus:outline-hidden disabled:cursor-default";
-function oa() {
+const oa = "flex w-full cursor-pointer flex-col items-stretch rounded-lg text-left focus:outline-hidden disabled:cursor-default";
+function ca() {
   const t2 = window.wp.element.useId();
   return {
     name: `${t2}name`,
@@ -15655,7 +15657,7 @@ function oa() {
   };
 }
 const qe = (...t2) => t2.filter(Boolean).join(" ") || void 0;
-function ca({
+function ua({
   children: t2,
   inUseLabel: r2,
   inUseId: a3,
@@ -15670,7 +15672,7 @@ function ca({
       children: [
         t2,
         (r2 != null || l2) && /* @__PURE__ */ window.wp.element.jsxs("span", { className: "absolute top-2 left-2 flex items-center gap-1.5", children: [
-          r2 != null && /* @__PURE__ */ window.wp.element.jsx(Be, { id: a3, intent: "secondary", size: "xs", children: r2 }),
+          r2 != null && /* @__PURE__ */ window.wp.element.jsx(He, { id: a3, intent: "secondary", size: "xs", children: r2 }),
           l2 && /* @__PURE__ */ window.wp.element.jsx(
             "span",
             {
@@ -15694,7 +15696,7 @@ function ca({
     }
   );
 }
-function ua({
+function ma({
   ids: t2,
   name: r2,
   description: a3,
@@ -15719,10 +15721,10 @@ function ua({
         children: a3
       }
     ),
-    l2 != null && /* @__PURE__ */ window.wp.element.jsx(Be, { id: t2.medium, intent: "default", variant: "outline", size: "xs", className: "mt-0.5", children: l2 })
+    l2 != null && /* @__PURE__ */ window.wp.element.jsx(He, { id: t2.medium, intent: "default", variant: "outline", size: "xs", className: "mt-0.5", children: l2 })
   ] });
 }
-function ma({
+function ha({
   ids: t2,
   reason: r2,
   footer: a3
@@ -15747,7 +15749,7 @@ function ma({
     ) })
   ] });
 }
-const Yl = window.wp.element.forwardRef(
+const Ql = window.wp.element.forwardRef(
   ({
     value: t2,
     name: r2,
@@ -15758,46 +15760,46 @@ const Yl = window.wp.element.forwardRef(
     mediumLabel: o4,
     inUseLabel: d2,
     locked: u2 = false,
-    recommendedLabel: m3,
+    recommendedLabel: h4,
     reason: k2,
-    footer: h4,
-    disabled: y2,
+    footer: m3,
+    disabled: w2,
     className: p2,
-    onClick: L2,
-    "aria-describedby": f2,
+    onClick: T3,
+    "aria-describedby": b2,
     ...g2
-  }, b2) => {
-    const z2 = la("SignatureCard"), T3 = oa(), N2 = z2.value === t2, E2 = z2.value == null || N2 ? 0 : -1;
-    return /* @__PURE__ */ window.wp.element.jsxs("div", { "data-slot": "signature-card", className: sa(N2, p2), children: [
+  }, f2) => {
+    const z2 = ia("SignatureCard"), C2 = ca(), N2 = z2.value === t2, S2 = z2.value == null || N2 ? 0 : -1;
+    return /* @__PURE__ */ window.wp.element.jsxs("div", { "data-slot": "signature-card", className: da(N2, p2), children: [
       /* @__PURE__ */ window.wp.element.jsxs(
         "button",
         {
-          ref: b2,
+          ref: f2,
           type: "button",
           role: "radio",
           "aria-checked": N2,
           "aria-labelledby": qe(
-            T3.name,
-            a3 != null && T3.description,
-            o4 != null && T3.medium
+            C2.name,
+            a3 != null && C2.description,
+            o4 != null && C2.medium
           ),
           "aria-describedby": qe(
-            d2 != null && T3.inUse,
-            m3 != null && T3.recommended,
-            k2 != null && T3.reason,
-            h4 != null && T3.footer,
-            f2
+            d2 != null && C2.inUse,
+            h4 != null && C2.recommended,
+            k2 != null && C2.reason,
+            m3 != null && C2.footer,
+            b2
           ),
-          tabIndex: E2,
-          disabled: y2 ?? u2,
+          tabIndex: S2,
+          disabled: w2 ?? u2,
           "data-slot": "signature-card-control",
-          onClick: (S2) => {
-            L2?.(S2), S2.defaultPrevented || z2.onValueChange(t2);
+          onClick: (E2) => {
+            T3?.(E2), E2.defaultPrevented || z2.onValueChange(t2);
           },
-          className: da,
+          className: oa,
           ...g2,
           children: [
-            /* @__PURE__ */ window.wp.element.jsx(ca, { inUseLabel: d2, inUseId: T3.inUse, locked: u2, selected: N2, children: s2 ?? (l2 ? /* @__PURE__ */ window.wp.element.jsx(
+            /* @__PURE__ */ window.wp.element.jsx(ua, { inUseLabel: d2, inUseId: C2.inUse, locked: u2, selected: N2, children: s2 ?? (l2 ? /* @__PURE__ */ window.wp.element.jsx(
               "img",
               {
                 src: l2,
@@ -15808,24 +15810,24 @@ const Yl = window.wp.element.forwardRef(
               }
             ) : null) }),
             /* @__PURE__ */ window.wp.element.jsx(
-              ua,
+              ma,
               {
-                ids: T3,
+                ids: C2,
                 name: r2,
                 description: a3,
                 mediumLabel: o4,
-                recommendedLabel: m3
+                recommendedLabel: h4
               }
             )
           ]
         }
       ),
-      /* @__PURE__ */ window.wp.element.jsx(ma, { ids: T3, reason: k2, footer: h4 })
+      /* @__PURE__ */ window.wp.element.jsx(ha, { ids: C2, reason: k2, footer: m3 })
     ] });
   }
 );
-Yl.displayName = "SignatureCard";
-const Ql = window.wp.element.forwardRef(
+Ql.displayName = "SignatureCard";
+const Jl = window.wp.element.forwardRef(
   ({
     label: t2,
     description: r2,
@@ -15836,16 +15838,16 @@ const Ql = window.wp.element.forwardRef(
     locked: o4 = false,
     footer: d2,
     disabled: u2,
-    className: m3,
+    className: h4,
     "aria-describedby": k2,
-    ...h4
-  }, y2) => {
-    const p2 = oa(), L2 = s2 === true;
-    return /* @__PURE__ */ window.wp.element.jsxs("div", { "data-slot": "signature-card", className: sa(L2, m3), children: [
+    ...m3
+  }, w2) => {
+    const p2 = ca(), T3 = s2 === true;
+    return /* @__PURE__ */ window.wp.element.jsxs("div", { "data-slot": "signature-card", className: da(T3, h4), children: [
       /* @__PURE__ */ window.wp.element.jsxs(
         "button",
         {
-          ref: y2,
+          ref: w2,
           type: "button",
           "aria-pressed": s2,
           "aria-labelledby": qe(
@@ -15860,29 +15862,29 @@ const Ql = window.wp.element.forwardRef(
           ),
           disabled: u2 ?? o4,
           "data-slot": "signature-card-control",
-          className: da,
-          ...h4,
+          className: oa,
+          ...m3,
           children: [
             /* @__PURE__ */ window.wp.element.jsx(
-              ca,
+              ua,
               {
                 inUseLabel: i2,
                 inUseId: p2.inUse,
                 locked: o4,
-                selected: L2,
+                selected: T3,
                 children: a3
               }
             ),
-            /* @__PURE__ */ window.wp.element.jsx(ua, { ids: p2, name: t2, description: r2, mediumLabel: l2 })
+            /* @__PURE__ */ window.wp.element.jsx(ma, { ids: p2, name: t2, description: r2, mediumLabel: l2 })
           ]
         }
       ),
-      /* @__PURE__ */ window.wp.element.jsx(ma, { ids: p2, footer: d2 })
+      /* @__PURE__ */ window.wp.element.jsx(ha, { ids: p2, footer: d2 })
     ] });
   }
 );
-Ql.displayName = "SignatureActionCard";
-function Es({ children: t2, saved: r2 = false }) {
+Jl.displayName = "SignatureActionCard";
+function Ds({ children: t2, saved: r2 = false }) {
   const a3 = r2 ? Shapes : PenLine$1;
   return /* @__PURE__ */ window.wp.element.jsxs(
     "span",
@@ -15898,7 +15900,7 @@ function Es({ children: t2, saved: r2 = false }) {
     }
   );
 }
-function Ss() {
+function Ms() {
   return /* @__PURE__ */ window.wp.element.jsxs(
     "span",
     {
@@ -15938,8 +15940,8 @@ function Ss() {
     }
   );
 }
-const Jl = "#5B3FE5", ei = "linear-gradient(160deg,#e2dccf 0%,#c8bfae 46%,#8e8474 100%)", Ut = "rgba(0,0,0,.6)";
-function ti(t2) {
+const ei = "#5B3FE5", ti = "linear-gradient(160deg,#e2dccf 0%,#c8bfae 46%,#8e8474 100%)", Ut = "rgba(0,0,0,.6)";
+function ri(t2) {
   const r2 = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(t2.trim());
   if (!r2) return "#ffffff";
   let a3 = r2[1];
@@ -15947,14 +15949,14 @@ function ti(t2) {
   const l2 = parseInt(a3.slice(0, 2), 16), i2 = parseInt(a3.slice(2, 4), 16), s2 = parseInt(a3.slice(4, 6), 16);
   return (l2 * 299 + i2 * 587 + s2 * 114) / 1e3 >= 128 ? "#0a0a0a" : "#ffffff";
 }
-const ri = window.wp.element.forwardRef(
-  ({ kind: t2, accent: r2 = Jl, className: a3, style: l2, ...i2 }, s2) => /* @__PURE__ */ window.wp.element.jsxs(
+const ai = window.wp.element.forwardRef(
+  ({ kind: t2, accent: r2 = ei, className: a3, style: l2, ...i2 }, s2) => /* @__PURE__ */ window.wp.element.jsxs(
     "div",
     {
       ref: s2,
       "data-kind": t2,
       className: N("relative h-full w-full overflow-hidden rounded-lg", a3),
-      style: { backgroundImage: ei, ...l2 },
+      style: { backgroundImage: ti, ...l2 },
       ...i2,
       "aria-hidden": "true",
       children: [
@@ -15993,7 +15995,7 @@ const ri = window.wp.element.forwardRef(
             "span",
             {
               className: "rounded-sm px-1 py-0.5 text-[8px] font-extrabold leading-none",
-              style: { backgroundColor: r2, color: ti(r2) },
+              style: { backgroundColor: r2, color: ri(r2) },
               children: "3×"
             }
           ),
@@ -16003,20 +16005,20 @@ const ri = window.wp.element.forwardRef(
     }
   )
 );
-ri.displayName = "VideoStylePreview";
-const ai = ["top", "middle", "bottom"], ni = {
+ai.displayName = "VideoStylePreview";
+const ni = ["top", "middle", "bottom"], li = {
   top: { top: 5 },
   middle: { top: "50%", marginTop: -1.5 },
   bottom: { bottom: 5 }
-}, li = window.wp.element.forwardRef(
+}, ii = window.wp.element.forwardRef(
   ({ value: t2, onValueChange: r2, labels: a3, className: l2, ...i2 }, s2) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: s2, className: N("@container", l2), children: /* @__PURE__ */ window.wp.element.jsx(
-    ia,
+    sa,
     {
       value: t2,
       onValueChange: (o4) => r2(o4),
       className: "@max-[420px]:grid-cols-1",
       ...i2,
-      children: ai.map((o4) => {
+      children: ni.map((o4) => {
         const d2 = t2 === o4;
         return /* @__PURE__ */ window.wp.element.jsxs(
           "button",
@@ -16048,7 +16050,7 @@ const ai = ["top", "middle", "bottom"], ni = {
                         "absolute inset-x-[4px] h-[3px] rounded-full",
                         d2 ? "bg-brand-600 dark:bg-brand-400" : "bg-neutral-400 dark:bg-neutral-500"
                       ),
-                      style: ni[o4]
+                      style: li[o4]
                     }
                   )
                 }
@@ -16071,8 +16073,8 @@ const ai = ["top", "middle", "bottom"], ni = {
     }
   ) })
 );
-li.displayName = "PlacementRadio";
-const ii = window.wp.element.forwardRef(
+ii.displayName = "PlacementRadio";
+const si = window.wp.element.forwardRef(
   ({ title: t2, badge: r2, line: a3, cta: l2, icon: i2, className: s2, ...o4 }, d2) => /* @__PURE__ */ window.wp.element.jsxs(
     "div",
     {
@@ -16088,7 +16090,7 @@ const ii = window.wp.element.forwardRef(
         /* @__PURE__ */ window.wp.element.jsxs("div", { className: "min-w-0 flex-1 basis-48", children: [
           /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-wrap items-center gap-2", children: [
             /* @__PURE__ */ window.wp.element.jsx("p", { className: "m-0! text-sm font-bold text-neutral-900 dark:text-neutral-100", children: t2 }),
-            r2 != null && (typeof r2 == "string" ? /* @__PURE__ */ window.wp.element.jsx(Be, { intent: "premium", children: r2 }) : r2)
+            r2 != null && (typeof r2 == "string" ? /* @__PURE__ */ window.wp.element.jsx(He, { intent: "premium", children: r2 }) : r2)
           ] }),
           a3 != null && /* @__PURE__ */ window.wp.element.jsx("p", { className: "mx-0! mt-0.5! mb-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400", children: a3 })
         ] }),
@@ -16097,8 +16099,8 @@ const ii = window.wp.element.forwardRef(
     }
   )
 );
-ii.displayName = "SectionGateTeaser";
-const si = window.wp.element.forwardRef(
+si.displayName = "SectionGateTeaser";
+const pa = window.wp.element.forwardRef(
   ({ colors: t2, size: r2 = 16, max: a3 = 5, label: l2, className: i2, ...s2 }, o4) => {
     const d2 = Math.round(r2 * 0.375);
     return /* @__PURE__ */ window.wp.element.jsx(
@@ -16109,7 +16111,7 @@ const si = window.wp.element.forwardRef(
         "aria-label": l2,
         className: N("flex shrink-0 items-center", i2),
         ...s2,
-        children: t2.slice(0, a3).map((u2, m3) => /* @__PURE__ */ window.wp.element.jsx(
+        children: t2.slice(0, a3).map((u2, h4) => /* @__PURE__ */ window.wp.element.jsx(
           "span",
           {
             "aria-hidden": "true",
@@ -16118,17 +16120,216 @@ const si = window.wp.element.forwardRef(
               width: r2,
               height: r2,
               backgroundColor: u2,
-              marginLeft: m3 === 0 ? void 0 : -d2
+              marginLeft: h4 === 0 ? void 0 : -d2
             }
           },
-          `${u2}-${m3}`
+          `${u2}-${h4}`
         ))
       }
     );
   }
 );
-si.displayName = "PaletteSwatches";
-const Re = { x: 207, y: 144, width: 1385, height: 267 }, di = "M352.84,410.77h1093.16c85.55,0,145.54-59.94,145.54-133.2h0c0-73.27-59.99-133.21-145.54-133.21H352.84c-85.55,0-145.54,59.94-145.54,133.2h0c0,73.26,64.99,133.2,150.54,133.2", oi = {
+pa.displayName = "PaletteSwatches";
+function Ps({
+  open: t2,
+  onClose: r2,
+  rows: a3,
+  loading: l2 = false,
+  error: i2 = false,
+  onRetry: s2,
+  onUse: o4,
+  onDuplicate: d2,
+  onDelete: u2,
+  pending: h4 = null,
+  footer: k2,
+  labels: m3
+}) {
+  const [w2, p2] = window.wp.element.useState(""), [T3, b2] = window.wp.element.useState(t2);
+  t2 !== T3 && (b2(t2), t2 && p2(""));
+  const g2 = w2.trim().toLocaleLowerCase(), f2 = g2 ? a3.filter(
+    (C2) => C2.name.toLocaleLowerCase().includes(g2) || (C2.searchText ?? "").toLocaleLowerCase().includes(g2)
+  ) : a3, z2 = l2 ? /* @__PURE__ */ window.wp.element.jsx("div", { "aria-hidden": "true", children: [0, 1, 2].map((C2) => /* @__PURE__ */ window.wp.element.jsx(oi, {}, C2)) }) : i2 ? /* @__PURE__ */ window.wp.element.jsxs("div", { role: "alert", className: "flex flex-col items-center gap-3 py-8 text-center", children: [
+    /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[13px] text-neutral-600 dark:text-neutral-300", children: m3.loadError }),
+    s2 && /* @__PURE__ */ window.wp.element.jsx(Rr, { variant: "secondary", size: "sm", onClick: s2, children: m3.retry })
+  ] }) : a3.length === 0 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "py-8 text-center text-[13px] text-neutral-500 dark:text-neutral-400", children: m3.empty }) : f2.length === 0 ? /* @__PURE__ */ window.wp.element.jsx("div", { role: "status", className: "py-8 text-center text-[13px] text-neutral-500 dark:text-neutral-400", children: m3.noMatches }) : /* @__PURE__ */ window.wp.element.jsx("div", { role: "list", children: f2.map((C2) => /* @__PURE__ */ window.wp.element.jsx(
+    di,
+    {
+      row: C2,
+      labels: m3,
+      pending: h4,
+      onUse: o4,
+      onDuplicate: d2,
+      onDelete: u2
+    },
+    C2.id
+  )) });
+  return /* @__PURE__ */ window.wp.element.jsx(ae.Root, { open: t2, onClose: r2, size: "lg", children: /* @__PURE__ */ window.wp.element.jsxs(ae.Content, { className: "flex max-h-[calc(100dvh-2rem)] flex-col self-start max-sm:px-4 max-sm:py-5 sm:mt-[8dvh] sm:max-h-[calc(92dvh-2rem)]", children: [
+    /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex shrink-0 items-center justify-between gap-3", children: [
+      /* @__PURE__ */ window.wp.element.jsx(ae.Title, { children: m3.title }),
+      /* @__PURE__ */ window.wp.element.jsx(
+        Rr,
+        {
+          variant: "transparent",
+          size: "icon",
+          onClick: r2,
+          "aria-label": m3.close,
+          className: "-mr-2 shrink-0",
+          children: /* @__PURE__ */ window.wp.element.jsx(X$1, { "aria-hidden": "true" })
+        }
+      )
+    ] }),
+    /* @__PURE__ */ window.wp.element.jsx("div", { className: "mt-4 shrink-0", children: /* @__PURE__ */ window.wp.element.jsx(
+      Ne,
+      {
+        role: "searchbox",
+        enterKeyHint: "search",
+        label: m3.search,
+        hiddenLabel: true,
+        placeholder: m3.search,
+        value: w2,
+        onChange: (C2) => p2(C2.target.value),
+        leftAdornment: /* @__PURE__ */ window.wp.element.jsx(Search$1, { className: "size-3.5 text-neutral-400", "aria-hidden": "true" }),
+        autoComplete: "off",
+        autoFocus: true
+      }
+    ) }),
+    /* @__PURE__ */ window.wp.element.jsx(
+      "div",
+      {
+        "data-slot": "preset-library-body",
+        "aria-busy": l2 || void 0,
+        className: "-mx-6 mt-3 min-h-0 flex-1 overflow-y-auto px-6 max-sm:-mx-4 max-sm:px-4",
+        children: z2
+      }
+    ),
+    k2 != null && /* @__PURE__ */ window.wp.element.jsx("div", { className: "mt-3 flex shrink-0 justify-end border-t border-neutral-200 pt-3 dark:border-neutral-700", children: k2 })
+  ] }) });
+}
+function di({
+  row: t2,
+  labels: r2,
+  pending: a3,
+  onUse: l2,
+  onDuplicate: i2,
+  onDelete: s2
+}) {
+  const o4 = window.wp.element.useId(), d2 = (h4) => a3?.id === t2.id && a3.action === h4, u2 = a3 != null;
+  return /* @__PURE__ */ window.wp.element.jsxs(
+    "div",
+    {
+      role: "listitem",
+      className: "flex items-start gap-3 border-t border-neutral-100 py-3 first:border-t-0 dark:border-neutral-700/70",
+      children: [
+        /* @__PURE__ */ window.wp.element.jsx(
+          "span",
+          {
+            "data-slot": "preset-tile",
+            className: "flex aspect-video w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-neutral-100 sm:w-20 dark:bg-neutral-900/60",
+            children: t2.thumbnailSrc ? /* @__PURE__ */ window.wp.element.jsx(
+              "img",
+              {
+                src: t2.thumbnailSrc,
+                srcSet: t2.thumbnailSrcSet,
+                alt: "",
+                loading: "lazy",
+                className: "block h-full w-full object-cover"
+              }
+            ) : /* @__PURE__ */ window.wp.element.jsx(Type$1, { size: 16, "aria-hidden": "true", className: "text-neutral-500 dark:text-neutral-400" })
+          }
+        ),
+        /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex min-w-0 flex-1 flex-col gap-2.5 sm:flex-row sm:items-start sm:gap-3", children: [
+          /* @__PURE__ */ window.wp.element.jsxs("div", { className: "min-w-0 flex-1", children: [
+            /* @__PURE__ */ window.wp.element.jsx(
+              "span",
+              {
+                id: o4,
+                "data-slot": "preset-name",
+                className: "line-clamp-2 text-[13px] leading-snug font-bold text-neutral-900 [overflow-wrap:anywhere] dark:text-white",
+                children: t2.name
+              }
+            ),
+            /* @__PURE__ */ window.wp.element.jsxs("span", { className: "mt-1 flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 text-xs leading-snug text-neutral-600 dark:text-neutral-300", children: [
+              /* @__PURE__ */ window.wp.element.jsx("span", { className: "max-w-full truncate", children: t2.look }),
+              t2.palette && t2.palette.length > 0 && /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
+                /* @__PURE__ */ window.wp.element.jsx("span", { "aria-hidden": "true", children: "·" }),
+                /* @__PURE__ */ window.wp.element.jsx(pa, { colors: t2.palette, size: 12, label: r2.palette })
+              ] })
+            ] }),
+            /* @__PURE__ */ window.wp.element.jsx("span", { className: "mt-0.5 block text-xs leading-snug text-neutral-500 [overflow-wrap:anywhere] dark:text-neutral-400", children: t2.usage })
+          ] }),
+          /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex shrink-0 flex-wrap items-center gap-1.5", children: [
+            /* @__PURE__ */ window.wp.element.jsx(
+              Rr,
+              {
+                variant: "secondary",
+                size: "sm",
+                loading: d2("use"),
+                disabled: u2,
+                onClick: () => l2(t2.id),
+                "aria-describedby": o4,
+                children: r2.useHere
+              }
+            ),
+            /* @__PURE__ */ window.wp.element.jsxs(
+              Rr,
+              {
+                variant: "transparent",
+                size: "sm",
+                loading: d2("duplicate"),
+                disabled: u2,
+                onClick: () => i2(t2.id),
+                "aria-describedby": o4,
+                children: [
+                  /* @__PURE__ */ window.wp.element.jsx(Copy$1, { "aria-hidden": "true" }),
+                  r2.duplicate
+                ]
+              }
+            ),
+            t2.canDelete && s2 && /* @__PURE__ */ window.wp.element.jsx(
+              Rr,
+              {
+                variant: "transparent",
+                size: "sm",
+                loading: d2("delete"),
+                disabled: u2,
+                onClick: () => s2(t2.id),
+                "aria-label": r2.delete,
+                "aria-describedby": o4,
+                children: /* @__PURE__ */ window.wp.element.jsx(Trash2$1, { "aria-hidden": "true" })
+              }
+            )
+          ] })
+        ] })
+      ]
+    }
+  );
+}
+function oi() {
+  return /* @__PURE__ */ window.wp.element.jsxs(
+    "div",
+    {
+      "data-slot": "preset-skeleton",
+      className: "flex items-start gap-3 border-t border-neutral-100 py-3 first:border-t-0 dark:border-neutral-700/70",
+      children: [
+        /* @__PURE__ */ window.wp.element.jsx(ge, { className: "aspect-video w-16 shrink-0 rounded-lg sm:w-20" }),
+        /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex min-w-0 flex-1 flex-col gap-2 pt-0.5", children: [
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3.5 w-2/5 rounded-full" }),
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3 w-3/5 rounded-full" }),
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3 w-1/3 rounded-full" })
+        ] })
+      ]
+    }
+  );
+}
+function $s(t2, r2, a3 = /* @__PURE__ */ new Date()) {
+  const l2 = new Date(t2);
+  return !t2 || Number.isNaN(l2.getTime()) ? "" : new Intl.DateTimeFormat(r2, {
+    month: "short",
+    day: "numeric",
+    ...l2.getFullYear() === a3.getFullYear() ? {} : { year: "numeric" }
+  }).format(l2);
+}
+const _e = { x: 207, y: 144, width: 1385, height: 267 }, ci = "M352.84,410.77h1093.16c85.55,0,145.54-59.94,145.54-133.2h0c0-73.27-59.99-133.21-145.54-133.21H352.84c-85.55,0-145.54,59.94-145.54,133.2h0c0,73.26,64.99,133.2,150.54,133.2", ui = {
   black: [
     "M326.09,341c-.98,0-1.87-.4-2.66-1.19-.8-.8-1.19-1.68-1.19-2.66,0-.61.06-1.16.18-1.65l43.18-117.96c.37-1.35,1.13-2.54,2.3-3.58,1.16-1.04,2.79-1.56,4.87-1.56h27.19c2.08,0,3.7.52,4.87,1.56,1.16,1.04,1.93,2.24,2.3,3.58l42.99,117.96c.24.49.37,1.04.37,1.65,0,.98-.4,1.87-1.19,2.66-.8.8-1.75,1.19-2.85,1.19h-22.6c-1.84,0-3.22-.46-4.13-1.38-.92-.92-1.5-1.75-1.75-2.48l-7.17-18.74h-49.06l-6.98,18.74c-.25.73-.8,1.56-1.65,2.48-.86.92-2.33,1.38-4.41,1.38h-22.6ZM369.27,291.94h34.18l-17.27-48.51-16.9,48.51Z",
     "M469.58,341c-1.35,0-2.45-.43-3.31-1.29-.86-.86-1.29-1.96-1.29-3.31v-119.43c0-1.35.43-2.45,1.29-3.31s1.96-1.29,3.31-1.29h24.62c1.35,0,2.45.43,3.31,1.29.86.86,1.29,1.96,1.29,3.31v119.43c0,1.35-.43,2.45-1.29,3.31s-1.96,1.29-3.31,1.29h-24.62Z",
@@ -16155,43 +16356,43 @@ const Re = { x: 207, y: 144, width: 1385, height: 267 }, di = "M352.84,410.77h10
     "M1298.32,324.52c-.99,0-1.79-.31-2.42-.94-.63-.63-.94-1.43-.94-2.42v-87.44c0-.99.31-1.79.94-2.42s1.43-.94,2.42-.94h60.94c.99,0,1.79.32,2.42.94.63.63.94,1.44.94,2.42v10.76c0,.9-.32,1.66-.94,2.29-.63.63-1.44.94-2.42.94h-43.59v21.12h40.63c.99,0,1.79.32,2.42.94.63.63.94,1.44.94,2.42v9.95c0,.9-.32,1.66-.94,2.29s-1.44.94-2.42.94h-40.63v21.79h44.66c.99,0,1.79.32,2.42.94.63.63.94,1.44.94,2.42v10.63c0,.99-.32,1.79-.94,2.42s-1.44.94-2.42.94h-62.02Z",
     "M1393.48,324.52c-.99,0-1.79-.31-2.42-.94-.63-.63-.94-1.43-.94-2.42v-87.44c0-.99.31-1.79.94-2.42s1.43-.94,2.42-.94h33.77c8.97,0,16.46,1.41,22.46,4.24,6.01,2.83,10.6,6.95,13.79,12.38,3.18,5.43,4.86,12.13,5.04,20.11.09,3.95.13,7.4.13,10.36s-.05,6.37-.13,10.22c-.27,8.34-1.93,15.25-4.98,20.72-3.05,5.47-7.53,9.53-13.45,12.17-5.92,2.65-13.32,3.97-22.2,3.97h-34.44ZM1411.51,307.17h15.74c4.48,0,8.16-.67,11.03-2.02,2.87-1.35,5-3.47,6.39-6.39,1.39-2.91,2.13-6.7,2.22-11.37.09-2.6.16-4.93.2-7,.04-2.06.04-4.12,0-6.19-.05-2.06-.11-4.35-.2-6.86-.18-6.73-1.91-11.68-5.18-14.87-3.27-3.18-8.32-4.78-15.13-4.78h-15.07v59.46Z"
   ]
-}, ci = {
+}, mi = {
   black: { pill: "#000", letters: "#fff" },
   white: { pill: "#fff", letters: "#1d1d1b" }
-}, ui = window.wp.element.forwardRef(
+}, hi = window.wp.element.forwardRef(
   ({ variant: t2, height: r2 = 24, label: a3, className: l2, ...i2 }, s2) => {
-    const o4 = Math.round(r2 * Re.width * 100 / Re.height) / 100, d2 = ci[t2];
+    const o4 = Math.round(r2 * _e.width * 100 / _e.height) / 100, d2 = mi[t2];
     return /* @__PURE__ */ window.wp.element.jsxs(
       "svg",
       {
         ref: s2,
         role: "img",
         "aria-label": a3,
-        viewBox: `${Re.x} ${Re.y} ${Re.width} ${Re.height}`,
+        viewBox: `${_e.x} ${_e.y} ${_e.width} ${_e.height}`,
         width: o4,
         height: r2,
         className: N("shrink-0", l2),
         ...i2,
         children: [
-          /* @__PURE__ */ window.wp.element.jsx("path", { fill: d2.pill, fillRule: "evenodd", d: di }),
-          oi[t2].map((u2, m3) => /* @__PURE__ */ window.wp.element.jsx("path", { fill: d2.letters, d: u2 }, m3))
+          /* @__PURE__ */ window.wp.element.jsx("path", { fill: d2.pill, fillRule: "evenodd", d: ci }),
+          ui[t2].map((u2, h4) => /* @__PURE__ */ window.wp.element.jsx("path", { fill: d2.letters, d: u2 }, h4))
         ]
       }
     );
   }
 );
-ui.displayName = "AiGeneratedBadge";
-function Ds(t2) {
+hi.displayName = "AiGeneratedBadge";
+function Bs(t2) {
   if (!t2.imagesEnabled || !t2.presetsLoaded || (t2.preset?.medium ?? "photography") !== "photography" || t2.preset?.aiLabel === true) return false;
   const a3 = !t2.language || t2.language === "default" ? t2.siteLanguage : t2.language;
   return isEuContentLanguage(a3);
 }
-const mi = {
+const pi = {
   brand: "bg-brand-600 dark:bg-brand-500",
   warning: "bg-amber-500"
 }, Nt = window.wp.element.forwardRef(
   ({ className: t2, fillClassName: r2, value: a3, max: l2 = 100, intent: i2 = "brand", ...s2 }, o4) => {
-    const d2 = a3 === void 0 ? void 0 : Math.min(Math.max(a3, 0), Math.max(l2, 0)), u2 = d2 === void 0, m3 = u2 || l2 <= 0 ? 0 : d2 / l2 * 100;
+    const d2 = a3 === void 0 ? void 0 : Math.min(Math.max(a3, 0), Math.max(l2, 0)), u2 = d2 === void 0, h4 = u2 || l2 <= 0 ? 0 : d2 / l2 * 100;
     return /* @__PURE__ */ window.wp.element.jsx(
       "div",
       {
@@ -16210,11 +16411,11 @@ const mi = {
           {
             className: N(
               "h-full rounded-full",
-              mi[i2],
+              pi[i2],
               u2 && "w-1/3 animate-progress-runner motion-reduce:animate-none",
               r2
             ),
-            style: u2 ? void 0 : { width: `${m3}%` }
+            style: u2 ? void 0 : { width: `${h4}%` }
           }
         )
       }
@@ -16222,9 +16423,9 @@ const mi = {
   }
 );
 Nt.displayName = "ProgressBar";
-const hi = window.wp.element.forwardRef(
+const xi = window.wp.element.forwardRef(
   ({ used: t2, total: r2, label: a3, note: l2, exhausted: i2, barClassName: s2, className: o4, ...d2 }, u2) => {
-    const m3 = i2 ?? t2 >= r2;
+    const h4 = i2 ?? t2 >= r2;
     return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: u2, className: N("min-w-0", o4), ...d2, children: [
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-baseline justify-between gap-3", children: [
         /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-xs font-semibold text-neutral-700 dark:text-neutral-200", children: a3 }),
@@ -16235,15 +16436,15 @@ const hi = window.wp.element.forwardRef(
         {
           value: t2,
           max: r2,
-          intent: m3 ? "warning" : "brand",
+          intent: h4 ? "warning" : "brand",
           className: N("mt-1.5", s2)
         }
       )
     ] });
   }
 );
-hi.displayName = "QuotaMeter";
-function Ms({
+xi.displayName = "QuotaMeter";
+function Fs({
   className: t2
 }) {
   return /* @__PURE__ */ window.wp.element.jsxs(
@@ -16271,7 +16472,7 @@ function Ms({
     }
   );
 }
-const pi = I(
+const fi = I(
   [
     "flex size-5 items-center justify-center rounded border shadow-sm",
     // Transitions — fast with spring deceleration
@@ -16294,7 +16495,7 @@ const pi = I(
       intent: "primary"
     }
   }
-), xi = window.wp.element.forwardRef(
+), bi = window.wp.element.forwardRef(
   ({ label: t2, hiddenLabel: r2, checked: a3, onChange: l2, className: i2, description: s2, ...o4 }, d2) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: d2, children: /* @__PURE__ */ window.wp.element.jsxs(W$1, { disabled: o4.disabled, className: N("group flex items-start gap-3", i2), children: [
     /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex h-6 cursor-pointer items-center", children: /* @__PURE__ */ window.wp.element.jsx(
       Ke$3,
@@ -16302,7 +16503,7 @@ const pi = I(
         checked: a3,
         onChange: l2,
         ...o4,
-        className: N("group/checkbox", pi()),
+        className: N("group/checkbox", fi()),
         children: /* @__PURE__ */ window.wp.element.jsx(
           Check$1,
           {
@@ -16327,8 +16528,8 @@ const pi = I(
     ] })
   ] }) })
 );
-xi.displayName = "Checkbox";
-const bi = I(
+bi.displayName = "Checkbox";
+const gi = I(
   [
     "relative inline-flex h-5 w-10 shrink-0 cursor-pointer items-center rounded-full",
     "border-2 border-transparent",
@@ -16349,12 +16550,12 @@ const bi = I(
       intent: "primary"
     }
   }
-), ha = window.wp.element.forwardRef(({ extraDescribedBy: t2, "aria-describedby": r2, ...a3 }, l2) => {
+), xa = window.wp.element.forwardRef(({ extraDescribedBy: t2, "aria-describedby": r2, ...a3 }, l2) => {
   const i2 = [r2, t2].filter(Boolean).join(" ");
   return /* @__PURE__ */ window.wp.element.jsx("button", { ref: l2, "aria-describedby": i2 || void 0, ...a3 });
 });
-ha.displayName = "DescribedButton";
-const fi = window.wp.element.forwardRef(
+xa.displayName = "DescribedButton";
+const ki = window.wp.element.forwardRef(
   ({
     label: t2,
     hiddenLabel: r2,
@@ -16365,7 +16566,7 @@ const fi = window.wp.element.forwardRef(
     disabled: o4,
     "aria-describedby": d2,
     ...u2
-  }, m3) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: m3, children: /* @__PURE__ */ window.wp.element.jsxs(W$1, { className: N("flex items-start justify-between gap-4", i2), children: [
+  }, h4) => /* @__PURE__ */ window.wp.element.jsx("div", { ref: h4, children: /* @__PURE__ */ window.wp.element.jsxs(W$1, { className: N("flex items-start justify-between gap-4", i2), children: [
     /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col", children: [
       /* @__PURE__ */ window.wp.element.jsx(
         Z,
@@ -16392,27 +16593,27 @@ const fi = window.wp.element.forwardRef(
     /* @__PURE__ */ window.wp.element.jsx(
       tt$1,
       {
-        as: ha,
+        as: xa,
         extraDescribedBy: d2,
         checked: a3,
         onChange: l2,
         disabled: o4,
-        className: N("group", bi()),
+        className: N("group", gi()),
         ...u2,
         children: /* @__PURE__ */ window.wp.element.jsx(
           "span",
           {
             "aria-hidden": "true",
-            className: "pointer-events-none inline-block size-4 translate-x-1 transform rounded-full bg-white shadow-sm ring-0 transition-transform duration-normal ease-spring group-data-checked:translate-x-5!"
+            className: "pointer-events-none inline-block size-4 translate-x-0 transform rounded-full bg-white shadow-sm ring-0 transition-transform duration-normal ease-spring group-data-checked:translate-x-5!"
           }
         )
       }
     )
   ] }) })
 );
-fi.displayName = "Switch";
-const gi = /https?:\/\/[^\s<>"'`]+/g;
-function ki(t2) {
+ki.displayName = "Switch";
+const vi = /https?:\/\/[^\s<>"'`]+/g;
+function yi(t2) {
   let r2 = t2.length;
   for (; r2 > 0; ) {
     const a3 = t2[r2 - 1];
@@ -16424,11 +16625,11 @@ function ki(t2) {
   }
   return t2.slice(0, r2);
 }
-const Ps = ({ text: t2, newTabLabel: r2 }) => {
+const js = ({ text: t2, newTabLabel: r2 }) => {
   const a3 = [];
   let l2 = 0;
-  for (const i2 of t2.matchAll(gi)) {
-    const s2 = ki(i2[0]), o4 = i2.index ?? 0;
+  for (const i2 of t2.matchAll(vi)) {
+    const s2 = yi(i2[0]), o4 = i2.index ?? 0;
     o4 > l2 && a3.push(t2.slice(l2, o4)), a3.push({ url: s2 }), l2 = o4 + s2.length;
   }
   return l2 < t2.length && a3.push(t2.slice(l2)), /* @__PURE__ */ window.wp.element.jsx(window.wp.element.Fragment, { children: a3.map(
@@ -16451,11 +16652,11 @@ const Ps = ({ text: t2, newTabLabel: r2 }) => {
       s2
     )
   ) });
-}, vi = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico)(\?|#|$)/i;
-function wi(t2, r2) {
-  return r2.includes("image") ? true : vi.test(t2);
+}, wi = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico)(\?|#|$)/i;
+function Ni(t2, r2) {
+  return r2.includes("image") ? true : wi.test(t2);
 }
-function ge(t2) {
+function ke(t2) {
   return t2 < 1024 ? `${t2} B` : t2 < 1024 * 1024 ? `${Math.round(t2 / 1024)} KB` : `${(t2 / (1024 * 1024)).toFixed(1)} MB`;
 }
 function Ct(t2, r2) {
@@ -16464,7 +16665,7 @@ function Ct(t2, r2) {
   const l2 = t2.type.toLowerCase(), i2 = t2.name.toLowerCase();
   return a3.some((s2) => s2.endsWith("/*") ? l2.startsWith(s2.slice(0, -1)) : s2.startsWith(".") ? i2.endsWith(s2) : l2 === s2);
 }
-const yi = window.wp.element.forwardRef(
+const Ci = window.wp.element.forwardRef(
   ({
     value: t2,
     onChange: r2,
@@ -16475,12 +16676,12 @@ const yi = window.wp.element.forwardRef(
     error: o4,
     accept: d2 = "image/*",
     maxSize: u2,
-    preview: m3,
+    preview: h4,
     allowUrl: k2 = false,
-    disabled: h4 = false,
-    className: y2
+    disabled: m3 = false,
+    className: w2
   }, p2) => {
-    const L2 = window.wp.element.useRef(null), f2 = window.wp.element.useId(), [g2, b2] = window.wp.element.useState(false), [z2, T3] = window.wp.element.useState(false), [N$12, E2] = window.wp.element.useState(null), [S2, x2] = window.wp.element.useState(null), [H2, v2] = window.wp.element.useState(false), [P2, K2] = window.wp.element.useState(""), V2 = o4 ?? S2, R2 = (m3 ?? wi(t2 ?? "", d2)) && !!t2 && !z2, M2 = window.wp.element.useCallback(
+    const T3 = window.wp.element.useRef(null), b2 = window.wp.element.useId(), [g2, f2] = window.wp.element.useState(false), [z2, C2] = window.wp.element.useState(false), [N$12, S2] = window.wp.element.useState(null), [E2, x2] = window.wp.element.useState(null), [H2, v2] = window.wp.element.useState(false), [P2, G2] = window.wp.element.useState(""), V2 = o4 ?? E2, R2 = (h4 ?? Ni(t2 ?? "", d2)) && !!t2 && !z2, M2 = window.wp.element.useCallback(
       async (A2) => {
         x2(null);
         const j2 = A2?.[0];
@@ -16491,14 +16692,14 @@ const yi = window.wp.element.forwardRef(
           }
           if (u2 && j2.size > u2) {
             x2(
-              `File is too large (${ge(j2.size)}). Max ${ge(u2)}.`
+              `File is too large (${ke(j2.size)}). Max ${ke(u2)}.`
             );
             return;
           }
-          T3(true), E2(null);
+          C2(true), S2(null);
           try {
             const O2 = await a3(j2, {
-              onProgress: (_2) => E2(Math.max(0, Math.min(100, _2)))
+              onProgress: (_2) => S2(Math.max(0, Math.min(100, _2)))
             }), te2 = typeof O2 == "string" ? O2 : O2.url;
             te2 && r2(te2);
           } catch (O2) {
@@ -16506,21 +16707,21 @@ const yi = window.wp.element.forwardRef(
               O2 instanceof Error && O2.message ? O2.message : "Upload failed. Please try again."
             );
           } finally {
-            T3(false), E2(null), L2.current && (L2.current.value = "");
+            C2(false), S2(null), T3.current && (T3.current.value = "");
           }
         }
       },
       [d2, u2, r2, a3]
     ), I2 = (A2) => {
-      A2.preventDefault(), b2(false), !(h4 || z2) && M2(A2.dataTransfer.files);
+      A2.preventDefault(), f2(false), !(m3 || z2) && M2(A2.dataTransfer.files);
     }, B2 = () => {
-      h4 || z2 || L2.current?.click();
+      m3 || z2 || T3.current?.click();
     };
-    return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: p2, className: N("flex flex-col gap-1.5", y2), children: [
+    return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: p2, className: N("flex flex-col gap-1.5", w2), children: [
       l2 ? /* @__PURE__ */ window.wp.element.jsx(
         "label",
         {
-          htmlFor: f2,
+          htmlFor: b2,
           className: N(
             "text-xs font-medium uppercase tracking-wider text-neutral-500 dark:text-neutral-400",
             i2 && "sr-only"
@@ -16549,7 +16750,7 @@ const yi = window.wp.element.forwardRef(
               {
                 type: "button",
                 onClick: B2,
-                disabled: h4,
+                disabled: m3,
                 className: "flex h-8 w-8 cursor-pointer items-center justify-center rounded-md text-neutral-500 transition-colors hover:bg-neutral-200/60 hover:text-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-200",
                 "aria-label": "Replace file",
                 title: "Replace",
@@ -16563,7 +16764,7 @@ const yi = window.wp.element.forwardRef(
                 onClick: () => {
                   x2(null), r2("");
                 },
-                disabled: h4,
+                disabled: m3,
                 className: "flex h-8 w-8 cursor-pointer items-center justify-center rounded-md text-neutral-500 transition-colors hover:bg-red-50 hover:text-red-600 disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-400 dark:hover:bg-red-950/30 dark:hover:text-red-400",
                 "aria-label": "Remove file",
                 title: "Remove",
@@ -16578,21 +16779,21 @@ const yi = window.wp.element.forwardRef(
           "div",
           {
             role: "button",
-            tabIndex: h4 ? -1 : 0,
-            "aria-disabled": h4,
+            tabIndex: m3 ? -1 : 0,
+            "aria-disabled": m3,
             onClick: B2,
             onKeyDown: (A2) => {
               (A2.key === "Enter" || A2.key === " ") && (A2.preventDefault(), B2());
             },
             onDragOver: (A2) => {
-              A2.preventDefault(), !h4 && !z2 && b2(true);
+              A2.preventDefault(), !m3 && !z2 && f2(true);
             },
-            onDragLeave: () => b2(false),
+            onDragLeave: () => f2(false),
             onDrop: I2,
             className: N(
               "flex flex-col items-center justify-center gap-2 rounded-xl border border-dashed px-6 py-8 text-center transition-colors outline-none",
               "focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-neutral-950",
-              h4 ? "cursor-not-allowed border-neutral-200 bg-neutral-50 opacity-60 dark:border-neutral-800 dark:bg-neutral-900" : g2 ? "cursor-pointer border-brand-400 bg-brand-50 dark:border-brand-500 dark:bg-brand-950/30" : V2 ? "cursor-pointer border-red-300 bg-red-50/40 dark:border-red-900/50 dark:bg-red-950/10" : "cursor-pointer border-neutral-300 bg-white hover:border-brand-300 hover:bg-brand-50/40 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-brand-600 dark:hover:bg-brand-950/20"
+              m3 ? "cursor-not-allowed border-neutral-200 bg-neutral-50 opacity-60 dark:border-neutral-800 dark:bg-neutral-900" : g2 ? "cursor-pointer border-brand-400 bg-brand-50 dark:border-brand-500 dark:bg-brand-950/30" : V2 ? "cursor-pointer border-red-300 bg-red-50/40 dark:border-red-900/50 dark:bg-red-950/10" : "cursor-pointer border-neutral-300 bg-white hover:border-brand-300 hover:bg-brand-50/40 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-brand-600 dark:hover:bg-brand-950/20"
             ),
             children: z2 ? /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
               /* @__PURE__ */ window.wp.element.jsx(LoaderCircle$1, { size: 22, className: "animate-spin text-brand-500" }),
@@ -16622,7 +16823,7 @@ const yi = window.wp.element.forwardRef(
               ] }),
               /* @__PURE__ */ window.wp.element.jsxs("p", { className: "m-0! text-xs text-neutral-400 dark:text-neutral-500", children: [
                 d2 === "image/*" ? "PNG, JPG, SVG or WebP" : d2,
-                u2 ? ` · up to ${ge(u2)}` : ""
+                u2 ? ` · up to ${ke(u2)}` : ""
               ] })
             ] })
           }
@@ -16631,11 +16832,11 @@ const yi = window.wp.element.forwardRef(
       /* @__PURE__ */ window.wp.element.jsx(
         "input",
         {
-          ref: L2,
-          id: f2,
+          ref: T3,
+          id: b2,
           type: "file",
           accept: d2,
-          disabled: h4,
+          disabled: m3,
           className: "hidden",
           onChange: (A2) => {
             M2(A2.target.files);
@@ -16649,12 +16850,12 @@ const yi = window.wp.element.forwardRef(
             type: "url",
             autoFocus: true,
             value: P2,
-            onChange: (A2) => K2(A2.target.value),
+            onChange: (A2) => G2(A2.target.value),
             onKeyDown: (A2) => {
               if (A2.key === "Enter") {
                 A2.preventDefault();
                 const j2 = P2.trim();
-                j2 && r2(j2), v2(false), K2("");
+                j2 && r2(j2), v2(false), G2("");
               }
             },
             placeholder: "https://example.com/logo.png",
@@ -16667,7 +16868,7 @@ const yi = window.wp.element.forwardRef(
             type: "button",
             onClick: () => {
               const A2 = P2.trim();
-              A2 && r2(A2), v2(false), K2("");
+              A2 && r2(A2), v2(false), G2("");
             },
             className: "shrink-0 cursor-pointer rounded-md bg-brand-500 px-3 py-1.5 text-xs font-medium text-white hover:bg-brand-600",
             children: "Use URL"
@@ -16678,7 +16879,7 @@ const yi = window.wp.element.forwardRef(
           {
             type: "button",
             onClick: () => {
-              v2(false), K2("");
+              v2(false), G2("");
             },
             "aria-label": "Cancel URL entry",
             className: "shrink-0 cursor-pointer rounded-md p-1.5 text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300",
@@ -16690,7 +16891,7 @@ const yi = window.wp.element.forwardRef(
         {
           type: "button",
           onClick: () => v2(true),
-          disabled: h4,
+          disabled: m3,
           className: "flex w-fit cursor-pointer items-center gap-1.5 text-xs text-neutral-500 transition-colors hover:text-brand-600 disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-400 dark:hover:text-brand-400",
           children: [
             /* @__PURE__ */ window.wp.element.jsx(Link2$1, { size: 12 }),
@@ -16702,7 +16903,7 @@ const yi = window.wp.element.forwardRef(
     ] });
   }
 );
-yi.displayName = "FileUpload";
+Ci.displayName = "FileUpload";
 function Ee({
   state: t2,
   tile: r2,
@@ -16714,14 +16915,14 @@ function Ee({
   actions: d2,
   density: u2 = "comfortable"
 }) {
-  const m3 = u2 === "compact", k2 = t2 === "failed";
+  const h4 = u2 === "compact", k2 = t2 === "failed";
   return /* @__PURE__ */ window.wp.element.jsxs(
     "div",
     {
       className: N(
         "flex items-center",
-        m3 ? "px-3 py-2.5 max-sm:p-2.5" : "px-3.5 py-3",
-        k2 ? "flex-wrap gap-x-3 gap-y-2 bg-red-50/60 dark:bg-red-500/[.06]" : N("gap-3", m3 && "max-sm:gap-2.5")
+        h4 ? "px-3 py-2.5 max-sm:p-2.5" : "px-3.5 py-3",
+        k2 ? "flex-wrap gap-x-3 gap-y-2 bg-red-50/60 dark:bg-red-500/[.06]" : N("gap-3", h4 && "max-sm:gap-2.5")
       ),
       children: [
         r2,
@@ -16735,7 +16936,7 @@ function Ee({
                 // Phones wrap long titles to two lines instead of cutting them. A
                 // URL title has no spaces to break at, so it may break anywhere
                 // and fill both lines rather than end line one in an ellipsis.
-                m3 && "max-sm:line-clamp-2 max-sm:whitespace-normal max-sm:[overflow-wrap:anywhere]"
+                h4 && "max-sm:line-clamp-2 max-sm:whitespace-normal max-sm:[overflow-wrap:anywhere]"
               ),
               title: l2,
               children: a3
@@ -16773,12 +16974,12 @@ function Ee({
             /* @__PURE__ */ window.wp.element.jsx("span", { children: o4 })
           ] }) : null
         ] }),
-        d2 == null ? null : k2 || m3 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "ml-auto flex shrink-0 items-center gap-1.5", children: d2 }) : d2
+        d2 == null ? null : k2 || h4 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "ml-auto flex shrink-0 items-center gap-1.5", children: d2 }) : d2
       ]
     }
   );
 }
-function Ve({
+function Ze({
   children: t2,
   failed: r2 = false,
   density: a3 = "comfortable",
@@ -16798,7 +16999,7 @@ function Ve({
     }
   );
 }
-function Ue({
+function Ge({
   label: t2,
   onClick: r2,
   danger: a3,
@@ -16823,7 +17024,7 @@ function Ue({
     }
   );
 }
-function pa({
+function fa({
   label: t2,
   onClick: r2,
   disabled: a3,
@@ -16841,172 +17042,172 @@ function pa({
     }
   );
 }
-function xa({ label: t2 }) {
+function ba({ label: t2 }) {
   return /* @__PURE__ */ window.wp.element.jsxs("span", { className: "flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400", children: [
     /* @__PURE__ */ window.wp.element.jsx(Check$1, { size: 13, "aria-hidden": "true" }),
     /* @__PURE__ */ window.wp.element.jsx("span", { className: "sr-only", children: t2 })
   ] });
 }
-const ct = ".pdf,.docx,.txt,.md,.html,.htm", Zt = ct, Ni = 5, ba = 10 * 1024 * 1024, Ci = ba, Li = 150;
-function Ti(t2) {
+const ct = ".pdf,.docx,.txt,.md,.html,.htm", Kt = ct, Li = 5, ga = 10 * 1024 * 1024, Ti = ga, Ri = 150;
+function zi(t2) {
   const r2 = t2.lastIndexOf("."), a3 = r2 === -1 ? "" : t2.slice(r2 + 1).toLowerCase();
   return a3 === "htm" ? "html" : a3;
 }
-function Ri() {
+function _i() {
   return typeof crypto < "u" && "randomUUID" in crypto ? crypto.randomUUID() : `ra-${Math.random().toString(36).slice(2)}`;
 }
-function zi() {
+function Ai() {
   return typeof window < "u" && typeof window.matchMedia == "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 function nt({ ext: t2, failed: r2 }) {
-  return /* @__PURE__ */ window.wp.element.jsx(Ve, { failed: r2, children: t2.toUpperCase() });
+  return /* @__PURE__ */ window.wp.element.jsx(Ze, { failed: r2, children: t2.toUpperCase() });
 }
-const _i = window.wp.element.forwardRef(
+const Ii = window.wp.element.forwardRef(
   ({
     files: t2,
     onFilesChange: r2,
     onUpload: a3,
     onRemove: l2,
-    maxFiles: i2 = Ni,
-    maxSizeBytes: s2 = Ci,
+    maxFiles: i2 = Li,
+    maxSizeBytes: s2 = Ti,
     disabled: o4 = false,
     labels: d2,
     className: u2
-  }, m3) => {
-    const k2 = window.wp.element.useRef(null), [h4, y2] = window.wp.element.useState(false), [p2, L2] = window.wp.element.useState([]), [f2, g2] = window.wp.element.useState(/* @__PURE__ */ new Set()), b2 = window.wp.element.useRef(t2);
-    b2.current = t2;
+  }, h4) => {
+    const k2 = window.wp.element.useRef(null), [m3, w2] = window.wp.element.useState(false), [p2, T3] = window.wp.element.useState([]), [b2, g2] = window.wp.element.useState(/* @__PURE__ */ new Set()), f2 = window.wp.element.useRef(t2);
+    f2.current = t2;
     const z2 = window.wp.element.useRef(r2);
     z2.current = r2;
-    const T3 = window.wp.element.useRef(a3);
-    T3.current = a3;
+    const C2 = window.wp.element.useRef(a3);
+    C2.current = a3;
     const N$12 = window.wp.element.useRef(l2);
     N$12.current = l2;
-    const E2 = window.wp.element.useRef(Promise.resolve()), S2 = window.wp.element.useRef(/* @__PURE__ */ new Set()), x2 = window.wp.element.useRef(/* @__PURE__ */ new Map()), H2 = window.wp.element.useRef(/* @__PURE__ */ new Set());
+    const S2 = window.wp.element.useRef(Promise.resolve()), E2 = window.wp.element.useRef(/* @__PURE__ */ new Set()), x2 = window.wp.element.useRef(/* @__PURE__ */ new Map()), H2 = window.wp.element.useRef(/* @__PURE__ */ new Set());
     window.wp.element.useEffect(() => {
-      const C2 = H2.current;
-      return () => C2.forEach(clearTimeout);
+      const L2 = H2.current;
+      return () => L2.forEach(clearTimeout);
     }, []);
-    const v2 = window.wp.element.useCallback((C2) => {
-      b2.current = C2, z2.current(C2);
+    const v2 = window.wp.element.useCallback((L2) => {
+      f2.current = L2, z2.current(L2);
     }, []), P2 = window.wp.element.useCallback(
-      (C2, Y2) => {
+      (L2, Y2) => {
         v2(
-          b2.current.map((W2) => W2.localId === C2 ? { ...W2, ...Y2 } : W2)
+          f2.current.map((q2) => q2.localId === L2 ? { ...q2, ...Y2 } : q2)
         );
       },
       [v2]
-    ), K2 = window.wp.element.useCallback(
-      async (C2, Y2) => {
+    ), G2 = window.wp.element.useCallback(
+      async (L2, Y2) => {
         try {
-          const W2 = await T3.current(Y2);
-          if (S2.current.delete(C2)) return;
-          x2.current.delete(C2), P2(C2, {
+          const q2 = await C2.current(Y2);
+          if (E2.current.delete(L2)) return;
+          x2.current.delete(L2), P2(L2, {
             status: "ready",
-            attachmentId: W2.attachmentId,
+            attachmentId: q2.attachmentId,
             extracted: {
-              unit: W2.extractedUnit,
-              used: W2.extractedUsed,
-              total: W2.extractedTotal,
-              truncated: W2.truncated
+              unit: q2.extractedUnit,
+              used: q2.extractedUsed,
+              total: q2.extractedTotal,
+              truncated: q2.truncated
             },
             errorMessage: void 0
           });
-        } catch (W2) {
-          if (S2.current.delete(C2)) return;
-          P2(C2, {
+        } catch (q2) {
+          if (E2.current.delete(L2)) return;
+          P2(L2, {
             status: "failed",
-            errorMessage: W2 instanceof Error && W2.message ? W2.message : void 0
+            errorMessage: q2 instanceof Error && q2.message ? q2.message : void 0
           });
         }
       },
       [P2]
     ), V2 = window.wp.element.useCallback(
-      (C2, Y2) => {
-        E2.current = E2.current.then(() => K2(C2, Y2));
+      (L2, Y2) => {
+        S2.current = S2.current.then(() => G2(L2, Y2));
       },
-      [K2]
-    ), R2 = t2.filter((C2) => !f2.has(C2.localId)).length, M2 = R2 >= i2, I2 = window.wp.element.useCallback(
-      (C2) => {
+      [G2]
+    ), R2 = t2.filter((L2) => !b2.has(L2.localId)).length, M2 = R2 >= i2, I2 = window.wp.element.useCallback(
+      (L2) => {
         if (o4) return;
-        const Y2 = Array.from(C2 ?? []);
+        const Y2 = Array.from(L2 ?? []);
         if (Y2.length === 0) return;
-        const W2 = [], ne2 = [];
-        let fe2 = false, Fe2 = b2.current.filter((Q2) => !f2.has(Q2.localId)).length;
+        const q2 = [], le2 = [];
+        let be2 = false, Ve2 = f2.current.filter((Q2) => !b2.has(Q2.localId)).length;
         for (const Q2 of Y2) {
-          if (!Ct(Q2, Zt)) {
-            ne2.push(d2.rejectType(Q2.name));
+          if (!Ct(Q2, Kt)) {
+            le2.push(d2.rejectType(Q2.name));
             continue;
           }
           if (Q2.size > s2) {
-            ne2.push(d2.rejectSize(Q2.name, ge(Q2.size)));
+            le2.push(d2.rejectSize(Q2.name, ke(Q2.size)));
             continue;
           }
-          if (Fe2 >= i2) {
-            fe2 || (ne2.push(d2.capStrip), fe2 = true);
+          if (Ve2 >= i2) {
+            be2 || (le2.push(d2.capStrip), be2 = true);
             continue;
           }
-          Fe2 += 1, W2.push({ localId: Ri(), file: Q2 });
+          Ve2 += 1, q2.push({ localId: _i(), file: Q2 });
         }
-        if (L2(
-          (Q2) => W2.length > 0 ? ne2 : [...Q2, ...ne2]
-        ), W2.length === 0) return;
-        const Ce2 = W2.map(({ localId: Q2, file: be2 }) => (x2.current.set(Q2, be2), {
+        if (T3(
+          (Q2) => q2.length > 0 ? le2 : [...Q2, ...le2]
+        ), q2.length === 0) return;
+        const Te2 = q2.map(({ localId: Q2, file: fe2 }) => (x2.current.set(Q2, fe2), {
           localId: Q2,
-          name: be2.name,
-          ext: Ti(be2.name),
-          sizeBytes: be2.size,
+          name: fe2.name,
+          ext: zi(fe2.name),
+          sizeBytes: fe2.size,
           status: "busy"
         }));
-        v2([...b2.current, ...Ce2]);
-        for (const { localId: Q2, file: be2 } of W2) V2(Q2, be2);
+        v2([...f2.current, ...Te2]);
+        for (const { localId: Q2, file: fe2 } of q2) V2(Q2, fe2);
       },
-      [v2, o4, V2, d2, f2, i2, s2]
+      [v2, o4, V2, d2, b2, i2, s2]
     ), B2 = window.wp.element.useCallback(
-      (C2) => {
+      (L2) => {
         const Y2 = () => {
-          v2(b2.current.filter((ne2) => ne2.localId !== C2)), g2((ne2) => {
-            if (!ne2.has(C2)) return ne2;
-            const fe2 = new Set(ne2);
-            return fe2.delete(C2), fe2;
+          v2(f2.current.filter((le2) => le2.localId !== L2)), g2((le2) => {
+            if (!le2.has(L2)) return le2;
+            const be2 = new Set(le2);
+            return be2.delete(L2), be2;
           });
         };
-        if (zi()) {
+        if (Ai()) {
           Y2();
           return;
         }
-        g2((ne2) => new Set(ne2).add(C2));
-        const W2 = setTimeout(() => {
-          H2.current.delete(W2), Y2();
-        }, Li);
-        H2.current.add(W2);
+        g2((le2) => new Set(le2).add(L2));
+        const q2 = setTimeout(() => {
+          H2.current.delete(q2), Y2();
+        }, Ri);
+        H2.current.add(q2);
       },
       [v2]
     ), A2 = window.wp.element.useCallback(
-      (C2) => {
-        C2.attachmentId && N$12.current?.(C2.attachmentId), x2.current.delete(C2.localId), B2(C2.localId);
+      (L2) => {
+        L2.attachmentId && N$12.current?.(L2.attachmentId), x2.current.delete(L2.localId), B2(L2.localId);
       },
       [B2]
     ), j2 = window.wp.element.useCallback(
-      (C2) => {
-        S2.current.add(C2.localId), A2(C2);
+      (L2) => {
+        E2.current.add(L2.localId), A2(L2);
       },
       [A2]
     ), O2 = window.wp.element.useCallback(
-      (C2) => {
-        const Y2 = x2.current.get(C2.localId);
-        Y2 && (P2(C2.localId, { status: "busy", errorMessage: void 0 }), V2(C2.localId, Y2));
+      (L2) => {
+        const Y2 = x2.current.get(L2.localId);
+        Y2 && (P2(L2.localId, { status: "busy", errorMessage: void 0 }), V2(L2.localId, Y2));
       },
       [V2, P2]
     ), te2 = () => {
       o4 || k2.current?.click();
-    }, _2 = (C2) => {
-      (C2.key === "Enter" || C2.key === " ") && (C2.preventDefault(), te2());
-    }, U2 = (C2) => {
-      C2.preventDefault(), o4 || y2(true);
-    }, ue2 = () => y2(false), ie = (C2) => {
-      C2.preventDefault(), y2(false), I2(C2.dataTransfer.files);
+    }, _2 = (L2) => {
+      (L2.key === "Enter" || L2.key === " ") && (L2.preventDefault(), te2());
+    }, K2 = (L2) => {
+      L2.preventDefault(), o4 || w2(true);
+    }, ue2 = () => w2(false), de2 = (L2) => {
+      L2.preventDefault(), w2(false), I2(L2.dataTransfer.files);
     }, xe2 = "outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:shadow-glow-brand";
-    return /* @__PURE__ */ window.wp.element.jsxs(yt, { ref: m3, className: N("p-0", u2), children: [
+    return /* @__PURE__ */ window.wp.element.jsxs(wt, { ref: h4, className: N("p-0", u2), children: [
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-start gap-3 border-b border-neutral-100 px-6 pb-4 pt-5 dark:border-neutral-800", children: [
         /* @__PURE__ */ window.wp.element.jsx("span", { className: "flex size-9 shrink-0 items-center justify-center rounded-xl bg-neutral-100 text-neutral-500 ring-1 ring-inset ring-neutral-200/70 dark:bg-white/[.06] dark:text-neutral-400 dark:ring-white/[.08]", children: /* @__PURE__ */ window.wp.element.jsx(Paperclip$1, { size: 16, "aria-hidden": "true" }) }),
         /* @__PURE__ */ window.wp.element.jsxs("div", { className: "min-w-0 flex-1", children: [
@@ -17024,8 +17225,8 @@ const _i = window.wp.element.forwardRef(
           {
             "aria-live": "polite",
             className: "divide-y divide-neutral-100 overflow-hidden rounded-xl border border-neutral-200 dark:divide-neutral-800 dark:border-neutral-800",
-            children: t2.map((C2) => {
-              const Y2 = f2.has(C2.localId);
+            children: t2.map((L2) => {
+              const Y2 = b2.has(L2.localId);
               return /* @__PURE__ */ window.wp.element.jsx(
                 "div",
                 {
@@ -17033,45 +17234,45 @@ const _i = window.wp.element.forwardRef(
                     "grid grid-rows-[1fr] transition-[grid-template-rows,opacity] duration-fast ease-in motion-reduce:transition-none",
                     Y2 && "grid-rows-[0fr] opacity-0"
                   ),
-                  children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "overflow-hidden", children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "animate-slide-in-bottom motion-reduce:animate-none", children: C2.status === "busy" ? /* @__PURE__ */ window.wp.element.jsx(
+                  children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "overflow-hidden", children: /* @__PURE__ */ window.wp.element.jsx("div", { className: "animate-slide-in-bottom motion-reduce:animate-none", children: L2.status === "busy" ? /* @__PURE__ */ window.wp.element.jsx(
                     Ee,
                     {
                       state: "busy",
-                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: C2.ext }),
-                      title: C2.name,
-                      titleTooltip: C2.name,
+                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: L2.ext }),
+                      title: L2.name,
+                      titleTooltip: L2.name,
                       meta: /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
                         d2.busy,
                         " ",
                         /* @__PURE__ */ window.wp.element.jsxs("span", { className: "text-neutral-400 dark:text-neutral-600", children: [
                           "· ",
-                          ge(C2.sizeBytes)
+                          ke(L2.sizeBytes)
                         ] })
                       ] }),
                       actions: /* @__PURE__ */ window.wp.element.jsx(
-                        Ue,
+                        Ge,
                         {
-                          label: `${d2.cancel} — ${C2.name}`,
-                          onClick: () => j2(C2),
+                          label: `${d2.cancel} — ${L2.name}`,
+                          onClick: () => j2(L2),
                           disabled: o4,
                           children: /* @__PURE__ */ window.wp.element.jsx(X$1, { size: 15, "aria-hidden": "true" })
                         }
                       )
                     }
-                  ) : C2.status === "failed" ? /* @__PURE__ */ window.wp.element.jsx(
+                  ) : L2.status === "failed" ? /* @__PURE__ */ window.wp.element.jsx(
                     Ee,
                     {
                       state: "failed",
-                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: C2.ext, failed: true }),
-                      title: C2.name,
-                      titleTooltip: C2.name,
-                      meta: C2.errorMessage || d2.failedNote,
+                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: L2.ext, failed: true }),
+                      title: L2.name,
+                      titleTooltip: L2.name,
+                      meta: L2.errorMessage || d2.failedNote,
                       actions: /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
                         /* @__PURE__ */ window.wp.element.jsxs(
-                          pa,
+                          fa,
                           {
-                            label: `${d2.retry} — ${C2.name}`,
-                            onClick: () => O2(C2),
+                            label: `${d2.retry} — ${L2.name}`,
+                            onClick: () => O2(L2),
                             disabled: o4,
                             children: [
                               /* @__PURE__ */ window.wp.element.jsx(RefreshCw$1, { size: 12, "aria-hidden": "true" }),
@@ -17080,10 +17281,10 @@ const _i = window.wp.element.forwardRef(
                           }
                         ),
                         /* @__PURE__ */ window.wp.element.jsx(
-                          Ue,
+                          Ge,
                           {
-                            label: d2.remove(C2.name),
-                            onClick: () => A2(C2),
+                            label: d2.remove(L2.name),
+                            onClick: () => A2(L2),
                             danger: true,
                             disabled: o4,
                             children: /* @__PURE__ */ window.wp.element.jsx(Trash2$1, { size: 15, "aria-hidden": "true" })
@@ -17095,21 +17296,21 @@ const _i = window.wp.element.forwardRef(
                     Ee,
                     {
                       state: "ready",
-                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: C2.ext }),
-                      title: C2.name,
-                      titleTooltip: C2.name,
+                      tile: /* @__PURE__ */ window.wp.element.jsx(nt, { ext: L2.ext }),
+                      title: L2.name,
+                      titleTooltip: L2.name,
                       meta: /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
-                        ge(C2.sizeBytes),
-                        C2.extracted ? ` · ${C2.extracted.unit === "pages" ? d2.readPages(C2.extracted.used) : d2.readWords(C2.extracted.used)}` : ""
+                        ke(L2.sizeBytes),
+                        L2.extracted ? ` · ${L2.extracted.unit === "pages" ? d2.readPages(L2.extracted.used) : d2.readWords(L2.extracted.used)}` : ""
                       ] }),
-                      note: C2.extracted?.truncated ? d2.partialNote(C2.extracted.used, C2.extracted.unit) : void 0,
+                      note: L2.extracted?.truncated ? d2.partialNote(L2.extracted.used, L2.extracted.unit) : void 0,
                       actions: /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
-                        /* @__PURE__ */ window.wp.element.jsx(xa, { label: d2.srReady }),
+                        /* @__PURE__ */ window.wp.element.jsx(ba, { label: d2.srReady }),
                         /* @__PURE__ */ window.wp.element.jsx(
-                          Ue,
+                          Ge,
                           {
-                            label: d2.remove(C2.name),
-                            onClick: () => A2(C2),
+                            label: d2.remove(L2.name),
+                            onClick: () => A2(L2),
                             danger: true,
                             disabled: o4,
                             children: /* @__PURE__ */ window.wp.element.jsx(Trash2$1, { size: 15, "aria-hidden": "true" })
@@ -17119,7 +17320,7 @@ const _i = window.wp.element.forwardRef(
                     }
                   ) }) })
                 },
-                C2.localId
+                L2.localId
               );
             })
           }
@@ -17142,13 +17343,13 @@ const _i = window.wp.element.forwardRef(
             "aria-disabled": o4 || void 0,
             onClick: te2,
             onKeyDown: _2,
-            onDragOver: U2,
+            onDragOver: K2,
             onDragLeave: ue2,
-            onDrop: ie,
+            onDrop: de2,
             className: N(
               "flex flex-col items-center justify-center gap-2 rounded-xl border border-dashed px-6 py-7 text-center transition-colors",
               xe2,
-              o4 ? "cursor-not-allowed border-neutral-200 bg-neutral-50 opacity-60 dark:border-neutral-800 dark:bg-white/[.02]" : h4 ? "cursor-pointer border-brand-400 bg-brand-50/70 dark:border-brand-500 dark:bg-brand-500/10" : "cursor-pointer border-neutral-300 bg-neutral-50/60 hover:border-brand-300 hover:bg-brand-50/40 dark:border-neutral-700 dark:bg-white/[.02] dark:hover:border-brand-500/60 dark:hover:bg-brand-500/[.06]"
+              o4 ? "cursor-not-allowed border-neutral-200 bg-neutral-50 opacity-60 dark:border-neutral-800 dark:bg-white/[.02]" : m3 ? "cursor-pointer border-brand-400 bg-brand-50/70 dark:border-brand-500 dark:bg-brand-500/10" : "cursor-pointer border-neutral-300 bg-neutral-50/60 hover:border-brand-300 hover:bg-brand-50/40 dark:border-neutral-700 dark:bg-white/[.02] dark:hover:border-brand-500/60 dark:hover:bg-brand-500/[.06]"
             ),
             children: [
               /* @__PURE__ */ window.wp.element.jsx(
@@ -17156,12 +17357,12 @@ const _i = window.wp.element.forwardRef(
                 {
                   className: N(
                     "flex size-10 items-center justify-center rounded-full",
-                    h4 ? "bg-brand-100 text-brand-600 dark:bg-brand-500/20 dark:text-brand-300" : "bg-neutral-100 text-neutral-400 dark:bg-white/[.06] dark:text-neutral-500"
+                    m3 ? "bg-brand-100 text-brand-600 dark:bg-brand-500/20 dark:text-brand-300" : "bg-neutral-100 text-neutral-400 dark:bg-white/[.06] dark:text-neutral-500"
                   ),
-                  children: h4 ? /* @__PURE__ */ window.wp.element.jsx(FileDown, { size: 19, "aria-hidden": "true" }) : /* @__PURE__ */ window.wp.element.jsx(CloudUpload, { size: 19, "aria-hidden": "true" })
+                  children: m3 ? /* @__PURE__ */ window.wp.element.jsx(FileDown, { size: 19, "aria-hidden": "true" }) : /* @__PURE__ */ window.wp.element.jsx(CloudUpload, { size: 19, "aria-hidden": "true" })
                 }
               ),
-              /* @__PURE__ */ window.wp.element.jsx("p", { className: "m-0! text-[13px] font-medium text-neutral-600 dark:text-neutral-300", children: h4 ? d2.dropActive : /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
+              /* @__PURE__ */ window.wp.element.jsx("p", { className: "m-0! text-[13px] font-medium text-neutral-600 dark:text-neutral-300", children: m3 ? d2.dropActive : /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
                 /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-bold text-brand-600 dark:text-brand-400", children: d2.dropCtaBold }),
                 " ",
                 d2.dropCta
@@ -17177,31 +17378,31 @@ const _i = window.wp.element.forwardRef(
             "aria-disabled": o4 || void 0,
             onClick: te2,
             onKeyDown: _2,
-            onDragOver: U2,
+            onDragOver: K2,
             onDragLeave: ue2,
-            onDrop: ie,
+            onDrop: de2,
             className: N(
               "flex items-center justify-center gap-1.5 rounded-xl border border-dashed py-2.5 text-xs font-bold transition-colors",
               xe2,
-              o4 ? "cursor-not-allowed border-neutral-200 text-neutral-400 opacity-60 dark:border-neutral-800 dark:text-neutral-600" : h4 ? "cursor-pointer border-brand-400 bg-brand-50/70 text-brand-600 dark:border-brand-500 dark:bg-brand-500/10 dark:text-brand-300" : "cursor-pointer border-neutral-300 text-neutral-500 hover:border-brand-300 hover:text-brand-600 dark:border-neutral-700 dark:text-neutral-400 dark:hover:border-brand-500/60 dark:hover:text-brand-300"
+              o4 ? "cursor-not-allowed border-neutral-200 text-neutral-400 opacity-60 dark:border-neutral-800 dark:text-neutral-600" : m3 ? "cursor-pointer border-brand-400 bg-brand-50/70 text-brand-600 dark:border-brand-500 dark:bg-brand-500/10 dark:text-brand-300" : "cursor-pointer border-neutral-300 text-neutral-500 hover:border-brand-300 hover:text-brand-600 dark:border-neutral-700 dark:text-neutral-400 dark:hover:border-brand-500/60 dark:hover:text-brand-300"
             ),
             children: [
-              h4 ? /* @__PURE__ */ window.wp.element.jsx(FileDown, { size: 14, "aria-hidden": "true" }) : /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 14, "aria-hidden": "true" }),
-              h4 ? d2.dropActive : d2.addMore(R2, i2)
+              m3 ? /* @__PURE__ */ window.wp.element.jsx(FileDown, { size: 14, "aria-hidden": "true" }) : /* @__PURE__ */ window.wp.element.jsx(Plus$1, { size: 14, "aria-hidden": "true" }),
+              m3 ? d2.dropActive : d2.addMore(R2, i2)
             ]
           }
         ),
-        p2.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "space-y-1.5", children: p2.map((C2, Y2) => /* @__PURE__ */ window.wp.element.jsxs(
+        p2.length > 0 ? /* @__PURE__ */ window.wp.element.jsx("div", { className: "space-y-1.5", children: p2.map((L2, Y2) => /* @__PURE__ */ window.wp.element.jsxs(
           "p",
           {
             role: "alert",
             className: "m-0! flex items-start gap-1.5 text-xs font-medium leading-relaxed text-red-600 dark:text-red-400",
             children: [
               /* @__PURE__ */ window.wp.element.jsx(CircleAlert$1, { size: 13, className: "mt-0.5 shrink-0", "aria-hidden": "true" }),
-              /* @__PURE__ */ window.wp.element.jsx("span", { children: C2 })
+              /* @__PURE__ */ window.wp.element.jsx("span", { children: L2 })
             ]
           },
-          `${C2}-${Y2}`
+          `${L2}-${Y2}`
         )) }) : null
       ] }),
       /* @__PURE__ */ window.wp.element.jsx(
@@ -17210,25 +17411,25 @@ const _i = window.wp.element.forwardRef(
           ref: k2,
           type: "file",
           multiple: true,
-          accept: Zt,
+          accept: Kt,
           disabled: o4,
           className: "hidden",
-          onChange: (C2) => {
-            I2(C2.target.files), C2.target.value = "";
+          onChange: (L2) => {
+            I2(L2.target.files), L2.target.value = "";
           }
         }
       )
     ] });
   }
 );
-_i.displayName = "ResearchAttachments";
-const fa = "animate-spin motion-reduce:[animation-duration:calc(var(--duration-slower)*4)]", Ai = {
+Ii.displayName = "ResearchAttachments";
+const ka = "animate-spin motion-reduce:[animation-duration:calc(var(--duration-slower)*4)]", Si = {
   busy: LoaderCircle$1,
   done: CircleCheck$1,
   error: CircleAlert$1
-}, Ze = window.wp.element.forwardRef(
+}, We = window.wp.element.forwardRef(
   ({ tone: t2, children: r2, action: a3, focusable: l2 = false, className: i2 }, s2) => {
-    const o4 = Ai[t2];
+    const o4 = Si[t2];
     return /* @__PURE__ */ window.wp.element.jsxs(
       "p",
       {
@@ -17247,7 +17448,7 @@ const fa = "animate-spin motion-reduce:[animation-duration:calc(var(--duration-s
               "aria-hidden": "true",
               className: N(
                 "shrink-0",
-                t2 === "busy" && N(fa, "text-brand-600 dark:text-brand-400"),
+                t2 === "busy" && N(ka, "text-brand-600 dark:text-brand-400"),
                 t2 === "done" && "text-emerald-700 dark:text-emerald-400"
               )
             }
@@ -17272,8 +17473,8 @@ const fa = "animate-spin motion-reduce:[animation-duration:calc(var(--duration-s
     );
   }
 );
-Ze.displayName = "StatusLine";
-const Si = [
+We.displayName = "StatusLine";
+const Mi = [
   ["alloy", "Crisp · Neutral"],
   ["ash", "Grounded · Steady"],
   ["coral", "Friendly · Upbeat"],
@@ -17283,7 +17484,7 @@ const Si = [
   ["onyx", "Deep · Authoritative"],
   ["sage", "Soft · Thoughtful"],
   ["shimmer", "Bright · Energetic"]
-], Di = [
+], Pi = [
   ["Zephyr", "Bright · Energetic"],
   ["Puck", "Upbeat · Playful"],
   ["Charon", "Informative · Steady"],
@@ -17314,22 +17515,22 @@ const Si = [
   ["Sadachbia", "Lively · Animated"],
   ["Sadaltager", "Knowledgeable · Composed"],
   ["Sulafat", "Warm · Rich"]
-], Mi = (t2) => t2.charAt(0).toUpperCase() + t2.slice(1);
+], $i = (t2) => t2.charAt(0).toUpperCase() + t2.slice(1);
 [
-  ...Si.map(([t2, r2]) => ({
+  ...Mi.map(([t2, r2]) => ({
     id: `openai:${t2}`,
     provider: "openai",
-    name: Mi(t2),
+    name: $i(t2),
     descriptor: r2
   })),
-  ...Di.map(([t2, r2]) => ({
+  ...Pi.map(([t2, r2]) => ({
     id: `gemini:${t2}`,
     provider: "gemini",
     name: t2,
     descriptor: r2
   }))
 ];
-const ya = [
+const Ca = [
   // Workspace itself
   "workspace.read",
   "workspace.update",
@@ -17360,7 +17561,7 @@ const ya = [
   // Billing — viewing invoices vs. managing the subscription
   "billing.read",
   "billing.manage"
-], $i = ya, Bi = ya.filter((t2) => t2 !== "workspace.delete" && t2 !== "workspace.transfer" && t2 !== "billing.manage"), Fi = [
+], Fi = Ca, ji = Ca.filter((t2) => t2 !== "workspace.delete" && t2 !== "workspace.transfer" && t2 !== "billing.manage"), Oi = [
   // Read scope. No members.read — the member roster (names + emails)
   // is owner/admin-only: the portal sidebar already hides Members for
   // editors/viewers, and a site-scoped invitee must not see the full
@@ -17378,7 +17579,7 @@ const ya = [
   "personas.create",
   "personas.update",
   "personas.delete"
-], ji = [
+], Hi = [
   "workspace.read",
   "campaigns.read",
   "runs.read",
@@ -17387,8 +17588,8 @@ const ya = [
   // No billing.* — viewers shouldn't see invoices either.
   // No members.read — same rationale as EDITOR_CAPS above.
 ];
-new Set($i), new Set(Bi), new Set(Fi), new Set(ji);
-const Na = window.wp.element.forwardRef(
+new Set(Fi), new Set(ji), new Set(Oi), new Set(Hi);
+const La = window.wp.element.forwardRef(
   ({
     label: t2,
     required: r2,
@@ -17399,37 +17600,37 @@ const Na = window.wp.element.forwardRef(
     rightAdornment: o4,
     className: d2,
     rows: u2,
-    size: m3 = "md",
+    size: h4 = "md",
     labelStyle: k2 = "default",
-    description: h4,
-    labelAdornment: y2,
+    description: m3,
+    labelAdornment: w2,
     counter: p2,
-    ...L2
-  }, f2) => {
-    const g2 = N(Vr$1({ size: m3 }), "resize-none leading-relaxed!"), b2 = /* @__PURE__ */ window.wp.element.jsx(
+    ...T3
+  }, b2) => {
+    const g2 = N(Vr$1({ size: h4 }), "resize-none leading-relaxed!"), f2 = /* @__PURE__ */ window.wp.element.jsx(
       Z,
       {
         className: N(xr({ labelStyle: k2 }), {
-          "mb-0": y2 != null,
+          "mb-0": w2 != null,
           "sr-only": a3
         }),
         children: r2 ? `${t2} *` : t2
       }
     ), z2 = /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
       l2 && /* @__PURE__ */ window.wp.element.jsx(M$5, { role: "alert", className: jr$1({ intent: "error" }), children: l2 }),
-      h4 && /* @__PURE__ */ window.wp.element.jsx(M$5, { as: "div", className: jr$1({ intent: "default" }), children: h4 })
+      m3 && /* @__PURE__ */ window.wp.element.jsx(M$5, { as: "div", className: jr$1({ intent: "default" }), children: m3 })
     ] });
     return /* @__PURE__ */ window.wp.element.jsxs(
       W$1,
       {
         as: "div",
-        disabled: L2.disabled || i2,
+        disabled: T3.disabled || i2,
         className: N("w-full data-disabled:opacity-50", d2),
         children: [
-          y2 != null ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: Lr({ labelStyle: k2 }), children: [
-            b2,
-            y2
-          ] }) : b2,
+          w2 != null ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: Lr({ labelStyle: k2 }), children: [
+            f2,
+            w2
+          ] }) : f2,
           /* @__PURE__ */ window.wp.element.jsxs(
             "div",
             {
@@ -17441,21 +17642,21 @@ const Na = window.wp.element.forwardRef(
                   "div",
                   {
                     className: N("flex items-start", {
-                      "py-1 pr-1 pl-1.5 text-xs": m3 === "xs",
-                      "py-1.5 pr-1.5 pl-2 text-sm": m3 === "sm",
-                      "py-2.5 pr-2 pl-3 text-sm": m3 === "md"
+                      "py-1 pr-1 pl-1.5 text-xs": h4 === "xs",
+                      "py-1.5 pr-1.5 pl-2 text-sm": h4 === "sm",
+                      "py-2.5 pr-2 pl-3 text-sm": h4 === "md"
                     }),
                     children: s2
                   }
                 ),
-                /* @__PURE__ */ window.wp.element.jsx(M, { ref: f2, ...L2, rows: u2, className: g2 }),
+                /* @__PURE__ */ window.wp.element.jsx(M, { ref: b2, ...T3, rows: u2, className: g2 }),
                 i2 && /* @__PURE__ */ window.wp.element.jsx(
                   "div",
                   {
                     className: N("flex items-center", {
-                      "px-1.5": m3 === "xs",
-                      "px-2": m3 === "sm",
-                      "px-3": m3 === "md"
+                      "px-1.5": h4 === "xs",
+                      "px-2": h4 === "sm",
+                      "px-3": h4 === "md"
                     }),
                     children: /* @__PURE__ */ window.wp.element.jsx(vt, {})
                   }
@@ -17464,9 +17665,9 @@ const Na = window.wp.element.forwardRef(
                   "div",
                   {
                     className: N("flex items-start", {
-                      "py-1 pr-1.5 pl-1 text-xs": m3 === "xs",
-                      "py-1.5 pr-2 pl-1.5 text-sm": m3 === "sm",
-                      "py-2.5 pr-3 pl-2 text-sm": m3 === "md"
+                      "py-1 pr-1.5 pl-1 text-xs": h4 === "xs",
+                      "py-1.5 pr-2 pl-1.5 text-sm": h4 === "sm",
+                      "py-2.5 pr-3 pl-2 text-sm": h4 === "md"
                     }),
                     children: o4
                   }
@@ -17496,12 +17697,12 @@ const Na = window.wp.element.forwardRef(
     );
   }
 );
-Na.displayName = "TextArea";
-const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 dark:focus-visible:outline-brand-400", Ca = "m-0 inline-flex cursor-pointer items-center gap-1 rounded-sm border-0 bg-transparent p-0 text-left font-bold", Qt = N(
-  Ca,
+La.displayName = "TextArea";
+const Gi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 dark:focus-visible:outline-brand-400", Ta = "m-0 inline-flex cursor-pointer items-center gap-1 rounded-sm border-0 bg-transparent p-0 text-left font-bold", Qt = N(
+  Ta,
   "text-xs text-brand-600 hover:underline dark:text-brand-400 [&_svg]:size-[13px] [&_svg]:shrink-0",
   ut
-), Ki = window.wp.element.forwardRef((t2, r2) => {
+), Wi = window.wp.element.forwardRef((t2, r2) => {
   const {
     state: a3,
     lead: l2,
@@ -17510,15 +17711,15 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
     secondary: o4,
     note: d2,
     confirmation: u2,
-    collapsedText: m3,
+    collapsedText: h4,
     announcement: k2,
-    onHide: h4,
-    hideLabel: y2,
+    onHide: m3,
+    hideLabel: w2,
     onUndo: p2,
-    undoLabel: L2,
-    onShow: f2,
+    undoLabel: T3,
+    onShow: b2,
     showLabel: g2
-  } = t2, b2 = window.wp.element.useRef(null), z2 = window.wp.element.useRef(null), T3 = window.wp.element.useRef(null), N$12 = window.wp.element.useRef(null), E2 = window.wp.element.useRef(null), S2 = window.wp.element.useRef(null), x2 = window.wp.element.useRef(null), H2 = (I2) => I2 === "undo" ? E2.current : I2 === "show" ? S2.current : b2.current ?? z2.current ?? T3.current ?? N$12.current, v2 = (I2) => {
+  } = t2, f2 = window.wp.element.useRef(null), z2 = window.wp.element.useRef(null), C2 = window.wp.element.useRef(null), N$12 = window.wp.element.useRef(null), S2 = window.wp.element.useRef(null), E2 = window.wp.element.useRef(null), x2 = window.wp.element.useRef(null), H2 = (I2) => I2 === "undo" ? S2.current : I2 === "show" ? E2.current : f2.current ?? z2.current ?? C2.current ?? N$12.current, v2 = (I2) => {
     const B2 = H2(I2);
     B2 ? (x2.current = null, B2.focus()) : x2.current = I2;
   };
@@ -17535,17 +17736,17 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
     const I2 = x2.current;
     I2 && (x2.current = null, H2(I2)?.focus());
   });
-  const [P2, K2] = window.wp.element.useState("");
+  const [P2, G2] = window.wp.element.useState("");
   window.wp.element.useEffect(() => {
-    if (K2(""), !k2) return;
-    const I2 = setTimeout(() => K2(k2), Zi);
+    if (G2(""), !k2) return;
+    const I2 = setTimeout(() => G2(k2), Gi);
     return () => clearTimeout(I2);
   }, [k2]);
   const V2 = !!(s2 || o4), R2 = o4 && /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
     o4.label,
     o4.external && /* @__PURE__ */ window.wp.element.jsx(ArrowUpRight$1, { "aria-hidden": "true" })
   ] }), M2 = N(
-    Ca,
+    Ta,
     "text-[12.5px] text-adv-ink underline decoration-1 underline-offset-[3px] hover:decoration-2",
     "[&_svg]:size-[13px] [&_svg]:shrink-0 @max-[30rem]/advice:self-start",
     ut
@@ -17563,7 +17764,7 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
               className: N(
                 "border-adv-line bg-adv-bg text-adv-ink relative grid grid-cols-[auto_minmax(0,1fr)] gap-x-2.5 rounded-xl border py-3 pl-3.5 text-[13px] leading-normal text-pretty",
                 "@max-[30rem]/advice:pl-3",
-                h4 ? "pr-11 @max-[30rem]/advice:pr-10" : "pr-3.5"
+                m3 ? "pr-11 @max-[30rem]/advice:pr-10" : "pr-3.5"
               ),
               children: [
                 /* @__PURE__ */ window.wp.element.jsx(CircleAlert$1, { "aria-hidden": "true", className: "text-adv-icon mt-0.5 size-4 shrink-0" }),
@@ -17577,7 +17778,7 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
                   s2 && /* @__PURE__ */ window.wp.element.jsx(
                     Rr,
                     {
-                      ref: b2,
+                      ref: f2,
                       type: "button",
                       size: "sm",
                       variant: "primary",
@@ -17600,7 +17801,7 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
                   ) : /* @__PURE__ */ window.wp.element.jsx(
                     "button",
                     {
-                      ref: T3,
+                      ref: C2,
                       type: "button",
                       onClick: o4.onClick,
                       className: M2,
@@ -17608,13 +17809,13 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
                     }
                   ))
                 ] }),
-                h4 && /* @__PURE__ */ window.wp.element.jsx(ve, { title: y2, position: "top", children: /* @__PURE__ */ window.wp.element.jsx(
+                m3 && /* @__PURE__ */ window.wp.element.jsx(ye, { title: w2, position: "top", children: /* @__PURE__ */ window.wp.element.jsx(
                   "button",
                   {
                     ref: N$12,
                     type: "button",
-                    "aria-label": y2,
-                    onClick: h4,
+                    "aria-label": w2,
+                    onClick: m3,
                     className: N(
                       "text-adv-ink absolute top-2 right-2 m-0 inline-flex size-7 cursor-pointer items-center justify-center rounded-[7px] border-0 bg-transparent p-0 opacity-65",
                       "hover:bg-adv-ink/9 transition-opacity duration-(--duration-fast) ease-out hover:opacity-100 focus-visible:opacity-100",
@@ -17628,8 +17829,8 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
           ),
           a3 === "collapsed" && /* @__PURE__ */ window.wp.element.jsxs("div", { className: "text-adv-quiet flex flex-wrap items-center gap-x-2 gap-y-1 text-xs leading-[1.45]", children: [
             /* @__PURE__ */ window.wp.element.jsx(CircleAlert$1, { "aria-hidden": "true", className: "size-[13px] shrink-0" }),
-            /* @__PURE__ */ window.wp.element.jsx("span", { children: m3 ?? l2 }),
-            f2 && /* @__PURE__ */ window.wp.element.jsx("button", { ref: S2, type: "button", onClick: f2, className: Qt, children: g2 })
+            /* @__PURE__ */ window.wp.element.jsx("span", { children: h4 ?? l2 }),
+            b2 && /* @__PURE__ */ window.wp.element.jsx("button", { ref: E2, type: "button", onClick: b2, className: Qt, children: g2 })
           ] }),
           a3 === "confirmed" && /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12.5px] leading-[1.45] text-neutral-600 dark:text-neutral-300", children: [
             /* @__PURE__ */ window.wp.element.jsx(
@@ -17640,9 +17841,9 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
               }
             ),
             /* @__PURE__ */ window.wp.element.jsx("span", { children: u2 }),
-            p2 && /* @__PURE__ */ window.wp.element.jsxs("button", { ref: E2, type: "button", onClick: p2, className: Qt, children: [
+            p2 && /* @__PURE__ */ window.wp.element.jsxs("button", { ref: S2, type: "button", onClick: p2, className: Qt, children: [
               /* @__PURE__ */ window.wp.element.jsx(Undo2, { "aria-hidden": "true" }),
-              L2
+              T3
             ] })
           ] })
         ]
@@ -17652,8 +17853,8 @@ const Zi = 100, ut = "focus-visible:outline-2 focus-visible:outline-offset-2 foc
     /* @__PURE__ */ window.wp.element.jsx("div", { role: "status", "aria-live": "polite", className: "sr-only", children: P2 })
   ] });
 });
-Ki.displayName = "InlineAdvice";
-const Gi = (t2, r2) => {
+Wi.displayName = "InlineAdvice";
+const qi = (t2, r2) => {
   const a3 = r2.toLowerCase();
   return t2.label.toLowerCase().includes(a3) || (t2.description?.toLowerCase().includes(a3) ?? false);
 }, Jt = (t2, r2) => {
@@ -17664,11 +17865,11 @@ const Gi = (t2, r2) => {
     /* @__PURE__ */ window.wp.element.jsx("mark", { className: "rounded-sm bg-brand-100 px-0.5 text-brand-800 dark:bg-brand-500/25 dark:text-brand-200", children: t2.slice(a3, a3 + r2.length) }),
     t2.slice(a3 + r2.length)
   ] });
-}, Wi = "text-[10px] font-black uppercase tracking-widest text-neutral-400 dark:text-neutral-500", qi = (t2, r2) => {
+}, Xi = "text-[10px] font-black uppercase tracking-widest text-neutral-400 dark:text-neutral-500", Yi = (t2, r2) => {
   if (!t2 || !r2) return;
   const a3 = t2.getBoundingClientRect(), l2 = r2.getBoundingClientRect();
   l2.top < a3.top ? t2.scrollTop -= a3.top - l2.top : l2.bottom > a3.bottom && (t2.scrollTop += l2.bottom - a3.bottom);
-}, Xi = ({
+}, Qi = ({
   value: t2,
   onChange: r2,
   groups: a3,
@@ -17678,26 +17879,26 @@ const Gi = (t2, r2) => {
   onOptionAction: o4,
   noMatchesLabel: d2,
   clearSearchLabel: u2 = "Clear search",
-  searchCountLabel: m3,
+  searchCountLabel: h4,
   close: k2,
-  listboxId: h4,
-  baseId: y2
+  listboxId: m3,
+  baseId: w2
 }) => {
-  const [p2, L2] = window.wp.element.useState(""), [f2, g2] = window.wp.element.useState(t2 ?? null), b2 = window.wp.element.useRef(null), z2 = window.wp.element.useRef(null), T3 = window.wp.element.useRef(true), N$12 = window.wp.element.useRef(/* @__PURE__ */ new Map()), E2 = p2.trim(), S2 = s2 ?? Gi, x2 = a3.map((_2) => {
-    const U2 = _2.count ?? _2.options.length, ue2 = _2.gate ? [] : E2 ? _2.options.filter((ie) => S2(ie, E2)) : _2.options;
-    return { group: _2, total: U2, matched: ue2 };
-  }), H2 = x2.reduce((_2, U2) => _2 + U2.matched.length, 0), v2 = x2.flatMap(
-    (_2) => _2.matched.filter((U2) => !U2.disabled).map((U2) => ({ option: U2, groupId: _2.group.id }))
-  ), P2 = v2.findIndex((_2) => _2.option.id === f2), K2 = P2 === -1 ? v2.length > 0 ? 0 : -1 : P2, V2 = K2 >= 0 ? v2[K2] : null, R2 = (_2) => `${y2}-option-${_2}`;
+  const [p2, T3] = window.wp.element.useState(""), [b2, g2] = window.wp.element.useState(t2 ?? null), f2 = window.wp.element.useRef(null), z2 = window.wp.element.useRef(null), C2 = window.wp.element.useRef(true), N$12 = window.wp.element.useRef(/* @__PURE__ */ new Map()), S2 = p2.trim(), E2 = s2 ?? qi, x2 = a3.map((_2) => {
+    const K2 = _2.count ?? _2.options.length, ue2 = _2.gate ? [] : S2 ? _2.options.filter((de2) => E2(de2, S2)) : _2.options;
+    return { group: _2, total: K2, matched: ue2 };
+  }), H2 = x2.reduce((_2, K2) => _2 + K2.matched.length, 0), v2 = x2.flatMap(
+    (_2) => _2.matched.filter((K2) => !K2.disabled).map((K2) => ({ option: K2, groupId: _2.group.id }))
+  ), P2 = v2.findIndex((_2) => _2.option.id === b2), G2 = P2 === -1 ? v2.length > 0 ? 0 : -1 : P2, V2 = G2 >= 0 ? v2[G2] : null, R2 = (_2) => `${w2}-option-${_2}`;
   window.wp.element.useEffect(() => {
-    b2.current?.focus({ preventScroll: true });
+    f2.current?.focus({ preventScroll: true });
   }, []), window.wp.element.useEffect(() => {
-    V2 && qi(z2.current, document.getElementById(R2(V2.option.id)));
+    V2 && Yi(z2.current, document.getElementById(R2(V2.option.id)));
   }, [V2?.option.id]);
   const M2 = (_2) => {
-    if (T3.current = true, v2.length === 0) return;
-    const U2 = K2 === -1 ? _2 > 0 ? 0 : v2.length - 1 : (K2 + _2 + v2.length) % v2.length;
-    g2(v2[U2].option.id);
+    if (C2.current = true, v2.length === 0) return;
+    const K2 = G2 === -1 ? _2 > 0 ? 0 : v2.length - 1 : (G2 + _2 + v2.length) % v2.length;
+    g2(v2[K2].option.id);
   }, I2 = (_2) => {
     r2(_2), k2();
   }, B2 = (_2) => {
@@ -17712,27 +17913,27 @@ const Gi = (t2, r2) => {
         _2.preventDefault(), V2 && I2(V2.option.id);
         break;
       case " ": {
-        if (!T3.current || !V2) return;
-        const { option: U2 } = V2;
-        if (!o4 && U2.trailing == null) return;
-        _2.preventDefault(), o4 ? o4(U2.id) : N$12.current.get(U2.id)?.querySelector("button")?.click();
+        if (!C2.current || !V2) return;
+        const { option: K2 } = V2;
+        if (!o4 && K2.trailing == null) return;
+        _2.preventDefault(), o4 ? o4(K2.id) : N$12.current.get(K2.id)?.querySelector("button")?.click();
         break;
       }
     }
   }, A2 = () => {
-    L2(""), T3.current = true, b2.current?.focus();
+    T3(""), C2.current = true, f2.current?.focus();
   }, j2 = (_2) => {
-    const U2 = _2.id === t2, ue2 = V2?.option.id === _2.id;
+    const K2 = _2.id === t2, ue2 = V2?.option.id === _2.id;
     return /* @__PURE__ */ window.wp.element.jsxs(
       "div",
       {
         className: N(
           "flex items-center gap-2 rounded-lg px-2.5 py-[7px]",
-          _2.disabled ? "opacity-40" : U2 ? "bg-brand-50 dark:bg-brand-500/10" : ue2 ? "bg-neutral-100 ring-2 ring-brand-500/40 ring-inset dark:bg-neutral-700/60" : "hover:bg-neutral-50 dark:hover:bg-neutral-700/50"
+          _2.disabled ? "opacity-40" : K2 ? "bg-brand-50 dark:bg-brand-500/10" : ue2 ? "bg-neutral-100 ring-2 ring-brand-500/40 ring-inset dark:bg-neutral-700/60" : "hover:bg-neutral-50 dark:hover:bg-neutral-700/50"
         ),
-        onMouseDown: (ie) => ie.preventDefault(),
-        onClick: (ie) => {
-          ie.target.closest("button, a") || _2.disabled || I2(_2.id);
+        onMouseDown: (de2) => de2.preventDefault(),
+        onClick: (de2) => {
+          de2.target.closest("button, a") || _2.disabled || I2(_2.id);
         },
         children: [
           /* @__PURE__ */ window.wp.element.jsxs(
@@ -17740,7 +17941,7 @@ const Gi = (t2, r2) => {
             {
               role: "option",
               id: R2(_2.id),
-              "aria-selected": U2,
+              "aria-selected": K2,
               "aria-disabled": _2.disabled || void 0,
               className: N(
                 "flex min-w-0 flex-1 items-center gap-2",
@@ -17749,12 +17950,12 @@ const Gi = (t2, r2) => {
               children: [
                 /* @__PURE__ */ window.wp.element.jsxs("div", { className: "min-w-0 flex-1", children: [
                   /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center gap-1.5", children: [
-                    /* @__PURE__ */ window.wp.element.jsx("span", { className: "truncate text-[13px] font-semibold text-neutral-900 dark:text-neutral-100", children: Jt(_2.label, E2) }),
+                    /* @__PURE__ */ window.wp.element.jsx("span", { className: "truncate text-[13px] font-semibold text-neutral-900 dark:text-neutral-100", children: Jt(_2.label, S2) }),
                     _2.badge != null && (typeof _2.badge == "string" ? /* @__PURE__ */ window.wp.element.jsx("span", { className: "inline-flex items-center rounded-full border border-neutral-200 px-1.5 py-0.5 text-[9px] leading-none font-bold tracking-wide text-neutral-400 uppercase dark:border-neutral-600 dark:text-neutral-400", children: _2.badge }) : _2.badge)
                   ] }),
-                  _2.description != null && /* @__PURE__ */ window.wp.element.jsx("span", { className: "block truncate text-[11px] leading-tight text-neutral-500 dark:text-neutral-400", children: Jt(_2.description, E2) })
+                  _2.description != null && /* @__PURE__ */ window.wp.element.jsx("span", { className: "block truncate text-[11px] leading-tight text-neutral-500 dark:text-neutral-400", children: Jt(_2.description, S2) })
                 ] }),
-                U2 && /* @__PURE__ */ window.wp.element.jsx(
+                K2 && /* @__PURE__ */ window.wp.element.jsx(
                   Check$1,
                   {
                     className: "size-[15px] shrink-0 text-brand-600 dark:text-brand-400",
@@ -17767,8 +17968,8 @@ const Gi = (t2, r2) => {
           _2.trailing != null && /* @__PURE__ */ window.wp.element.jsx(
             "span",
             {
-              ref: (ie) => {
-                N$12.current.set(_2.id, ie);
+              ref: (de2) => {
+                N$12.current.set(_2.id, de2);
               },
               className: "flex shrink-0 items-center",
               children: _2.trailing
@@ -17778,12 +17979,12 @@ const Gi = (t2, r2) => {
       },
       _2.id
     );
-  }, O2 = ({ group: _2, total: U2, matched: ue2 }, ie) => {
-    const xe2 = `${y2}-group-${_2.id}`, C2 = _2.gate != null, Y2 = C2 || !E2 ? U2 : m3?.(ue2.length, U2) ?? `${ue2.length} of ${U2}`;
+  }, O2 = ({ group: _2, total: K2, matched: ue2 }, de2) => {
+    const xe2 = `${w2}-group-${_2.id}`, L2 = _2.gate != null, Y2 = L2 || !S2 ? K2 : h4?.(ue2.length, K2) ?? `${ue2.length} of ${K2}`;
     return /* @__PURE__ */ window.wp.element.jsxs("div", { role: "group", "aria-labelledby": xe2, children: [
       _2.hideHeader ? /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
         /* @__PURE__ */ window.wp.element.jsx("span", { id: xe2, className: "sr-only", children: _2.label }),
-        ie > 0 && /* @__PURE__ */ window.wp.element.jsx(
+        de2 > 0 && /* @__PURE__ */ window.wp.element.jsx(
           "div",
           {
             role: "presentation",
@@ -17791,8 +17992,8 @@ const Gi = (t2, r2) => {
           }
         )
       ] }) : /* @__PURE__ */ window.wp.element.jsxs("div", { className: "sticky top-0 z-10 flex items-center justify-between gap-2 rounded-md bg-white/95 px-2.5 pt-2 pb-1 backdrop-blur-sm dark:bg-neutral-800/95", children: [
-        /* @__PURE__ */ window.wp.element.jsxs("span", { id: xe2, className: N("flex items-center gap-1.5", Wi), children: [
-          C2 && /* @__PURE__ */ window.wp.element.jsx(Lock$1, { className: "-mt-px size-2.5 shrink-0", "aria-hidden": "true" }),
+        /* @__PURE__ */ window.wp.element.jsxs("span", { id: xe2, className: N("flex items-center gap-1.5", Xi), children: [
+          L2 && /* @__PURE__ */ window.wp.element.jsx(Lock$1, { className: "-mt-px size-2.5 shrink-0", "aria-hidden": "true" }),
           _2.label
         ] }),
         /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[10px] font-medium text-neutral-400 dark:text-neutral-500", children: Y2 })
@@ -17810,22 +18011,22 @@ const Gi = (t2, r2) => {
         )
       ] }) : ue2.map(j2)
     ] }, _2.id);
-  }, te2 = E2.length > 0 && H2 === 0;
+  }, te2 = S2.length > 0 && H2 === 0;
   return /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
     /* @__PURE__ */ window.wp.element.jsxs("div", { className: "mb-1 flex items-center gap-2 border-b border-neutral-100 px-2.5 pt-1 pb-2 dark:border-neutral-700", children: [
       /* @__PURE__ */ window.wp.element.jsx(Search$1, { className: "size-3.5 shrink-0 text-neutral-400", "aria-hidden": "true" }),
       /* @__PURE__ */ window.wp.element.jsx(
         "input",
         {
-          ref: b2,
+          ref: f2,
           type: "text",
           value: p2,
           placeholder: l2,
-          "aria-controls": h4,
+          "aria-controls": m3,
           "aria-autocomplete": "list",
           "aria-activedescendant": V2 ? R2(V2.option.id) : void 0,
           onChange: (_2) => {
-            T3.current = false, L2(_2.target.value);
+            C2.current = false, T3(_2.target.value);
           },
           onKeyDown: B2,
           className: "w-full min-w-0 flex-1 !border-0 !bg-transparent !p-0 text-sm !text-neutral-900 !shadow-none !ring-0 !outline-none placeholder:text-neutral-400 dark:!text-neutral-100 dark:placeholder:text-neutral-500"
@@ -17854,14 +18055,14 @@ const Gi = (t2, r2) => {
       {
         ref: z2,
         role: "listbox",
-        id: h4,
+        id: m3,
         className: "max-h-[380px] overflow-y-auto overscroll-contain",
         children: [
           te2 && /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col items-center gap-2 px-4 py-7 text-center", children: [
             /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex size-9 items-center justify-center rounded-full bg-neutral-100 text-neutral-400 dark:bg-white/[.06] dark:text-neutral-500", children: /* @__PURE__ */ window.wp.element.jsx(SearchX$1, { className: "size-4", "aria-hidden": "true" }) }),
-            /* @__PURE__ */ window.wp.element.jsx("p", { className: "text-sm font-semibold text-neutral-700 dark:text-neutral-200", children: d2?.(E2) ?? /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
+            /* @__PURE__ */ window.wp.element.jsx("p", { className: "text-sm font-semibold text-neutral-700 dark:text-neutral-200", children: d2?.(S2) ?? /* @__PURE__ */ window.wp.element.jsxs(window.wp.element.Fragment, { children: [
               "No matches for “",
-              E2,
+              S2,
               "”"
             ] }) }),
             /* @__PURE__ */ window.wp.element.jsx(
@@ -17880,7 +18081,7 @@ const Gi = (t2, r2) => {
     ),
     i2 != null && /* @__PURE__ */ window.wp.element.jsx("p", { className: "mt-0.5 border-t border-neutral-100 px-2.5 pt-2 pb-1 text-[11px] leading-snug text-neutral-400 dark:border-neutral-700 dark:text-neutral-500", children: i2 })
   ] });
-}, Yi = ({
+}, Ji = ({
   value: t2,
   onChange: r2,
   groups: a3,
@@ -17890,28 +18091,28 @@ const Gi = (t2, r2) => {
   filter: o4,
   leadingAdornment: d2,
   trailingAdornment: u2,
-  onOptionAction: m3,
+  onOptionAction: h4,
   disabled: k2 = false,
-  className: h4,
-  id: y2,
+  className: m3,
+  id: w2,
   "aria-describedby": p2,
-  noMatchesLabel: L2,
-  clearSearchLabel: f2,
+  noMatchesLabel: T3,
+  clearSearchLabel: b2,
   searchCountLabel: g2
 }) => {
-  const b2 = window.wp.element.useId(), z2 = `${b2}-listbox`, T3 = a3.flatMap((H2) => H2.options).find((H2) => H2.id === t2), N$12 = window.wp.element.useRef(null), [E2, S2] = window.wp.element.useState(0);
+  const f2 = window.wp.element.useId(), z2 = `${f2}-listbox`, C2 = a3.flatMap((H2) => H2.options).find((H2) => H2.id === t2), N$12 = window.wp.element.useRef(null), [S2, E2] = window.wp.element.useState(0);
   window.wp.element.useLayoutEffect(() => {
-    S2(d2 != null ? N$12.current?.offsetWidth ?? 0 : 0);
+    E2(d2 != null ? N$12.current?.offsetWidth ?? 0 : 0);
   }, [d2]);
   const x2 = /* @__PURE__ */ window.wp.element.jsxs(
     Dt$1,
     {
-      id: y2,
+      id: w2,
       role: "combobox",
       "aria-haspopup": "listbox",
       "aria-describedby": p2,
       disabled: k2,
-      style: d2 != null ? { paddingLeft: 16 + E2 + 8 } : void 0,
+      style: d2 != null ? { paddingLeft: 16 + S2 + 8 } : void 0,
       className: N(
         hr({ size: "md" }),
         "flex items-center justify-between",
@@ -17921,12 +18122,12 @@ const Gi = (t2, r2) => {
         u2 != null && "pr-16"
       ),
       children: [
-        T3 ? /* @__PURE__ */ window.wp.element.jsxs("span", { className: "truncate", children: [
-          T3.label,
-          T3.description != null && /* @__PURE__ */ window.wp.element.jsxs("span", { className: "text-neutral-500 dark:text-neutral-400", children: [
+        C2 ? /* @__PURE__ */ window.wp.element.jsxs("span", { className: "truncate", children: [
+          C2.label,
+          C2.description != null && /* @__PURE__ */ window.wp.element.jsxs("span", { className: "text-neutral-500 dark:text-neutral-400", children: [
             " ",
             "— ",
-            T3.description
+            C2.description
           ] })
         ] }) : /* @__PURE__ */ window.wp.element.jsx("span", { className: "truncate text-neutral-400 dark:text-neutral-500", children: i2 }),
         /* @__PURE__ */ window.wp.element.jsx(
@@ -17939,7 +18140,7 @@ const Gi = (t2, r2) => {
       ]
     }
   );
-  return /* @__PURE__ */ window.wp.element.jsxs(vo, { className: N("relative", h4), children: [
+  return /* @__PURE__ */ window.wp.element.jsxs(vo, { className: N("relative", m3), children: [
     d2 != null || u2 != null ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "relative", children: [
       x2,
       d2 != null && // pointer-events-none lets clicks on the badge fall through to
@@ -17972,7 +18173,7 @@ const Gi = (t2, r2) => {
           "focus:outline-none"
         ),
         children: ({ close: H2 }) => /* @__PURE__ */ window.wp.element.jsx(
-          Xi,
+          Qi,
           {
             value: t2,
             onChange: r2,
@@ -17980,23 +18181,23 @@ const Gi = (t2, r2) => {
             placeholder: l2,
             footnote: s2,
             filter: o4,
-            onOptionAction: m3,
-            noMatchesLabel: L2,
-            clearSearchLabel: f2,
+            onOptionAction: h4,
+            noMatchesLabel: T3,
+            clearSearchLabel: b2,
             searchCountLabel: g2,
             close: H2,
             listboxId: z2,
-            baseId: b2
+            baseId: f2
           }
         )
       }
     )
   ] });
-}, mt = "__other__", Qi = "text-[10px] font-black tracking-widest uppercase text-neutral-400 dark:text-neutral-500", La = ({ code: t2 }) => /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[11px] text-neutral-400 dark:text-neutral-500", children: t2 }), Ji = (t2, r2) => {
+}, mt = "__other__", es = "text-[10px] font-black tracking-widest uppercase text-neutral-400 dark:text-neutral-500", Ra = ({ code: t2 }) => /* @__PURE__ */ window.wp.element.jsx("span", { className: "font-mono text-[11px] text-neutral-400 dark:text-neutral-500", children: t2 }), ts = (t2, r2) => {
   if (t2.id === mt) return true;
   const a3 = r2.toLowerCase();
   return t2.label.toLowerCase().includes(a3) || t2.id.toLowerCase().includes(a3);
-}, Hs = ({
+}, Zs = ({
   value: t2,
   onChange: r2,
   uiLocale: a3,
@@ -18006,23 +18207,23 @@ const Gi = (t2, r2) => {
   id: o4,
   className: d2
 }) => {
-  const u2 = window.wp.element.useId(), m3 = o4 ?? `${u2}-language`, k2 = `${m3}-note`, h4 = `${m3}-catalog-label`, y2 = `${m3}-catalog-listbox`, p2 = window.wp.element.useRef(null), L2 = window.wp.element.useRef(null), f2 = window.wp.element.useRef(false), g2 = window.wp.element.useMemo(() => otherWpLocales(), []), b2 = g2.find((R2) => R2.value === t2), z2 = window.wp.element.useMemo(
+  const u2 = window.wp.element.useId(), h4 = o4 ?? `${u2}-language`, k2 = `${h4}-note`, m3 = `${h4}-catalog-label`, w2 = `${h4}-catalog-listbox`, p2 = window.wp.element.useRef(null), T3 = window.wp.element.useRef(null), b2 = window.wp.element.useRef(false), g2 = window.wp.element.useMemo(() => otherWpLocales(), []), f2 = g2.find((R2) => R2.value === t2), z2 = window.wp.element.useMemo(
     () => Array.from(new Set((l2 ?? []).filter(Boolean))),
     [l2]
-  ), T3 = (R2) => g2.some((M2) => M2.value === R2) ? "catalog" : isContentLanguageOption(R2) || z2.includes(R2) ? "supported" : null, [N$12, E2] = window.wp.element.useState(() => T3(t2) ?? "supported");
+  ), C2 = (R2) => g2.some((M2) => M2.value === R2) ? "catalog" : isContentLanguageOption(R2) || z2.includes(R2) ? "supported" : null, [N$12, S2] = window.wp.element.useState(() => C2(t2) ?? "supported");
   window.wp.element.useEffect(() => {
-    const R2 = T3(t2);
-    R2 && E2(R2);
+    const R2 = C2(t2);
+    R2 && S2(R2);
   }, [t2]), window.wp.element.useEffect(() => {
-    N$12 === "catalog" && f2.current && (f2.current = false, L2.current?.focus());
+    N$12 === "catalog" && b2.current && (b2.current = false, T3.current?.focus());
   }, [N$12]);
-  const S2 = () => {
+  const E2 = () => {
     p2.current?.querySelector('[role="combobox"]')?.focus();
   }, x2 = window.wp.element.useMemo(() => {
     const R2 = (B2) => ({
       id: B2,
       label: contentLanguageLabel(B2, a3),
-      trailing: /* @__PURE__ */ window.wp.element.jsx(La, { code: B2 })
+      trailing: /* @__PURE__ */ window.wp.element.jsx(Ra, { code: B2 })
     }), M2 = new Set(z2), I2 = [];
     return z2.length > 0 && I2.push({ id: "also", label: s2.alsoOnSite, options: z2.map(R2) }), I2.push({
       id: "supported",
@@ -18045,32 +18246,32 @@ const Gi = (t2, r2) => {
     }), I2;
   }, [z2, a3, s2.alsoOnSite, s2.supported, s2.other, s2.otherCaption]), H2 = (R2) => {
     if (R2 === mt) {
-      f2.current = true, E2("catalog");
+      b2.current = true, S2("catalog");
       return;
     }
-    E2("supported"), r2(R2);
+    S2("supported"), r2(R2);
   }, v2 = () => {
-    E2("supported"), S2();
-  }, K2 = resolveLanguageSupport(t2) === "ai_only", V2 = N$12 === "catalog";
+    S2("supported"), E2();
+  }, G2 = resolveLanguageSupport(t2) === "ai_only", V2 = N$12 === "catalog";
   return /* @__PURE__ */ window.wp.element.jsxs("div", { ref: p2, className: N("flex flex-col gap-3", d2), children: [
     /* @__PURE__ */ window.wp.element.jsx(
-      Yi,
+      Ji,
       {
-        id: m3,
-        "aria-describedby": K2 ? k2 : void 0,
+        id: h4,
+        "aria-describedby": G2 ? k2 : void 0,
         value: V2 ? void 0 : t2,
         onChange: H2,
         groups: x2,
-        filter: Ji,
+        filter: ts,
         disabled: i2,
         placeholder: s2.searchPlaceholder,
-        triggerPlaceholder: V2 ? s2.other : b2?.label ?? t2,
+        triggerPlaceholder: V2 ? s2.other : f2?.label ?? t2,
         noMatchesLabel: s2.noMatches,
         searchCountLabel: s2.searchCount
       }
     ),
     V2 && /* @__PURE__ */ window.wp.element.jsx(
-      es,
+      rs,
       {
         value: t2,
         onChange: r2,
@@ -18078,14 +18279,14 @@ const Gi = (t2, r2) => {
         disabled: i2,
         labels: s2,
         entries: g2,
-        inputRef: L2,
-        labelId: h4,
-        listId: y2,
-        onEscape: S2,
+        inputRef: T3,
+        labelId: m3,
+        listId: w2,
+        onEscape: E2,
         onBackToSupported: v2
       }
     ),
-    K2 && /* @__PURE__ */ window.wp.element.jsxs(
+    G2 && /* @__PURE__ */ window.wp.element.jsxs(
       "div",
       {
         id: k2,
@@ -18118,7 +18319,7 @@ const Gi = (t2, r2) => {
       }
     )
   ] });
-}, es = ({
+}, rs = ({
   value: t2,
   onChange: r2,
   uiLocale: a3,
@@ -18128,10 +18329,10 @@ const Gi = (t2, r2) => {
   inputRef: o4,
   labelId: d2,
   listId: u2,
-  onEscape: m3,
+  onEscape: h4,
   onBackToSupported: k2
 }) => {
-  const [h4, y2] = window.wp.element.useState(""), [p2, L2] = window.wp.element.useState(t2 || null), f2 = window.wp.element.useMemo(
+  const [m3, w2] = window.wp.element.useState(""), [p2, T3] = window.wp.element.useState(t2 || null), b2 = window.wp.element.useMemo(
     () => s2.map((v2) => {
       const P2 = contentLanguageLabel(v2.value, a3);
       return {
@@ -18140,38 +18341,38 @@ const Gi = (t2, r2) => {
       };
     }),
     [s2, a3]
-  ), g2 = h4.trim().toLowerCase(), b2 = g2 ? f2.filter(
+  ), g2 = m3.trim().toLowerCase(), f2 = g2 ? b2.filter(
     (v2) => v2.label.toLowerCase().includes(g2) || v2.value.toLowerCase().includes(g2) || (v2.localized?.toLowerCase().includes(g2) ?? false)
-  ) : f2, z2 = b2.findIndex((v2) => v2.value === p2), T3 = z2 === -1 ? b2.length > 0 ? 0 : -1 : z2, N$12 = T3 >= 0 ? b2[T3] : null, E2 = (v2) => `${u2}-${v2}`;
+  ) : b2, z2 = f2.findIndex((v2) => v2.value === p2), C2 = z2 === -1 ? f2.length > 0 ? 0 : -1 : z2, N$12 = C2 >= 0 ? f2[C2] : null, S2 = (v2) => `${u2}-${v2}`;
   window.wp.element.useEffect(() => {
-    N$12 && document.getElementById(E2(N$12.value))?.scrollIntoView?.({ block: "nearest" });
+    N$12 && document.getElementById(S2(N$12.value))?.scrollIntoView?.({ block: "nearest" });
   }, [N$12?.value]);
-  const S2 = (v2) => {
-    b2.length !== 0 && L2(b2[(v2 + b2.length) % b2.length].value);
+  const E2 = (v2) => {
+    f2.length !== 0 && T3(f2[(v2 + f2.length) % f2.length].value);
   }, x2 = (v2) => {
     switch (v2.key) {
       case "ArrowDown":
-        v2.preventDefault(), S2(T3 + 1);
+        v2.preventDefault(), E2(C2 + 1);
         break;
       case "ArrowUp":
-        v2.preventDefault(), S2(T3 - 1);
+        v2.preventDefault(), E2(C2 - 1);
         break;
       case "Home":
-        v2.preventDefault(), S2(0);
+        v2.preventDefault(), E2(0);
         break;
       case "End":
-        v2.preventDefault(), S2(b2.length - 1);
+        v2.preventDefault(), E2(f2.length - 1);
         break;
       case "Enter":
         v2.preventDefault(), N$12 && r2(N$12.value);
         break;
       case "Escape":
-        v2.preventDefault(), m3();
+        v2.preventDefault(), h4();
         break;
     }
-  }, H2 = g2 ? i2.searchCount(b2.length, s2.length) : s2.length;
+  }, H2 = g2 ? i2.searchCount(f2.length, s2.length) : s2.length;
   return /* @__PURE__ */ window.wp.element.jsxs("div", { children: [
-    /* @__PURE__ */ window.wp.element.jsx("span", { id: d2, className: N("mb-2 block", Qi), children: i2.allWordPressLanguages }),
+    /* @__PURE__ */ window.wp.element.jsx("span", { id: d2, className: N("mb-2 block", es), children: i2.allWordPressLanguages }),
     /* @__PURE__ */ window.wp.element.jsxs("div", { className: N(Ar$1({ intent: "default" }), "flex-col"), children: [
       /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex items-center gap-2 border-b border-neutral-100 px-3 py-2 dark:border-neutral-700", children: [
         /* @__PURE__ */ window.wp.element.jsx(Search$1, { className: "size-3.5 shrink-0 text-neutral-400", "aria-hidden": "true" }),
@@ -18180,14 +18381,14 @@ const Gi = (t2, r2) => {
           {
             ref: o4,
             type: "text",
-            value: h4,
+            value: m3,
             disabled: l2,
             placeholder: i2.searchPlaceholder,
             "aria-labelledby": d2,
             "aria-controls": u2,
             "aria-autocomplete": "list",
-            "aria-activedescendant": N$12 ? E2(N$12.value) : void 0,
-            onChange: (v2) => y2(v2.target.value),
+            "aria-activedescendant": N$12 ? S2(N$12.value) : void 0,
+            onChange: (v2) => w2(v2.target.value),
             onKeyDown: x2,
             className: "w-full min-w-0 flex-1 !border-0 !bg-transparent !p-0 text-sm !text-neutral-900 !shadow-none !ring-0 !outline-none placeholder:text-neutral-400 dark:!text-neutral-100 dark:placeholder:text-neutral-500"
           }
@@ -18208,9 +18409,9 @@ const Gi = (t2, r2) => {
           id: u2,
           "aria-labelledby": d2,
           className: "max-h-[240px] overflow-y-auto overscroll-contain p-1.5",
-          children: b2.length === 0 ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col items-center gap-2 px-4 py-6 text-center", children: [
+          children: f2.length === 0 ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col items-center gap-2 px-4 py-6 text-center", children: [
             /* @__PURE__ */ window.wp.element.jsx("div", { className: "flex size-9 items-center justify-center rounded-full bg-neutral-100 text-neutral-400 dark:bg-white/[.06] dark:text-neutral-500", children: /* @__PURE__ */ window.wp.element.jsx(SearchX$1, { className: "size-4", "aria-hidden": "true" }) }),
-            /* @__PURE__ */ window.wp.element.jsx("p", { className: "text-sm font-semibold text-neutral-700 dark:text-neutral-200", children: i2.noMatches(h4.trim()) }),
+            /* @__PURE__ */ window.wp.element.jsx("p", { className: "text-sm font-semibold text-neutral-700 dark:text-neutral-200", children: i2.noMatches(m3.trim()) }),
             /* @__PURE__ */ window.wp.element.jsx(
               "button",
               {
@@ -18220,14 +18421,14 @@ const Gi = (t2, r2) => {
                 children: i2.backToSupported
               }
             )
-          ] }) : b2.map((v2) => {
-            const P2 = v2.value === t2, K2 = N$12?.value === v2.value;
+          ] }) : f2.map((v2) => {
+            const P2 = v2.value === t2, G2 = N$12?.value === v2.value;
             return /* @__PURE__ */ window.wp.element.jsxs(
               "div",
               {
                 className: N(
                   "flex items-center gap-2 rounded-lg px-2.5 py-[7px]",
-                  l2 ? "opacity-40" : P2 ? "bg-brand-50 dark:bg-brand-500/10" : K2 ? "bg-neutral-100 ring-2 ring-brand-500/40 ring-inset dark:bg-neutral-700/60" : "hover:bg-neutral-50 dark:hover:bg-neutral-700/50"
+                  l2 ? "opacity-40" : P2 ? "bg-brand-50 dark:bg-brand-500/10" : G2 ? "bg-neutral-100 ring-2 ring-brand-500/40 ring-inset dark:bg-neutral-700/60" : "hover:bg-neutral-50 dark:hover:bg-neutral-700/50"
                 ),
                 onMouseDown: (V2) => V2.preventDefault(),
                 onClick: () => {
@@ -18238,7 +18439,7 @@ const Gi = (t2, r2) => {
                     "div",
                     {
                       role: "option",
-                      id: E2(v2.value),
+                      id: S2(v2.value),
                       "aria-selected": P2,
                       "aria-disabled": l2 || void 0,
                       className: N("flex min-w-0 flex-1 items-center gap-2", !l2 && "cursor-pointer"),
@@ -18257,7 +18458,7 @@ const Gi = (t2, r2) => {
                       ]
                     }
                   ),
-                  /* @__PURE__ */ window.wp.element.jsx(La, { code: v2.value })
+                  /* @__PURE__ */ window.wp.element.jsx(Ra, { code: v2.value })
                 ]
               },
               v2.value
@@ -18267,7 +18468,7 @@ const Gi = (t2, r2) => {
       )
     ] })
   ] });
-}, ts = {
+}, as = {
   globe: Globe$1,
   layers: Layers$1,
   "trending-up": TrendingUp$1,
@@ -18275,7 +18476,7 @@ const Gi = (t2, r2) => {
   info: Info$1,
   target: Target$1,
   "refresh-cw": RefreshCw$1
-}, Vs = ({
+}, Gs = ({
   title: t2,
   items: r2,
   footer: a3,
@@ -18299,14 +18500,14 @@ const Gi = (t2, r2) => {
           /* @__PURE__ */ window.wp.element.jsx("span", { className: "text-[10px] font-black tracking-widest text-neutral-500 uppercase dark:text-neutral-400", children: t2 })
         ] }),
         l2 ? /* @__PURE__ */ window.wp.element.jsxs("div", { className: "flex flex-col gap-2.5", "data-testid": "setup-rationale-skeleton", children: [
-          /* @__PURE__ */ window.wp.element.jsx(He, { className: "h-3.5 w-11/12 rounded-lg" }),
-          /* @__PURE__ */ window.wp.element.jsx(He, { className: "h-3.5 w-4/5 rounded-lg" }),
-          /* @__PURE__ */ window.wp.element.jsx(He, { className: "h-3.5 w-2/3 rounded-lg" })
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3.5 w-11/12 rounded-lg" }),
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3.5 w-4/5 rounded-lg" }),
+          /* @__PURE__ */ window.wp.element.jsx(ge, { className: "h-3.5 w-2/3 rounded-lg" })
         ] }) : /* @__PURE__ */ window.wp.element.jsx("ul", { className: "flex flex-col gap-2.5", children: o4.map((d2, u2) => {
-          const m3 = ts[d2.icon] ?? Info$1;
+          const h4 = as[d2.icon] ?? Info$1;
           return /* @__PURE__ */ window.wp.element.jsxs("li", { className: "flex items-start gap-2.5", children: [
             /* @__PURE__ */ window.wp.element.jsx(
-              m3,
+              h4,
               {
                 className: "mt-0.5 size-4 shrink-0 text-neutral-400 dark:text-neutral-500",
                 "aria-hidden": "true"
@@ -18320,16 +18521,16 @@ const Gi = (t2, r2) => {
     }
   );
 };
-const Ta = ({ withBackdrop: t2, children: r2, className: a3, ...l2 }) => /* @__PURE__ */ window.wp.element.jsxs(vo, { className: N("relative", a3), ...l2, children: [
+const za = ({ withBackdrop: t2, children: r2, className: a3, ...l2 }) => /* @__PURE__ */ window.wp.element.jsxs(vo, { className: N("relative", a3), ...l2, children: [
   t2 && /* @__PURE__ */ window.wp.element.jsx(xt$1, { className: "fixed inset-0 bg-neutral-900/20 dark:bg-black/40" }),
   r2
 ] });
-Ta.displayName = "Popover.Root";
-const Ra = window.wp.element.forwardRef(
+za.displayName = "Popover.Root";
+const _a = window.wp.element.forwardRef(
   ({ asChild: t2, children: r2, className: a3, ...l2 }, i2) => t2 ? /* @__PURE__ */ window.wp.element.jsx(Dt$1, { as: cr, ref: i2, className: a3, ...l2, children: r2 }) : /* @__PURE__ */ window.wp.element.jsx(Dt$1, { ref: i2, className: a3, ...l2, children: r2 })
 );
-Ra.displayName = "Popover.Trigger";
-const za = window.wp.element.forwardRef(
+_a.displayName = "Popover.Trigger";
+const Aa = window.wp.element.forwardRef(
   ({ className: t2, anchor: r2 = { to: "bottom start", gap: 8 }, ...a3 }, l2) => /* @__PURE__ */ window.wp.element.jsx(
     Lt$1,
     {
@@ -18353,17 +18554,17 @@ const za = window.wp.element.forwardRef(
     }
   )
 );
-za.displayName = "Popover.Content";
-const Ks = Object.assign(Ta, {
-  Trigger: Ra,
-  Content: za
-}), _a = ({ children: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx(lo, { as: "div", className: "relative", ...r2, children: t2 });
-_a.displayName = "DropdownMenu.Root";
-const Aa = window.wp.element.forwardRef(
+Aa.displayName = "Popover.Content";
+const Xs = Object.assign(za, {
+  Trigger: _a,
+  Content: Aa
+}), Ia = ({ children: t2, ...r2 }) => /* @__PURE__ */ window.wp.element.jsx(lo, { as: "div", className: "relative", ...r2, children: t2 });
+Ia.displayName = "DropdownMenu.Root";
+const Sa = window.wp.element.forwardRef(
   ({ asChild: t2, children: r2, className: a3, ...l2 }, i2) => t2 ? /* @__PURE__ */ window.wp.element.jsx(ft$1, { as: cr, ref: i2, className: a3, ...l2, children: r2 }) : /* @__PURE__ */ window.wp.element.jsx(ft$1, { ref: i2, className: a3, ...l2, children: r2 })
 );
-Aa.displayName = "DropdownMenu.Trigger";
-const Ia = window.wp.element.forwardRef(
+Sa.displayName = "DropdownMenu.Trigger";
+const Ea = window.wp.element.forwardRef(
   ({ className: t2, anchor: r2 = { to: "bottom end", gap: 8 }, ...a3 }, l2) => /* @__PURE__ */ window.wp.element.jsx(
     yt$3,
     {
@@ -18382,8 +18583,8 @@ const Ia = window.wp.element.forwardRef(
     }
   )
 );
-Ia.displayName = "DropdownMenu.Content";
-const Ea = ({
+Ea.displayName = "DropdownMenu.Content";
+const Da = ({
   children: t2,
   icon: r2,
   onSelect: a3,
@@ -18406,8 +18607,8 @@ const Ea = ({
     /* @__PURE__ */ window.wp.element.jsx("span", { className: "flex-1 text-left", children: t2 })
   ] }) });
 };
-Ea.displayName = "DropdownMenu.Item";
-const Sa = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
+Da.displayName = "DropdownMenu.Item";
+const Ma = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
   "div",
   {
     className: N(
@@ -18417,22 +18618,22 @@ const Sa = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.elemen
     children: t2
   }
 );
-Sa.displayName = "DropdownMenu.Label";
-const Da = ({ className: t2 }) => /* @__PURE__ */ window.wp.element.jsx(
+Ma.displayName = "DropdownMenu.Label";
+const Pa = ({ className: t2 }) => /* @__PURE__ */ window.wp.element.jsx(
   Mt$1,
   {
     className: N("my-1 h-px bg-neutral-200 dark:bg-neutral-800", t2)
   }
 );
-Da.displayName = "DropdownMenu.Separator";
-Object.assign(_a, {
-  Trigger: Aa,
-  Content: Ia,
-  Item: Ea,
-  Label: Sa,
-  Separator: Da
+Pa.displayName = "DropdownMenu.Separator";
+Object.assign(Ia, {
+  Trigger: Sa,
+  Content: Ea,
+  Item: Da,
+  Label: Ma,
+  Separator: Pa
 });
-const Ma = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
+const $a = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
   "header",
   {
     className: N(
@@ -18444,28 +18645,28 @@ const Ma = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.elemen
     children: t2
   }
 );
-Ma.displayName = "TopAppBar.Root";
-const Pa = ({
-  children: t2,
-  className: r2
-}) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("flex items-center gap-3", r2), children: t2 });
-Pa.displayName = "TopAppBar.Start";
-const $a = ({
-  children: t2,
-  className: r2
-}) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("flex min-w-0 flex-1 items-center", r2), children: t2 });
-$a.displayName = "TopAppBar.Context";
+$a.displayName = "TopAppBar.Root";
 const Ba = ({
   children: t2,
   className: r2
+}) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("flex items-center gap-3", r2), children: t2 });
+Ba.displayName = "TopAppBar.Start";
+const Fa = ({
+  children: t2,
+  className: r2
+}) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("flex min-w-0 flex-1 items-center", r2), children: t2 });
+Fa.displayName = "TopAppBar.Context";
+const ja = ({
+  children: t2,
+  className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("ml-auto flex items-center gap-1 sm:gap-2", r2), children: t2 });
-Ba.displayName = "TopAppBar.End";
-Object.assign(Ma, {
-  Start: Pa,
-  Context: $a,
-  End: Ba
+ja.displayName = "TopAppBar.End";
+Object.assign($a, {
+  Start: Ba,
+  Context: Fa,
+  End: ja
 });
-const Fa = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
+const Oa = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.element.jsx(
   "header",
   {
     className: N(
@@ -18475,13 +18676,13 @@ const Fa = ({ children: t2, className: r2 }) => /* @__PURE__ */ window.wp.elemen
     children: t2
   }
 );
-Fa.displayName = "PageHeader.Root";
-const ja = ({
+Oa.displayName = "PageHeader.Root";
+const Ha = ({
   children: t2,
   className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("min-w-0 space-y-2", r2), children: t2 });
-ja.displayName = "PageHeader.Group";
-const Oa = ({
+Ha.displayName = "PageHeader.Group";
+const Va = ({
   children: t2,
   className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx(
@@ -18495,8 +18696,8 @@ const Oa = ({
     children: t2
   }
 );
-Oa.displayName = "PageHeader.Kicker";
-const Ha = ({
+Va.displayName = "PageHeader.Kicker";
+const Ua = ({
   children: t2,
   className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx(
@@ -18509,8 +18710,8 @@ const Ha = ({
     children: t2
   }
 );
-Ha.displayName = "PageHeader.Title";
-const Va = ({
+Ua.displayName = "PageHeader.Title";
+const Ka = ({
   children: t2,
   className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx(
@@ -18523,20 +18724,20 @@ const Va = ({
     children: t2
   }
 );
-Va.displayName = "PageHeader.Description";
-const Ua = ({
+Ka.displayName = "PageHeader.Description";
+const Za = ({
   children: t2,
   className: r2
 }) => /* @__PURE__ */ window.wp.element.jsx("div", { className: N("flex flex-wrap items-center gap-3", r2), children: t2 });
-Ua.displayName = "PageHeader.Actions";
-Object.assign(Fa, {
-  Group: ja,
-  Kicker: Oa,
-  Title: Ha,
-  Description: Va,
-  Actions: Ua
+Za.displayName = "PageHeader.Actions";
+Object.assign(Oa, {
+  Group: Ha,
+  Kicker: Va,
+  Title: Ua,
+  Description: Ka,
+  Actions: Za
 });
-const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
+const Ga = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
   const l2 = r2 === "mono", i2 = { layer1: 0.55, layer2: 0.8, layer3: 1 }, s2 = r2 === "white" ? { layer1: "#6366f1", layer2: "#a5b4fc", layer3: "#e0e7ff" } : { layer1: "#2a2574", layer2: "#6366f1", layer3: "#a5b4fc" }, o4 = a3 && !l2, d2 = r2 === "white" ? "logo-w" : "logo-d";
   return /* @__PURE__ */ window.wp.element.jsxs(
     "svg",
@@ -18615,8 +18816,8 @@ const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
       ]
     }
   );
-}, as = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => /* @__PURE__ */ window.wp.element.jsxs("div", { className: N("flex w-fit shrink-0 items-center gap-3", t2), children: [
-  /* @__PURE__ */ window.wp.element.jsx(Za, { className: "h-9 w-9", variant: r2, gradient: a3 }),
+}, ls = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => /* @__PURE__ */ window.wp.element.jsxs("div", { className: N("flex w-fit shrink-0 items-center gap-3", t2), children: [
+  /* @__PURE__ */ window.wp.element.jsx(Ga, { className: "h-9 w-9", variant: r2, gradient: a3 }),
   /* @__PURE__ */ window.wp.element.jsx(
     "span",
     {
@@ -18629,7 +18830,7 @@ const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
       children: "Structura"
     }
   )
-] }), Xs = ({ className: t2, view: r2 = "full", variant: a3 = "dark" }) => r2 === "icon" ? /* @__PURE__ */ window.wp.element.jsx(Za, { className: t2, variant: a3 }) : /* @__PURE__ */ window.wp.element.jsx(as, { className: t2, variant: a3 }), ns = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsx(
+] }), ed = ({ className: t2, view: r2 = "full", variant: a3 = "dark" }) => r2 === "icon" ? /* @__PURE__ */ window.wp.element.jsx(Ga, { className: t2, variant: a3 }) : /* @__PURE__ */ window.wp.element.jsx(ls, { className: t2, variant: a3 }), is = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsx(
   "svg",
   {
     xmlns: "http://www.w3.org/2000/svg",
@@ -18647,7 +18848,7 @@ const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
       }
     )
   }
-), ls = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsxs(
+), ss = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsxs(
   "svg",
   {
     xmlns: "http://www.w3.org/2000/svg",
@@ -18724,7 +18925,7 @@ const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
       ] })
     ]
   }
-), is = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsxs(
+), ds = ({ size: t2 = 16, className: r2, ...a3 }) => /* @__PURE__ */ window.wp.element.jsxs(
   "svg",
   {
     xmlns: "http://www.w3.org/2000/svg",
@@ -18746,16 +18947,16 @@ const Za = ({ className: t2, variant: r2 = "dark", gradient: a3 = true }) => {
     ]
   }
 );
-function Js(t2) {
+function ad(t2) {
   switch ((t2 ?? "").toLowerCase()) {
     case "gemini":
     case "google":
-      return ls;
+      return ss;
     case "openai":
-      return ns;
+      return is;
     case "anthropic":
     case "claude":
-      return is;
+      return ds;
     default:
       return null;
   }
@@ -18835,7 +19036,7 @@ const createLucideIcon = (iconName, iconNode) => {
   Component.displayName = toPascalCase(iconName);
   return Component;
 };
-const __iconNode$2b = [
+const __iconNode$28 = [
   [
     "path",
     {
@@ -18844,33 +19045,40 @@ const __iconNode$2b = [
     }
   ]
 ];
-const Activity = createLucideIcon("activity", __iconNode$2b);
-const __iconNode$2a = [
+const Activity = createLucideIcon("activity", __iconNode$28);
+const __iconNode$27 = [
   ["path", { d: "M12 5v14", key: "s699le" }],
   ["path", { d: "m19 12-7 7-7-7", key: "1idqje" }]
 ];
-const ArrowDown = createLucideIcon("arrow-down", __iconNode$2a);
-const __iconNode$29 = [
+const ArrowDown = createLucideIcon("arrow-down", __iconNode$27);
+const __iconNode$26 = [
+  ["path", { d: "M8 3 4 7l4 4", key: "9rb6wj" }],
+  ["path", { d: "M4 7h16", key: "6tx8e3" }],
+  ["path", { d: "m16 21 4-4-4-4", key: "siv7j2" }],
+  ["path", { d: "M20 17H4", key: "h6l3hr" }]
+];
+const ArrowLeftRight = createLucideIcon("arrow-left-right", __iconNode$26);
+const __iconNode$25 = [
   ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
   ["path", { d: "M19 12H5", key: "x3x0zl" }]
 ];
-const ArrowLeft = createLucideIcon("arrow-left", __iconNode$29);
-const __iconNode$28 = [
+const ArrowLeft = createLucideIcon("arrow-left", __iconNode$25);
+const __iconNode$24 = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
 ];
-const ArrowRight = createLucideIcon("arrow-right", __iconNode$28);
-const __iconNode$27 = [
+const ArrowRight = createLucideIcon("arrow-right", __iconNode$24);
+const __iconNode$23 = [
   ["path", { d: "M7 7h10v10", key: "1tivn9" }],
   ["path", { d: "M7 17 17 7", key: "1vkiza" }]
 ];
-const ArrowUpRight = createLucideIcon("arrow-up-right", __iconNode$27);
-const __iconNode$26 = [
+const ArrowUpRight = createLucideIcon("arrow-up-right", __iconNode$23);
+const __iconNode$22 = [
   ["path", { d: "m5 12 7-7 7 7", key: "hav0vg" }],
   ["path", { d: "M12 19V5", key: "x0mq9r" }]
 ];
-const ArrowUp = createLucideIcon("arrow-up", __iconNode$26);
-const __iconNode$25 = [
+const ArrowUp = createLucideIcon("arrow-up", __iconNode$22);
+const __iconNode$21 = [
   [
     "path",
     {
@@ -18880,8 +19088,8 @@ const __iconNode$25 = [
   ],
   ["circle", { cx: "12", cy: "8", r: "6", key: "1vp47v" }]
 ];
-const Award = createLucideIcon("award", __iconNode$25);
-const __iconNode$24 = [
+const Award = createLucideIcon("award", __iconNode$21);
+const __iconNode$20 = [
   [
     "path",
     {
@@ -18891,8 +19099,8 @@ const __iconNode$24 = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const BadgeCheck = createLucideIcon("badge-check", __iconNode$24);
-const __iconNode$23 = [
+const BadgeCheck = createLucideIcon("badge-check", __iconNode$20);
+const __iconNode$1$ = [
   ["path", { d: "M10.268 21a2 2 0 0 0 3.464 0", key: "vwvbt9" }],
   ["path", { d: "M22 8c0-2.3-.8-4.3-2-6", key: "5bb3ad" }],
   [
@@ -18904,8 +19112,8 @@ const __iconNode$23 = [
   ],
   ["path", { d: "M4 2C2.8 3.7 2 5.7 2 8", key: "tap9e0" }]
 ];
-const BellRing = createLucideIcon("bell-ring", __iconNode$23);
-const __iconNode$22 = [
+const BellRing = createLucideIcon("bell-ring", __iconNode$1$);
+const __iconNode$1_ = [
   ["path", { d: "M10.268 21a2 2 0 0 0 3.464 0", key: "vwvbt9" }],
   [
     "path",
@@ -18915,8 +19123,8 @@ const __iconNode$22 = [
     }
   ]
 ];
-const Bell = createLucideIcon("bell", __iconNode$22);
-const __iconNode$21 = [
+const Bell = createLucideIcon("bell", __iconNode$1_);
+const __iconNode$1Z = [
   ["path", { d: "M12 21V7", key: "gj6g52" }],
   ["path", { d: "m16 12 2 2 4-4", key: "mdajum" }],
   [
@@ -18927,8 +19135,8 @@ const __iconNode$21 = [
     }
   ]
 ];
-const BookOpenCheck = createLucideIcon("book-open-check", __iconNode$21);
-const __iconNode$20 = [
+const BookOpenCheck = createLucideIcon("book-open-check", __iconNode$1Z);
+const __iconNode$1Y = [
   ["path", { d: "M12 7v14", key: "1akyts" }],
   [
     "path",
@@ -18938,8 +19146,8 @@ const __iconNode$20 = [
     }
   ]
 ];
-const BookOpen = createLucideIcon("book-open", __iconNode$20);
-const __iconNode$1$ = [
+const BookOpen = createLucideIcon("book-open", __iconNode$1Y);
+const __iconNode$1X = [
   ["path", { d: "M12 8V4H8", key: "hb8ula" }],
   ["rect", { width: "16", height: "12", x: "4", y: "8", rx: "2", key: "enze0r" }],
   ["path", { d: "M2 14h2", key: "vft8re" }],
@@ -18947,8 +19155,8 @@ const __iconNode$1$ = [
   ["path", { d: "M15 13v2", key: "1xurst" }],
   ["path", { d: "M9 13v2", key: "rq6x2g" }]
 ];
-const Bot = createLucideIcon("bot", __iconNode$1$);
-const __iconNode$1_ = [
+const Bot = createLucideIcon("bot", __iconNode$1X);
+const __iconNode$1W = [
   ["path", { d: "M10 12h4", key: "a56b0p" }],
   ["path", { d: "M10 8h4", key: "1sr2af" }],
   ["path", { d: "M14 21v-3a2 2 0 0 0-4 0v3", key: "1rgiei" }],
@@ -18961,8 +19169,8 @@ const __iconNode$1_ = [
   ],
   ["path", { d: "M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16", key: "16ra0t" }]
 ];
-const Building2 = createLucideIcon("building-2", __iconNode$1_);
-const __iconNode$1Z = [
+const Building2 = createLucideIcon("building-2", __iconNode$1W);
+const __iconNode$1V = [
   ["path", { d: "M16 14v2.2l1.6 1", key: "fo4ql5" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5", key: "1osxxc" }],
@@ -18970,15 +19178,15 @@ const __iconNode$1Z = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["circle", { cx: "16", cy: "16", r: "6", key: "qoo3c4" }]
 ];
-const CalendarClock = createLucideIcon("calendar-clock", __iconNode$1Z);
-const __iconNode$1Y = [
+const CalendarClock = createLucideIcon("calendar-clock", __iconNode$1V);
+const __iconNode$1U = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M3 10h18", key: "8toen8" }]
 ];
-const Calendar = createLucideIcon("calendar", __iconNode$1Y);
-const __iconNode$1X = [
+const Calendar = createLucideIcon("calendar", __iconNode$1U);
+const __iconNode$1T = [
   [
     "path",
     {
@@ -18988,44 +19196,44 @@ const __iconNode$1X = [
   ],
   ["circle", { cx: "12", cy: "13", r: "3", key: "1vg3eu" }]
 ];
-const Camera = createLucideIcon("camera", __iconNode$1X);
-const __iconNode$1W = [
+const Camera = createLucideIcon("camera", __iconNode$1T);
+const __iconNode$1S = [
   ["rect", { width: "18", height: "14", x: "3", y: "5", rx: "2", ry: "2", key: "12ruh7" }],
   ["path", { d: "M7 15h4M15 15h2M7 11h2M13 11h4", key: "1ueiar" }]
 ];
-const Captions = createLucideIcon("captions", __iconNode$1W);
-const __iconNode$1V = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check = createLucideIcon("check", __iconNode$1V);
-const __iconNode$1U = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown = createLucideIcon("chevron-down", __iconNode$1U);
-const __iconNode$1T = [["path", { d: "m15 18-6-6 6-6", key: "1wnfg3" }]];
-const ChevronLeft = createLucideIcon("chevron-left", __iconNode$1T);
-const __iconNode$1S = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
-const ChevronRight = createLucideIcon("chevron-right", __iconNode$1S);
-const __iconNode$1R = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp = createLucideIcon("chevron-up", __iconNode$1R);
-const __iconNode$1Q = [
+const Captions = createLucideIcon("captions", __iconNode$1S);
+const __iconNode$1R = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check = createLucideIcon("check", __iconNode$1R);
+const __iconNode$1Q = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown = createLucideIcon("chevron-down", __iconNode$1Q);
+const __iconNode$1P = [["path", { d: "m15 18-6-6 6-6", key: "1wnfg3" }]];
+const ChevronLeft = createLucideIcon("chevron-left", __iconNode$1P);
+const __iconNode$1O = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
+const ChevronRight = createLucideIcon("chevron-right", __iconNode$1O);
+const __iconNode$1N = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp = createLucideIcon("chevron-up", __iconNode$1N);
+const __iconNode$1M = [
   ["path", { d: "m6 17 5-5-5-5", key: "xnjwq" }],
   ["path", { d: "m13 17 5-5-5-5", key: "17xmmf" }]
 ];
-const ChevronsRight = createLucideIcon("chevrons-right", __iconNode$1Q);
-const __iconNode$1P = [
+const ChevronsRight = createLucideIcon("chevrons-right", __iconNode$1M);
+const __iconNode$1L = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert = createLucideIcon("circle-alert", __iconNode$1P);
-const __iconNode$1O = [
+const CircleAlert = createLucideIcon("circle-alert", __iconNode$1L);
+const __iconNode$1K = [
   ["path", { d: "M21.801 10A10 10 0 1 1 17 3.335", key: "yps3ct" }],
   ["path", { d: "m9 11 3 3L22 4", key: "1pflzl" }]
 ];
-const CircleCheckBig = createLucideIcon("circle-check-big", __iconNode$1O);
-const __iconNode$1N = [
+const CircleCheckBig = createLucideIcon("circle-check-big", __iconNode$1K);
+const __iconNode$1J = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$1N);
-const __iconNode$1M = [
+const CircleCheck = createLucideIcon("circle-check", __iconNode$1J);
+const __iconNode$1I = [
   ["path", { d: "M10.1 2.182a10 10 0 0 1 3.8 0", key: "5ilxe3" }],
   ["path", { d: "M13.9 21.818a10 10 0 0 1-3.8 0", key: "11zvb9" }],
   ["path", { d: "M17.609 3.721a10 10 0 0 1 2.69 2.7", key: "1iw5b2" }],
@@ -19035,26 +19243,26 @@ const __iconNode$1M = [
   ["path", { d: "M3.721 6.391a10 10 0 0 1 2.7-2.69", key: "1mcia2" }],
   ["path", { d: "M6.391 20.279a10 10 0 0 1-2.69-2.7", key: "1fvljs" }]
 ];
-const CircleDashed = createLucideIcon("circle-dashed", __iconNode$1M);
-const __iconNode$1L = [
+const CircleDashed = createLucideIcon("circle-dashed", __iconNode$1I);
+const __iconNode$1H = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3", key: "1u773s" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$1L);
-const __iconNode$1K = [
+const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$1H);
+const __iconNode$1G = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["circle", { cx: "12", cy: "10", r: "3", key: "ilqhr7" }],
   ["path", { d: "M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662", key: "154egf" }]
 ];
-const CircleUser = createLucideIcon("circle-user", __iconNode$1K);
-const __iconNode$1J = [
+const CircleUser = createLucideIcon("circle-user", __iconNode$1G);
+const __iconNode$1F = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m15 9-6 6", key: "1uzhvr" }],
   ["path", { d: "m9 9 6 6", key: "z0biqf" }]
 ];
-const CircleX = createLucideIcon("circle-x", __iconNode$1J);
-const __iconNode$1I = [
+const CircleX = createLucideIcon("circle-x", __iconNode$1F);
+const __iconNode$1E = [
   ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
   [
     "path",
@@ -19068,13 +19276,13 @@ const __iconNode$1I = [
   ["path", { d: "M8 11h.01", key: "1dfujw" }],
   ["path", { d: "M8 16h.01", key: "18s6g9" }]
 ];
-const ClipboardList = createLucideIcon("clipboard-list", __iconNode$1I);
-const __iconNode$1H = [
+const ClipboardList = createLucideIcon("clipboard-list", __iconNode$1E);
+const __iconNode$1D = [
   ["path", { d: "M12 6v6l4 2", key: "mmk7yg" }],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Clock = createLucideIcon("clock", __iconNode$1H);
-const __iconNode$1G = [
+const Clock = createLucideIcon("clock", __iconNode$1D);
+const __iconNode$1C = [
   ["path", { d: "m2 2 20 20", key: "1ooewy" }],
   ["path", { d: "M5.782 5.782A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.307-.193", key: "yfwify" }],
   [
@@ -19082,8 +19290,8 @@ const __iconNode$1G = [
     { d: "M21.532 16.5A4.5 4.5 0 0 0 17.5 10h-1.79A7.008 7.008 0 0 0 10 5.07", key: "jlfiyv" }
   ]
 ];
-const CloudOff = createLucideIcon("cloud-off", __iconNode$1G);
-const __iconNode$1F = [
+const CloudOff = createLucideIcon("cloud-off", __iconNode$1C);
+const __iconNode$1B = [
   [
     "path",
     {
@@ -19093,13 +19301,13 @@ const __iconNode$1F = [
   ],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Compass = createLucideIcon("compass", __iconNode$1F);
-const __iconNode$1E = [
+const Compass = createLucideIcon("compass", __iconNode$1B);
+const __iconNode$1A = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy = createLucideIcon("copy", __iconNode$1E);
-const __iconNode$1D = [
+const Copy = createLucideIcon("copy", __iconNode$1A);
+const __iconNode$1z = [
   ["path", { d: "M12 20v2", key: "1lh1kg" }],
   ["path", { d: "M12 2v2", key: "tus03m" }],
   ["path", { d: "M17 20v2", key: "1rnc9c" }],
@@ -19115,13 +19323,13 @@ const __iconNode$1D = [
   ["rect", { x: "4", y: "4", width: "16", height: "16", rx: "2", key: "1vbyd7" }],
   ["rect", { x: "8", y: "8", width: "8", height: "8", rx: "1", key: "z9xiuo" }]
 ];
-const Cpu = createLucideIcon("cpu", __iconNode$1D);
-const __iconNode$1C = [
+const Cpu = createLucideIcon("cpu", __iconNode$1z);
+const __iconNode$1y = [
   ["rect", { width: "20", height: "14", x: "2", y: "5", rx: "2", key: "ynyp8z" }],
   ["line", { x1: "2", x2: "22", y1: "10", y2: "10", key: "1b3vmo" }]
 ];
-const CreditCard = createLucideIcon("credit-card", __iconNode$1C);
-const __iconNode$1B = [
+const CreditCard = createLucideIcon("credit-card", __iconNode$1y);
+const __iconNode$1x = [
   [
     "path",
     {
@@ -19131,14 +19339,14 @@ const __iconNode$1B = [
   ],
   ["path", { d: "M5 21h14", key: "11awu3" }]
 ];
-const Crown = createLucideIcon("crown", __iconNode$1B);
-const __iconNode$1A = [
+const Crown = createLucideIcon("crown", __iconNode$1x);
+const __iconNode$1w = [
   ["path", { d: "M12 15V3", key: "m9g1x1" }],
   ["path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4", key: "ih7n3h" }],
   ["path", { d: "m7 10 5 5 5-5", key: "brsn70" }]
 ];
-const Download = createLucideIcon("download", __iconNode$1A);
-const __iconNode$1z = [
+const Download = createLucideIcon("download", __iconNode$1w);
+const __iconNode$1v = [
   ["path", { d: "M21.54 15H17a2 2 0 0 0-2 2v4.54", key: "1djwo0" }],
   [
     "path",
@@ -19150,14 +19358,14 @@ const __iconNode$1z = [
   ["path", { d: "M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05", key: "14pb5j" }],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Earth = createLucideIcon("earth", __iconNode$1z);
-const __iconNode$1y = [
+const Earth = createLucideIcon("earth", __iconNode$1v);
+const __iconNode$1u = [
   ["path", { d: "M15 3h6v6", key: "1q9fwt" }],
   ["path", { d: "M10 14 21 3", key: "gplh6r" }],
   ["path", { d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6", key: "a6xqqp" }]
 ];
-const ExternalLink = createLucideIcon("external-link", __iconNode$1y);
-const __iconNode$1x = [
+const ExternalLink = createLucideIcon("external-link", __iconNode$1u);
+const __iconNode$1t = [
   [
     "path",
     {
@@ -19175,8 +19383,8 @@ const __iconNode$1x = [
   ],
   ["path", { d: "m2 2 20 20", key: "1ooewy" }]
 ];
-const EyeOff = createLucideIcon("eye-off", __iconNode$1x);
-const __iconNode$1w = [
+const EyeOff = createLucideIcon("eye-off", __iconNode$1t);
+const __iconNode$1s = [
   [
     "path",
     {
@@ -19186,21 +19394,8 @@ const __iconNode$1w = [
   ],
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
 ];
-const Eye = createLucideIcon("eye", __iconNode$1w);
-const __iconNode$1v = [
-  [
-    "path",
-    {
-      d: "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z",
-      key: "1oefj6"
-    }
-  ],
-  ["path", { d: "M14 2v5a1 1 0 0 0 1 1h5", key: "wfsgrz" }],
-  ["path", { d: "M10 12.5 8 15l2 2.5", key: "1tg20x" }],
-  ["path", { d: "m14 12.5 2 2.5-2 2.5", key: "yinavb" }]
-];
-const FileCode = createLucideIcon("file-code", __iconNode$1v);
-const __iconNode$1u = [
+const Eye = createLucideIcon("eye", __iconNode$1s);
+const __iconNode$1r = [
   [
     "path",
     {
@@ -19217,8 +19412,8 @@ const __iconNode$1u = [
   ],
   ["path", { d: "M8 18h1", key: "13wk12" }]
 ];
-const FilePenLine = createLucideIcon("file-pen-line", __iconNode$1u);
-const __iconNode$1t = [
+const FilePenLine = createLucideIcon("file-pen-line", __iconNode$1r);
+const __iconNode$1q = [
   [
     "path",
     {
@@ -19235,8 +19430,8 @@ const __iconNode$1t = [
     }
   ]
 ];
-const FilePen = createLucideIcon("file-pen", __iconNode$1t);
-const __iconNode$1s = [
+const FilePen = createLucideIcon("file-pen", __iconNode$1q);
+const __iconNode$1p = [
   ["path", { d: "M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1", key: "likhh7" }],
   ["path", { d: "M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1", key: "17ky3x" }],
   [
@@ -19247,8 +19442,8 @@ const __iconNode$1s = [
     }
   ]
 ];
-const FileStack = createLucideIcon("file-stack", __iconNode$1s);
-const __iconNode$1r = [
+const FileStack = createLucideIcon("file-stack", __iconNode$1p);
+const __iconNode$1o = [
   [
     "path",
     {
@@ -19261,8 +19456,8 @@ const __iconNode$1r = [
   ["path", { d: "M16 13H8", key: "t4e002" }],
   ["path", { d: "M16 17H8", key: "z1uh3a" }]
 ];
-const FileText = createLucideIcon("file-text", __iconNode$1r);
-const __iconNode$1q = [
+const FileText = createLucideIcon("file-text", __iconNode$1o);
+const __iconNode$1n = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
   ["path", { d: "M7 3v18", key: "bbkbws" }],
   ["path", { d: "M3 7.5h4", key: "zfgn84" }],
@@ -19272,8 +19467,8 @@ const __iconNode$1q = [
   ["path", { d: "M17 7.5h4", key: "myr1c1" }],
   ["path", { d: "M17 16.5h4", key: "go4c1d" }]
 ];
-const Film = createLucideIcon("film", __iconNode$1q);
-const __iconNode$1p = [
+const Film = createLucideIcon("film", __iconNode$1n);
+const __iconNode$1m = [
   [
     "path",
     {
@@ -19282,19 +19477,19 @@ const __iconNode$1p = [
     }
   ]
 ];
-const FolderOpen = createLucideIcon("folder-open", __iconNode$1p);
-const __iconNode$1o = [
+const FolderOpen = createLucideIcon("folder-open", __iconNode$1m);
+const __iconNode$1l = [
   ["path", { d: "m12 14 4-4", key: "9kzdfg" }],
   ["path", { d: "M3.34 19a10 10 0 1 1 17.32 0", key: "19p75a" }]
 ];
-const Gauge = createLucideIcon("gauge", __iconNode$1o);
-const __iconNode$1n = [
+const Gauge = createLucideIcon("gauge", __iconNode$1l);
+const __iconNode$1k = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", key: "13o1zl" }],
   ["path", { d: "M2 12h20", key: "9i4pu4" }]
 ];
-const Globe = createLucideIcon("globe", __iconNode$1n);
-const __iconNode$1m = [
+const Globe = createLucideIcon("globe", __iconNode$1k);
+const __iconNode$1j = [
   [
     "path",
     {
@@ -19305,14 +19500,14 @@ const __iconNode$1m = [
   ["path", { d: "M22 10v6", key: "1lu8f3" }],
   ["path", { d: "M6 12.5V16a6 3 0 0 0 12 0v-3.5", key: "1r8lef" }]
 ];
-const GraduationCap = createLucideIcon("graduation-cap", __iconNode$1m);
-const __iconNode$1l = [
+const GraduationCap = createLucideIcon("graduation-cap", __iconNode$1j);
+const __iconNode$1i = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }],
   ["path", { d: "M12 7v5l4 2", key: "1fdv2h" }]
 ];
-const History = createLucideIcon("history", __iconNode$1l);
-const __iconNode$1k = [
+const History = createLucideIcon("history", __iconNode$1i);
+const __iconNode$1h = [
   ["path", { d: "M5 22h14", key: "ehvnwv" }],
   ["path", { d: "M5 2h14", key: "pdyrp9" }],
   [
@@ -19327,22 +19522,22 @@ const __iconNode$1k = [
     { d: "M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2", key: "1vvvr6" }
   ]
 ];
-const Hourglass = createLucideIcon("hourglass", __iconNode$1k);
-const __iconNode$1j = [
+const Hourglass = createLucideIcon("hourglass", __iconNode$1h);
+const __iconNode$1g = [
   ["path", { d: "M16 5h6", key: "1vod17" }],
   ["path", { d: "M19 2v6", key: "4bpg5p" }],
   ["path", { d: "M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5", key: "1ue2ih" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }]
 ];
-const ImagePlus = createLucideIcon("image-plus", __iconNode$1j);
-const __iconNode$1i = [
+const ImagePlus = createLucideIcon("image-plus", __iconNode$1g);
+const __iconNode$1f = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", ry: "2", key: "1m3agn" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }]
 ];
-const Image = createLucideIcon("image", __iconNode$1i);
-const __iconNode$1h = [
+const Image = createLucideIcon("image", __iconNode$1f);
+const __iconNode$1e = [
   ["polyline", { points: "22 12 16 12 14 15 10 15 8 12 2 12", key: "o97t9d" }],
   [
     "path",
@@ -19352,18 +19547,18 @@ const __iconNode$1h = [
     }
   ]
 ];
-const Inbox = createLucideIcon("inbox", __iconNode$1h);
-const __iconNode$1g = [
+const Inbox = createLucideIcon("inbox", __iconNode$1e);
+const __iconNode$1d = [
   ["path", { d: "M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8", key: "18ogeb" }]
 ];
-const Infinity$1 = createLucideIcon("infinity", __iconNode$1g);
-const __iconNode$1f = [
+const Infinity$1 = createLucideIcon("infinity", __iconNode$1d);
+const __iconNode$1c = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 16v-4", key: "1dtifu" }],
   ["path", { d: "M12 8h.01", key: "e9boi3" }]
 ];
-const Info = createLucideIcon("info", __iconNode$1f);
-const __iconNode$1e = [
+const Info = createLucideIcon("info", __iconNode$1c);
+const __iconNode$1b = [
   [
     "path",
     {
@@ -19373,14 +19568,14 @@ const __iconNode$1e = [
   ],
   ["circle", { cx: "16.5", cy: "7.5", r: ".5", fill: "currentColor", key: "w0ekpg" }]
 ];
-const KeyRound = createLucideIcon("key-round", __iconNode$1e);
-const __iconNode$1d = [
+const KeyRound = createLucideIcon("key-round", __iconNode$1b);
+const __iconNode$1a = [
   ["path", { d: "m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4", key: "g0fldk" }],
   ["path", { d: "m21 2-9.6 9.6", key: "1j0ho8" }],
   ["circle", { cx: "7.5", cy: "15.5", r: "5.5", key: "yqb3hr" }]
 ];
-const Key = createLucideIcon("key", __iconNode$1d);
-const __iconNode$1c = [
+const Key = createLucideIcon("key", __iconNode$1a);
+const __iconNode$19 = [
   ["path", { d: "m5 8 6 6", key: "1wu5hv" }],
   ["path", { d: "m4 14 6-6 2-3", key: "1k1g8d" }],
   ["path", { d: "M2 5h12", key: "or177f" }],
@@ -19388,8 +19583,8 @@ const __iconNode$1c = [
   ["path", { d: "m22 22-5-10-5 10", key: "don7ne" }],
   ["path", { d: "M14 18h6", key: "1m8k6r" }]
 ];
-const Languages = createLucideIcon("languages", __iconNode$1c);
-const __iconNode$1b = [
+const Languages = createLucideIcon("languages", __iconNode$19);
+const __iconNode$18 = [
   [
     "path",
     {
@@ -19412,60 +19607,53 @@ const __iconNode$1b = [
     }
   ]
 ];
-const Layers = createLucideIcon("layers", __iconNode$1b);
-const __iconNode$1a = [
+const Layers = createLucideIcon("layers", __iconNode$18);
+const __iconNode$17 = [
   ["rect", { width: "7", height: "9", x: "3", y: "3", rx: "1", key: "10lvy0" }],
   ["rect", { width: "7", height: "5", x: "14", y: "3", rx: "1", key: "16une8" }],
   ["rect", { width: "7", height: "9", x: "14", y: "12", rx: "1", key: "1hutg5" }],
   ["rect", { width: "7", height: "5", x: "3", y: "16", rx: "1", key: "ldoo1y" }]
 ];
-const LayoutDashboard = createLucideIcon("layout-dashboard", __iconNode$1a);
-const __iconNode$19 = [
+const LayoutDashboard = createLucideIcon("layout-dashboard", __iconNode$17);
+const __iconNode$16 = [
   ["path", { d: "m16 6 4 14", key: "ji33uf" }],
   ["path", { d: "M12 6v14", key: "1n7gus" }],
   ["path", { d: "M8 8v12", key: "1gg7y9" }],
   ["path", { d: "M4 4v16", key: "6qkkli" }]
 ];
-const Library = createLucideIcon("library", __iconNode$19);
-const __iconNode$18 = [
+const Library = createLucideIcon("library", __iconNode$16);
+const __iconNode$15 = [
   ["path", { d: "M9 17H7A5 5 0 0 1 7 7h2", key: "8i5ue5" }],
   ["path", { d: "M15 7h2a5 5 0 1 1 0 10h-2", key: "1b9ql8" }],
   ["line", { x1: "8", x2: "16", y1: "12", y2: "12", key: "1jonct" }]
 ];
-const Link2 = createLucideIcon("link-2", __iconNode$18);
-const __iconNode$17 = [
+const Link2 = createLucideIcon("link-2", __iconNode$15);
+const __iconNode$14 = [
   ["path", { d: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71", key: "1cjeqo" }],
   ["path", { d: "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71", key: "19qd67" }]
 ];
-const Link = createLucideIcon("link", __iconNode$17);
-const __iconNode$16 = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
-const LoaderCircle = createLucideIcon("loader-circle", __iconNode$16);
-const __iconNode$15 = [
+const Link = createLucideIcon("link", __iconNode$14);
+const __iconNode$13 = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
+const LoaderCircle = createLucideIcon("loader-circle", __iconNode$13);
+const __iconNode$12 = [
   ["rect", { width: "18", height: "11", x: "3", y: "11", rx: "2", ry: "2", key: "1w4ew1" }],
   ["path", { d: "M7 11V7a5 5 0 0 1 10 0v4", key: "fwvmzm" }]
 ];
-const Lock = createLucideIcon("lock", __iconNode$15);
-const __iconNode$14 = [
+const Lock = createLucideIcon("lock", __iconNode$12);
+const __iconNode$11 = [
   ["path", { d: "M15 3h6v6", key: "1q9fwt" }],
   ["path", { d: "m21 3-7 7", key: "1l2asr" }],
   ["path", { d: "m3 21 7-7", key: "tjx5ai" }],
   ["path", { d: "M9 21H3v-6", key: "wtvkvv" }]
 ];
-const Maximize2 = createLucideIcon("maximize-2", __iconNode$14);
-const __iconNode$13 = [
-  ["path", { d: "M8 3H5a2 2 0 0 0-2 2v3", key: "1dcmit" }],
-  ["path", { d: "M21 8V5a2 2 0 0 0-2-2h-3", key: "1e4gt3" }],
-  ["path", { d: "M3 16v3a2 2 0 0 0 2 2h3", key: "wsl5sc" }],
-  ["path", { d: "M16 21h3a2 2 0 0 0 2-2v-3", key: "18trek" }]
-];
-const Maximize = createLucideIcon("maximize", __iconNode$13);
-const __iconNode$12 = [
+const Maximize2 = createLucideIcon("maximize-2", __iconNode$11);
+const __iconNode$10 = [
   ["path", { d: "M4 5h16", key: "1tepv9" }],
   ["path", { d: "M4 12h16", key: "1lakjw" }],
   ["path", { d: "M4 19h16", key: "1djgab" }]
 ];
-const Menu = createLucideIcon("menu", __iconNode$12);
-const __iconNode$11 = [
+const Menu = createLucideIcon("menu", __iconNode$10);
+const __iconNode$$ = [
   [
     "path",
     {
@@ -19474,15 +19662,15 @@ const __iconNode$11 = [
     }
   ]
 ];
-const MessageSquare = createLucideIcon("message-square", __iconNode$11);
-const __iconNode$10 = [["path", { d: "M5 12h14", key: "1ays0h" }]];
-const Minus = createLucideIcon("minus", __iconNode$10);
-const __iconNode$$ = [
+const MessageSquare = createLucideIcon("message-square", __iconNode$$);
+const __iconNode$_ = [["path", { d: "M5 12h14", key: "1ays0h" }]];
+const Minus = createLucideIcon("minus", __iconNode$_);
+const __iconNode$Z = [
   ["circle", { cx: "8", cy: "18", r: "4", key: "1fc0mg" }],
   ["path", { d: "M12 18V2l7 4", key: "g04rme" }]
 ];
-const Music2 = createLucideIcon("music-2", __iconNode$$);
-const __iconNode$_ = [
+const Music2 = createLucideIcon("music-2", __iconNode$Z);
+const __iconNode$Y = [
   ["path", { d: "M15 18h-5", key: "95g1m2" }],
   ["path", { d: "M18 14h-8", key: "sponae" }],
   [
@@ -19494,8 +19682,8 @@ const __iconNode$_ = [
   ],
   ["rect", { width: "8", height: "4", x: "10", y: "6", rx: "1", key: "aywv1n" }]
 ];
-const Newspaper = createLucideIcon("newspaper", __iconNode$_);
-const __iconNode$Z = [
+const Newspaper = createLucideIcon("newspaper", __iconNode$Y);
+const __iconNode$X = [
   ["path", { d: "M12 16h.01", key: "1drbdi" }],
   ["path", { d: "M12 8v4", key: "1got3b" }],
   [
@@ -19506,8 +19694,8 @@ const __iconNode$Z = [
     }
   ]
 ];
-const OctagonAlert = createLucideIcon("octagon-alert", __iconNode$Z);
-const __iconNode$Y = [
+const OctagonAlert = createLucideIcon("octagon-alert", __iconNode$X);
+const __iconNode$W = [
   ["path", { d: "m15 9-6 6", key: "1uzhvr" }],
   [
     "path",
@@ -19518,8 +19706,8 @@ const __iconNode$Y = [
   ],
   ["path", { d: "m9 9 6 6", key: "z0biqf" }]
 ];
-const OctagonX = createLucideIcon("octagon-x", __iconNode$Y);
-const __iconNode$X = [
+const OctagonX = createLucideIcon("octagon-x", __iconNode$W);
+const __iconNode$V = [
   ["path", { d: "M12 22v-9", key: "x3hkom" }],
   [
     "path",
@@ -19543,8 +19731,8 @@ const __iconNode$X = [
     }
   ]
 ];
-const PackageOpen = createLucideIcon("package-open", __iconNode$X);
-const __iconNode$W = [
+const PackageOpen = createLucideIcon("package-open", __iconNode$V);
+const __iconNode$U = [
   [
     "path",
     {
@@ -19556,8 +19744,8 @@ const __iconNode$W = [
   ["polyline", { points: "3.29 7 12 12 20.71 7", key: "ousv84" }],
   ["path", { d: "m7.5 4.27 9 5.15", key: "1c824w" }]
 ];
-const Package = createLucideIcon("package", __iconNode$W);
-const __iconNode$V = [
+const Package = createLucideIcon("package", __iconNode$U);
+const __iconNode$T = [
   [
     "path",
     {
@@ -19570,14 +19758,14 @@ const __iconNode$V = [
   ["circle", { cx: "6.5", cy: "12.5", r: ".5", fill: "currentColor", key: "qy21gx" }],
   ["circle", { cx: "8.5", cy: "7.5", r: ".5", fill: "currentColor", key: "fotxhn" }]
 ];
-const Palette = createLucideIcon("palette", __iconNode$V);
-const __iconNode$U = [
+const Palette = createLucideIcon("palette", __iconNode$T);
+const __iconNode$S = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
   ["path", { d: "M3 9h18", key: "1pudct" }],
   ["path", { d: "M9 21V9", key: "1oto5p" }]
 ];
-const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$U);
-const __iconNode$T = [
+const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$S);
+const __iconNode$R = [
   [
     "path",
     {
@@ -19586,8 +19774,8 @@ const __iconNode$T = [
     }
   ]
 ];
-const Paperclip = createLucideIcon("paperclip", __iconNode$T);
-const __iconNode$S = [
+const Paperclip = createLucideIcon("paperclip", __iconNode$R);
+const __iconNode$Q = [
   ["path", { d: "M5.8 11.3 2 22l10.7-3.79", key: "gwxi1d" }],
   ["path", { d: "M4 3h.01", key: "1vcuye" }],
   ["path", { d: "M22 8h.01", key: "1mrtc2" }],
@@ -19613,13 +19801,13 @@ const __iconNode$S = [
     }
   ]
 ];
-const PartyPopper = createLucideIcon("party-popper", __iconNode$S);
-const __iconNode$R = [
+const PartyPopper = createLucideIcon("party-popper", __iconNode$Q);
+const __iconNode$P = [
   ["rect", { x: "14", y: "3", width: "5", height: "18", rx: "1", key: "kaeet6" }],
   ["rect", { x: "5", y: "3", width: "5", height: "18", rx: "1", key: "1wsw3u" }]
 ];
-const Pause = createLucideIcon("pause", __iconNode$R);
-const __iconNode$Q = [
+const Pause = createLucideIcon("pause", __iconNode$P);
+const __iconNode$O = [
   ["path", { d: "M13 21h8", key: "1jsn5i" }],
   [
     "path",
@@ -19629,8 +19817,8 @@ const __iconNode$Q = [
     }
   ]
 ];
-const PenLine = createLucideIcon("pen-line", __iconNode$Q);
-const __iconNode$P = [
+const PenLine = createLucideIcon("pen-line", __iconNode$O);
+const __iconNode$N = [
   [
     "path",
     {
@@ -19648,8 +19836,8 @@ const __iconNode$P = [
   ["path", { d: "m2.3 2.3 7.286 7.286", key: "1wuzzi" }],
   ["circle", { cx: "11", cy: "11", r: "2", key: "xmgehs" }]
 ];
-const PenTool = createLucideIcon("pen-tool", __iconNode$P);
-const __iconNode$O = [
+const PenTool = createLucideIcon("pen-tool", __iconNode$N);
+const __iconNode$M = [
   ["path", { d: "M13 21h8", key: "1jsn5i" }],
   ["path", { d: "m15 5 4 4", key: "1mk7zo" }],
   [
@@ -19660,8 +19848,8 @@ const __iconNode$O = [
     }
   ]
 ];
-const PencilLine = createLucideIcon("pencil-line", __iconNode$O);
-const __iconNode$N = [
+const PencilLine = createLucideIcon("pencil-line", __iconNode$M);
+const __iconNode$L = [
   [
     "path",
     {
@@ -19671,8 +19859,8 @@ const __iconNode$N = [
   ],
   ["path", { d: "m15 5 4 4", key: "1mk7zo" }]
 ];
-const Pencil = createLucideIcon("pencil", __iconNode$N);
-const __iconNode$M = [
+const Pencil = createLucideIcon("pencil", __iconNode$L);
+const __iconNode$K = [
   [
     "path",
     {
@@ -19681,8 +19869,8 @@ const __iconNode$M = [
     }
   ]
 ];
-const Play = createLucideIcon("play", __iconNode$M);
-const __iconNode$L = [
+const Play = createLucideIcon("play", __iconNode$K);
+const __iconNode$J = [
   ["path", { d: "M12 22v-5", key: "1ega77" }],
   ["path", { d: "M15 8V2", key: "18g5xt" }],
   [
@@ -19691,35 +19879,35 @@ const __iconNode$L = [
   ],
   ["path", { d: "M9 8V2", key: "14iosj" }]
 ];
-const Plug = createLucideIcon("plug", __iconNode$L);
-const __iconNode$K = [
+const Plug = createLucideIcon("plug", __iconNode$J);
+const __iconNode$I = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "M12 5v14", key: "s699le" }]
 ];
-const Plus = createLucideIcon("plus", __iconNode$K);
-const __iconNode$J = [
+const Plus = createLucideIcon("plus", __iconNode$I);
+const __iconNode$H = [
   ["path", { d: "M16.247 7.761a6 6 0 0 1 0 8.478", key: "1fwjs5" }],
   ["path", { d: "M19.075 4.933a10 10 0 0 1 0 14.134", key: "ehdyv1" }],
   ["path", { d: "M4.925 19.067a10 10 0 0 1 0-14.134", key: "1q22gi" }],
   ["path", { d: "M7.753 16.239a6 6 0 0 1 0-8.478", key: "r2q7qm" }],
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }]
 ];
-const Radio = createLucideIcon("radio", __iconNode$J);
-const __iconNode$I = [
+const Radio = createLucideIcon("radio", __iconNode$H);
+const __iconNode$G = [
   ["path", { d: "M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "14sxne" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }],
   ["path", { d: "M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16", key: "1hlbsb" }],
   ["path", { d: "M16 16h5v5", key: "ccwih5" }]
 ];
-const RefreshCcw = createLucideIcon("refresh-ccw", __iconNode$I);
-const __iconNode$H = [
+const RefreshCcw = createLucideIcon("refresh-ccw", __iconNode$G);
+const __iconNode$F = [
   ["path", { d: "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8", key: "v9h5vc" }],
   ["path", { d: "M21 3v5h-5", key: "1q7to0" }],
   ["path", { d: "M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16", key: "3uifl3" }],
   ["path", { d: "M8 16H3v5", key: "1cv678" }]
 ];
-const RefreshCw = createLucideIcon("refresh-cw", __iconNode$H);
-const __iconNode$G = [
+const RefreshCw = createLucideIcon("refresh-cw", __iconNode$F);
+const __iconNode$E = [
   [
     "path",
     {
@@ -19737,13 +19925,13 @@ const __iconNode$G = [
   ["path", { d: "M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0", key: "1f8sc4" }],
   ["path", { d: "M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5", key: "qeys4" }]
 ];
-const Rocket = createLucideIcon("rocket", __iconNode$G);
-const __iconNode$F = [
+const Rocket = createLucideIcon("rocket", __iconNode$E);
+const __iconNode$D = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
 ];
-const RotateCcw = createLucideIcon("rotate-ccw", __iconNode$F);
-const __iconNode$E = [
+const RotateCcw = createLucideIcon("rotate-ccw", __iconNode$D);
+const __iconNode$C = [
   [
     "path",
     {
@@ -19754,16 +19942,16 @@ const __iconNode$E = [
   ["path", { d: "M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7", key: "1ydtos" }],
   ["path", { d: "M7 3v4a1 1 0 0 0 1 1h7", key: "t51u73" }]
 ];
-const Save = createLucideIcon("save", __iconNode$E);
-const __iconNode$D = [
+const Save = createLucideIcon("save", __iconNode$C);
+const __iconNode$B = [
   ["path", { d: "M12 3v18", key: "108xh3" }],
   ["path", { d: "m19 8 3 8a5 5 0 0 1-6 0zV7", key: "zcdpyk" }],
   ["path", { d: "M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1", key: "1yorad" }],
   ["path", { d: "m5 8 3 8a5 5 0 0 1-6 0zV7", key: "eua70x" }],
   ["path", { d: "M7 21h10", key: "1b0cd5" }]
 ];
-const Scale = createLucideIcon("scale", __iconNode$D);
-const __iconNode$C = [
+const Scale = createLucideIcon("scale", __iconNode$B);
+const __iconNode$A = [
   ["path", { d: "M3 7V5a2 2 0 0 1 2-2h2", key: "aa7l1z" }],
   ["path", { d: "M17 3h2a2 2 0 0 1 2 2v2", key: "4qcy5o" }],
   ["path", { d: "M21 17v2a2 2 0 0 1-2 2h-2", key: "6vwrx8" }],
@@ -19771,26 +19959,20 @@ const __iconNode$C = [
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }],
   ["path", { d: "m16 16-1.9-1.9", key: "1dq9hf" }]
 ];
-const ScanSearch = createLucideIcon("scan-search", __iconNode$C);
-const __iconNode$B = [
-  ["path", { d: "m8 11 2 2 4-4", key: "1sed1v" }],
-  ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }],
-  ["path", { d: "m21 21-4.3-4.3", key: "1qie3q" }]
-];
-const SearchCheck = createLucideIcon("search-check", __iconNode$B);
-const __iconNode$A = [
+const ScanSearch = createLucideIcon("scan-search", __iconNode$A);
+const __iconNode$z = [
   ["path", { d: "m13.5 8.5-5 5", key: "1cs55j" }],
   ["path", { d: "m8.5 8.5 5 5", key: "a8mexj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }],
   ["path", { d: "m21 21-4.3-4.3", key: "1qie3q" }]
 ];
-const SearchX = createLucideIcon("search-x", __iconNode$A);
-const __iconNode$z = [
+const SearchX = createLucideIcon("search-x", __iconNode$z);
+const __iconNode$y = [
   ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
 ];
-const Search = createLucideIcon("search", __iconNode$z);
-const __iconNode$y = [
+const Search = createLucideIcon("search", __iconNode$y);
+const __iconNode$x = [
   [
     "path",
     {
@@ -19800,8 +19982,8 @@ const __iconNode$y = [
   ],
   ["path", { d: "m21.854 2.147-10.94 10.939", key: "12cjpa" }]
 ];
-const Send = createLucideIcon("send", __iconNode$y);
-const __iconNode$x = [
+const Send = createLucideIcon("send", __iconNode$x);
+const __iconNode$w = [
   [
     "path",
     {
@@ -19811,23 +19993,23 @@ const __iconNode$x = [
   ],
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
 ];
-const Settings = createLucideIcon("settings", __iconNode$x);
-const __iconNode$w = [
+const Settings = createLucideIcon("settings", __iconNode$w);
+const __iconNode$v = [
   ["path", { d: "M14 17H5", key: "gfn3mx" }],
   ["path", { d: "M19 7h-9", key: "6i9tg" }],
   ["circle", { cx: "17", cy: "17", r: "3", key: "18b49y" }],
   ["circle", { cx: "7", cy: "7", r: "3", key: "dfmy0x" }]
 ];
-const Settings2 = createLucideIcon("settings-2", __iconNode$w);
-const __iconNode$v = [
+const Settings2 = createLucideIcon("settings-2", __iconNode$v);
+const __iconNode$u = [
   ["circle", { cx: "18", cy: "5", r: "3", key: "gq8acd" }],
   ["circle", { cx: "6", cy: "12", r: "3", key: "w7nqdw" }],
   ["circle", { cx: "18", cy: "19", r: "3", key: "1xt0gg" }],
   ["line", { x1: "8.59", x2: "15.42", y1: "13.51", y2: "17.49", key: "47mynk" }],
   ["line", { x1: "15.41", x2: "8.59", y1: "6.51", y2: "10.49", key: "1n3mei" }]
 ];
-const Share2 = createLucideIcon("share-2", __iconNode$v);
-const __iconNode$u = [
+const Share2 = createLucideIcon("share-2", __iconNode$u);
+const __iconNode$t = [
   [
     "path",
     {
@@ -19838,8 +20020,8 @@ const __iconNode$u = [
   ["path", { d: "M12 8v4", key: "1got3b" }],
   ["path", { d: "M12 16h.01", key: "1drbdi" }]
 ];
-const ShieldAlert = createLucideIcon("shield-alert", __iconNode$u);
-const __iconNode$t = [
+const ShieldAlert = createLucideIcon("shield-alert", __iconNode$t);
+const __iconNode$s = [
   [
     "path",
     {
@@ -19849,8 +20031,8 @@ const __iconNode$t = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const ShieldCheck = createLucideIcon("shield-check", __iconNode$t);
-const __iconNode$s = [
+const ShieldCheck = createLucideIcon("shield-check", __iconNode$s);
+const __iconNode$r = [
   [
     "path",
     {
@@ -19859,16 +20041,16 @@ const __iconNode$s = [
     }
   ]
 ];
-const Shield = createLucideIcon("shield", __iconNode$s);
-const __iconNode$r = [
+const Shield = createLucideIcon("shield", __iconNode$r);
+const __iconNode$q = [
   ["path", { d: "m18 14 4 4-4 4", key: "10pe0f" }],
   ["path", { d: "m18 2 4 4-4 4", key: "pucp1d" }],
   ["path", { d: "M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22", key: "1ailkh" }],
   ["path", { d: "M2 6h1.972a4 4 0 0 1 3.6 2.2", key: "km57vx" }],
   ["path", { d: "M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45", key: "os18l9" }]
 ];
-const Shuffle = createLucideIcon("shuffle", __iconNode$r);
-const __iconNode$q = [
+const Shuffle = createLucideIcon("shuffle", __iconNode$q);
+const __iconNode$p = [
   ["path", { d: "M10 5H3", key: "1qgfaw" }],
   ["path", { d: "M12 19H3", key: "yhmn1j" }],
   ["path", { d: "M14 3v4", key: "1sua03" }],
@@ -19879,15 +20061,15 @@ const __iconNode$q = [
   ["path", { d: "M8 10v4", key: "tgpxqk" }],
   ["path", { d: "M8 12H3", key: "a7s4jb" }]
 ];
-const SlidersHorizontal = createLucideIcon("sliders-horizontal", __iconNode$q);
-const __iconNode$p = [
+const SlidersHorizontal = createLucideIcon("sliders-horizontal", __iconNode$p);
+const __iconNode$o = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M8 14s1.5 2 4 2 4-2 4-2", key: "1y1vjs" }],
   ["line", { x1: "9", x2: "9.01", y1: "9", y2: "9", key: "yxxnd0" }],
   ["line", { x1: "15", x2: "15.01", y1: "9", y2: "9", key: "1p4y9e" }]
 ];
-const Smile = createLucideIcon("smile", __iconNode$p);
-const __iconNode$o = [
+const Smile = createLucideIcon("smile", __iconNode$o);
+const __iconNode$n = [
   [
     "path",
     {
@@ -19899,23 +20081,11 @@ const __iconNode$o = [
   ["path", { d: "M22 4h-4", key: "gwowj6" }],
   ["circle", { cx: "4", cy: "20", r: "2", key: "6kqj1y" }]
 ];
-const Sparkles = createLucideIcon("sparkles", __iconNode$o);
-const __iconNode$n = [
+const Sparkles = createLucideIcon("sparkles", __iconNode$n);
+const __iconNode$m = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }]
 ];
-const Square = createLucideIcon("square", __iconNode$n);
-const __iconNode$m = [
-  ["path", { d: "M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13", key: "i9gjdv" }],
-  [
-    "path",
-    {
-      d: "M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z",
-      key: "1vzg3v"
-    }
-  ],
-  ["path", { d: "M5 22h14", key: "ehvnwv" }]
-];
-const Stamp = createLucideIcon("stamp", __iconNode$m);
+const Square = createLucideIcon("square", __iconNode$m);
 const __iconNode$l = [
   [
     "path",
@@ -20123,7 +20293,7 @@ const FallbackComponent = ({ error, resetErrorBoundary }) => {
       "data-testid": "app-error-boundary",
       className: "grid min-h-[60vh] place-items-center px-4 py-12"
     },
-    /* @__PURE__ */ window.wp.element.createElement(yt, { className: "w-full max-w-md p-8! text-center shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-100 dark:bg-red-950/30" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "h-7 w-7 text-red-500 dark:text-red-400" })), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "mt-5! mb-0! text-xl font-semibold tracking-tight text-neutral-900 dark:text-white" }, looksLikeConnection ? window.wp.i18n.__("This site's connection needs attention", "structura") : window.wp.i18n.__("Unexpected error occurred", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-sm leading-relaxed break-words text-neutral-500 dark:text-neutral-400" }, looksLikeConnection ? window.wp.i18n.__(
+    /* @__PURE__ */ window.wp.element.createElement(wt, { className: "w-full max-w-md p-8! text-center shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-100 dark:bg-red-950/30" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "h-7 w-7 text-red-500 dark:text-red-400" })), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "mt-5! mb-0! text-xl font-semibold tracking-tight text-neutral-900 dark:text-white" }, looksLikeConnection ? window.wp.i18n.__("This site's connection needs attention", "structura") : window.wp.i18n.__("Unexpected error occurred", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-sm leading-relaxed break-words text-neutral-500 dark:text-neutral-400" }, looksLikeConnection ? window.wp.i18n.__(
       "Structura Cloud couldn't authenticate this site — its connection may have been removed or reset. Open Account settings to reconnect, or disconnect and start fresh.",
       "structura"
     ) : error instanceof Error ? error.message : window.wp.i18n.__("Something went wrong, sorry.", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-6 flex flex-wrap items-center justify-center gap-3" }, looksLikeConnection && /* @__PURE__ */ window.wp.element.createElement(Rr, { href: "#/account" }, window.wp.i18n.__("Account settings", "structura")), /* @__PURE__ */ window.wp.element.createElement(
@@ -22913,11 +23083,11 @@ const usePulseCheck = () => {
     }),
     onSuccess: (response) => {
       if (response.success) {
-        gs.success(
+        vs.success(
           response.message || window.wp.i18n.__("Pulse Verified: Cloud handshake successful!", "structura")
         );
       } else {
-        gs.error(response.message || window.wp.i18n.__("Pulse Failed: Cloud unreachable.", "structura"));
+        vs.error(response.message || window.wp.i18n.__("Pulse Failed: Cloud unreachable.", "structura"));
       }
     }
     // Global error handler takes care of network/500 errors
@@ -23324,7 +23494,7 @@ const lastSyncedCloudPlan = /* @__PURE__ */ new WeakMap();
 const useLicense = () => {
   const queryClient2 = useQueryClient();
   const { data: license, isLoading: isSettingsLoading } = useSettingsQuery((s2) => s2.license);
-  const { successToast, errorToast } = vs();
+  const { successToast, errorToast } = ws();
   const hasKey = shouldVerifyLicenseWithCloud(license);
   const hasUsableLicense = isSettingsLoading ? null : hasKey;
   const hasAnonymousActivation = typeof window !== "undefined" ? deriveHasAnonymousActivation(window.structuraConfig ?? null) : false;
@@ -23566,19 +23736,19 @@ const PulseDiagnostics = ({ autoRun = false }) => {
     setIsTestingError(true);
     try {
       await window.wp.apiFetch({ path: "/structura/v1/pulse/test-error", method: "POST" });
-      gs.success(
+      vs.success(
         hasUsableLicense ? window.wp.i18n.__(
           "Test signal sent — your site verified it. A test notice will appear in Notifications shortly.",
           "structura"
         ) : window.wp.i18n.__("Test signal sent — your site verified the signed-error handshake.", "structura")
       );
     } catch (e2) {
-      gs.error(window.wp.i18n.__("Failed to trigger simulation.", "structura"));
+      vs.error(window.wp.i18n.__("Failed to trigger simulation.", "structura"));
     } finally {
       setIsTestingError(false);
     }
   };
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-start justify-between gap-6 p-6 md:flex-row md:items-center md:p-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-start justify-between gap-6 p-6 md:flex-row md:items-center md:p-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
     "div",
     {
       className: N(
@@ -23622,7 +23792,7 @@ const PulseDiagnostics = ({ autoRun = false }) => {
   ));
 };
 const PageTitle = ({ children }) => {
-  return /* @__PURE__ */ window.wp.element.createElement("h1", { className: "mt-0! mb-1! text-2xl font-bold tracking-tight text-neutral-900 dark:text-white" }, children);
+  return /* @__PURE__ */ window.wp.element.createElement("h1", { className: "mt-0! mb-1! text-2xl font-bold tracking-tight text-neutral-900! dark:text-white!" }, children);
 };
 const PageDescription = ({ children }) => {
   return /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs font-medium tracking-widest text-neutral-500 uppercase dark:text-neutral-400" }, children);
@@ -23857,26 +24027,26 @@ const PrivacyTelemetryCard = () => {
     try {
       await updateConsent.mutateAsync(next);
       capture("privacy_consent_changed", { telemetry_enabled: next });
-      gs.success(
+      vs.success(
         next ? window.wp.i18n.__(
           "Anonymous usage data sharing enabled. Thanks for helping us improve Structura.",
           "structura"
         ) : window.wp.i18n.__("Anonymous usage data sharing disabled.", "structura")
       );
     } catch {
-      gs.error(
+      vs.error(
         window.wp.i18n.__("Could not save your privacy preference. Please try again.", "structura")
       );
     }
   };
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Loading privacy preferences...", "structura"))));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Loading privacy preferences...", "structura"))));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Shield, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Privacy & Telemetry", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-6 max-w-2xl text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Shield, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Privacy & Telemetry", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-6 max-w-2xl text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
     "Help us improve Structura by sharing anonymous usage data. We use PostHog (United States) to understand which features you actually reach for and where the plugin trips users up. No content from your campaigns or from your site visitors' browsers is sent.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
-    xi,
+    bi,
     {
       label: window.wp.i18n.__("Share anonymous usage data", "structura"),
       hiddenLabel: true,
@@ -23929,11 +24099,11 @@ const DiagnosticsCard = () => {
       const findingsCount = result.findings.length;
       setLastRun({ checksRun: result.checksRun, findingsCount });
       if (findingsCount === 0) {
-        gs.success(
+        vs.success(
           window.wp.i18n.__("Diagnostics complete — no issues found.", "structura")
         );
       } else {
-        gs.success(
+        vs.success(
           window.wp.i18n.sprintf(
             // translators: %d is the number of issues found by the diagnostics run.
             window.wp.i18n.__(
@@ -23945,12 +24115,12 @@ const DiagnosticsCard = () => {
         );
       }
     } catch (err) {
-      gs.error(
+      vs.error(
         err?.message || window.wp.i18n.__("Diagnostics failed — please try again.", "structura")
       );
     }
   };
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Activity, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Diagnostics", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-2xl" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-semibold text-gray-700 dark:text-gray-300" }, window.wp.i18n.__("Run a health check on this site", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Activity, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Diagnostics", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-2xl" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-semibold text-gray-700 dark:text-gray-300" }, window.wp.i18n.__("Run a health check on this site", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
     "Looks for WP-Cron problems, an outdated plugin version, and known compatibility issues. Any findings are reported to your Notifications so you can act on them from one place.",
     "structura"
   )), lastRun ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-3! mb-0! text-xs text-gray-500 dark:text-gray-400" }, lastRun.findingsCount === 0 ? window.wp.i18n.sprintf(
@@ -24005,10 +24175,10 @@ const SettingsPage = () => {
     await updateSettings({ slice: "general", data: draft });
   };
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Syncing preferences…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Syncing preferences…", "structura"), size: "lg", padding: "lg" });
   }
-  return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-center" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("General Settings", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Global Architecture Control.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleSave, disabled: isUpdating }, isUpdating ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "mr-2 h-4 w-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Save, { className: "mr-2 h-4 w-4" }), isUpdating ? window.wp.i18n.__("Syncing...", "structura") : window.wp.i18n.__("Save Changes", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { ref: pulseRef }, /* @__PURE__ */ window.wp.element.createElement(PulseDiagnostics, { autoRun: autoRunCheck })), /* @__PURE__ */ window.wp.element.createElement(yt, { variant: "danger", className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(ShieldAlert, { className: "h-5 w-5 text-red-500" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Data Persistence", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
-    xi,
+  return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-center" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("General Settings", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Global Architecture Control.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleSave, disabled: isUpdating }, isUpdating ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "mr-2 h-4 w-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Save, { className: "mr-2 h-4 w-4" }), isUpdating ? window.wp.i18n.__("Syncing...", "structura") : window.wp.i18n.__("Save Changes", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { ref: pulseRef }, /* @__PURE__ */ window.wp.element.createElement(PulseDiagnostics, { autoRun: autoRunCheck })), /* @__PURE__ */ window.wp.element.createElement(wt, { variant: "danger", className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-8 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(ShieldAlert, { className: "h-5 w-5 text-red-500" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Data Persistence", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
+    bi,
     {
       label: window.wp.i18n.__("Wipe all data on uninstall", "structura"),
       hiddenLabel: true,
@@ -24241,7 +24411,7 @@ function humanizeSuggestionError(error, options = {}) {
 }
 const useMagicSuggest = () => {
   const [isSuggesting, setIsSuggesting] = window.wp.element.useState(false);
-  const { errorToast } = vs();
+  const { errorToast } = ws();
   const { plan } = useLicense();
   const suggest = async (mode, options) => {
     setIsSuggesting(true);
@@ -24883,21 +25053,21 @@ const CONTENT_BLOCKS = [
 const PROVIDER_VISUALS = {
   openai: {
     label: "OpenAI",
-    icon: ns,
+    icon: is,
     color: "text-neutral-700 dark:text-neutral-300",
     border: "border-neutral-300 dark:border-neutral-600",
     glow: "hover:border-neutral-400 hover:shadow-neutral-200/40 dark:hover:border-neutral-500 dark:hover:shadow-neutral-800/40"
   },
   gemini: {
     label: "Gemini",
-    icon: ls,
+    icon: ss,
     color: "text-blue-500",
     border: "border-blue-200 dark:border-blue-800/50",
     glow: "hover:border-blue-300 hover:shadow-blue-200/30 dark:hover:border-blue-700 dark:hover:shadow-blue-900/30"
   },
   anthropic: {
     label: "Claude",
-    icon: is,
+    icon: ds,
     color: "text-amber-600",
     border: "border-amber-200 dark:border-amber-800/50",
     glow: "hover:border-amber-300 hover:shadow-amber-200/30 dark:hover:border-amber-700 dark:hover:shadow-amber-900/30"
@@ -25067,7 +25237,7 @@ const ProviderPill = ({
           /* @__PURE__ */ window.wp.element.createElement("span", { className: "invisible absolute inset-y-0 left-0 flex items-center pl-2.5 text-brand-500 group-data-selected:visible" }, /* @__PURE__ */ window.wp.element.createElement(Check, { size: 12, strokeWidth: 3 }))
         );
         return itemIncomplete ? /* @__PURE__ */ window.wp.element.createElement(
-          ve,
+          ye,
           {
             key: slug,
             title: window.wp.i18n.__("Complete model setup in AI Engine settings before using this provider", "structura"),
@@ -25158,7 +25328,7 @@ const SuggestStrategySection = ({
         className: "group flex items-end gap-2 rounded-lg border border-neutral-100 bg-white p-2.5 dark:border-neutral-700 dark:bg-neutral-800/50"
       },
       /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement(
-        Ie,
+        Ne,
         {
           label: window.wp.i18n.__("Name", "structura"),
           placeholder: placeholder.title,
@@ -25167,7 +25337,7 @@ const SuggestStrategySection = ({
         }
       )),
       /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-[2]" }, /* @__PURE__ */ window.wp.element.createElement(
-        Ie,
+        Ne,
         {
           label: window.wp.i18n.__("URL", "structura"),
           placeholder: placeholder.url,
@@ -25194,8 +25364,8 @@ const SuggestStrategySection = ({
       },
       /* @__PURE__ */ window.wp.element.createElement(Link, { size: 13 }),
       window.wp.i18n.__("Add brand resources for better results", "structura")
-    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, mediumPicker ? /* @__PURE__ */ window.wp.element.createElement(Ks, null, /* @__PURE__ */ window.wp.element.createElement(
-      Ks.Trigger,
+    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, mediumPicker ? /* @__PURE__ */ window.wp.element.createElement(Xs, null, /* @__PURE__ */ window.wp.element.createElement(
+      Xs.Trigger,
       {
         disabled: isStrategizing,
         className: "inline-flex cursor-pointer items-center gap-1.5 rounded-lg bg-gradient-to-r from-brand-600 to-purple-600 px-3 py-1.5 text-sm font-bold text-white shadow-sm shadow-brand-600/15 disabled:opacity-60"
@@ -25204,7 +25374,7 @@ const SuggestStrategySection = ({
       ctaButtonLabel,
       /* @__PURE__ */ window.wp.element.createElement(ChevronDown, { size: 14 })
     ), /* @__PURE__ */ window.wp.element.createElement(
-      Ks.Content,
+      Xs.Content,
       {
         anchor: { to: "bottom start", gap: 6 },
         className: "w-[19rem] p-1"
@@ -25336,19 +25506,19 @@ function isPlanGatedError(err) {
 function saveErrorToast(err, variables) {
   const characterMessage = characterErrorMessage(errorKeyOf(err));
   if (characterMessage) {
-    gs.error(characterMessage);
+    vs.error(characterMessage);
     return;
   }
   if (isPlanGatedError(err)) {
     const content = variables?.content;
     const characterGate = content?.character !== void 0 || content?.appearance === "person" || content?.appearance === "mascot";
-    gs.error(
+    vs.error(
       characterGate ? window.wp.i18n.__("A recurring character is part of paid plans.", "structura") : window.wp.i18n.__("That style comes with paid plans.", "structura")
     );
     return;
   }
   const message = err instanceof Error ? err.message : String(err?.message ?? err);
-  gs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
+  vs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
 }
 function useVisualPresetMutations() {
   const queryClient2 = useQueryClient();
@@ -25366,7 +25536,7 @@ function useVisualPresetMutations() {
     // Returned, so `create()` resolves after the refetch: the Visuals page
     // re-seeds its draft right after a save and must read the saved preset.
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Visual preset created.", "structura"));
+      vs.success(window.wp.i18n.__("Visual preset created.", "structura"));
       return invalidate();
     },
     onError: saveErrorToast
@@ -25379,7 +25549,7 @@ function useVisualPresetMutations() {
     }),
     meta: { silentError: true },
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Visual preset updated.", "structura"));
+      vs.success(window.wp.i18n.__("Visual preset updated.", "structura"));
       return invalidate();
     },
     onError: saveErrorToast
@@ -25391,7 +25561,7 @@ function useVisualPresetMutations() {
       data: rest
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Preset forked for this site.", "structura"));
+      vs.success(window.wp.i18n.__("Preset forked for this site.", "structura"));
       invalidate();
     }
   });
@@ -25401,12 +25571,12 @@ function useVisualPresetMutations() {
       method: "DELETE"
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Visual preset deleted.", "structura"));
+      vs.success(window.wp.i18n.__("Visual preset deleted.", "structura"));
       invalidate();
     },
     onError: (err) => {
       const message = err instanceof Error ? err.message : String(err);
-      gs.error(message);
+      vs.error(message);
     }
   });
   const bind = useMutation({
@@ -25416,7 +25586,7 @@ function useVisualPresetMutations() {
       data
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Bound visual preset for this site.", "structura"));
+      vs.success(window.wp.i18n.__("Bound visual preset for this site.", "structura"));
       invalidate();
     }
   });
@@ -25670,21 +25840,21 @@ function VideoStyleCards({
   compact = false
 }) {
   return /* @__PURE__ */ window.wp.element.createElement(
-    ia,
+    sa,
     {
       "aria-label": window.wp.i18n.__("Video style preset", "structura"),
       value,
       onValueChange: (next) => onChange(next)
     },
     VIDEO_STYLE_PRESETS.map((preset) => /* @__PURE__ */ window.wp.element.createElement(
-      Xl,
+      Yl,
       {
         key: preset.id,
         value: preset.id,
         name: preset.name,
         description: compact ? void 0 : preset.descriptor,
         thumbnail: /* @__PURE__ */ window.wp.element.createElement(
-          ri,
+          ai,
           {
             kind: preset.id,
             ...accent ? { accent } : {}
@@ -25699,7 +25869,7 @@ function CaptionPlacementField({
   onChange
 }) {
   return /* @__PURE__ */ window.wp.element.createElement(
-    li,
+    ii,
     {
       "aria-label": window.wp.i18n.__("Caption placement", "structura"),
       value,
@@ -25713,7 +25883,7 @@ function CaptionPlacementField({
   );
 }
 function VideoTile() {
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300" }, /* @__PURE__ */ window.wp.element.createElement(Ms, { className: "h-5 w-5" }));
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300" }, /* @__PURE__ */ window.wp.element.createElement(Fs, { className: "h-5 w-5" }));
 }
 function VideoPresetSection({
   videoStyle,
@@ -25726,7 +25896,7 @@ function VideoPresetSection({
   suggestSlot
 }) {
   const accent = palette?.[0];
-  return /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(VideoTile, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold tracking-tight text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Video", "structura")), /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "premium" }, window.wp.i18n.__("Cloud", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-0.5! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(VideoTile, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold tracking-tight text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Video", "structura")), /* @__PURE__ */ window.wp.element.createElement(He, { intent: "premium" }, window.wp.i18n.__("Cloud", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-0.5! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "How videos rendered from posts look, on every site using this preset — style, captions and motion.",
     "structura"
   )))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-5 space-y-5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: OVERLINE$3 }, window.wp.i18n.__("Style preset", "structura")), /* @__PURE__ */ window.wp.element.createElement(
@@ -25737,7 +25907,7 @@ function VideoPresetSection({
       ...accent ? { accent } : {}
     }
   )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: OVERLINE$3 }, window.wp.i18n.__("Video art direction", "structura"))), suggestSlot, /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Video Art Direction", "structura"),
       hiddenLabel: true,
@@ -25763,7 +25933,7 @@ function VideoPresetSection({
     "Caption accents automatically use this preset's palette — the previews above show the result.",
     "structura"
   ))), palette && palette.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
-    si,
+    pa,
     {
       colors: palette,
       label: window.wp.i18n.__("Preset palette", "structura")
@@ -25773,7 +25943,7 @@ function VideoPresetSection({
 function VideoStylingGateTeaser({ plan }) {
   const domain = typeof window !== "undefined" ? window.location.hostname : void 0;
   return /* @__PURE__ */ window.wp.element.createElement(
-    ii,
+    si,
     {
       title: window.wp.i18n.__("Video styling", "structura"),
       badge: window.wp.i18n.__("Cloud", "structura"),
@@ -26072,7 +26242,7 @@ function parseDraftedStyle(prompt) {
   return { technique, avoid: sections.get("AVOID") ?? "" };
 }
 function UpgradeFooter({ href }) {
-  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default", variant: "outline", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default", variant: "outline", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href,
@@ -26118,7 +26288,7 @@ function SignaturePicker({
   const customInUse = bound?.kind === "custom";
   const customKept = builderLocked && customInUse;
   return /* @__PURE__ */ window.wp.element.createElement(
-    ia,
+    sa,
     {
       ref: groupRef,
       "aria-labelledby": labelledBy,
@@ -26134,7 +26304,7 @@ function SignaturePicker({
       const kept = locked && inUse;
       const recommended = pickId === meta.id;
       return /* @__PURE__ */ window.wp.element.createElement(
-        Yl,
+        Ql,
         {
           key: meta.id,
           value: meta.id,
@@ -26153,13 +26323,13 @@ function SignaturePicker({
       );
     }),
     extras && (custom ? /* @__PURE__ */ window.wp.element.createElement(
-      Yl,
+      Ql,
       {
         ref: customCardRef,
         value: CUSTOM_CARD_VALUE,
         name: custom.name.trim() || window.wp.i18n.__("Your own", "structura"),
         description: OWN_SAVED_DESCRIPTION[custom.medium],
-        thumbnail: /* @__PURE__ */ window.wp.element.createElement(Es, { saved: true }, window.wp.i18n.__("Preview it below to see it", "structura")),
+        thumbnail: /* @__PURE__ */ window.wp.element.createElement(Ds, { saved: true }, window.wp.i18n.__("Preview it below to see it", "structura")),
         mediumLabel: window.wp.i18n.__("Custom", "structura"),
         inUseLabel: customInUse ? window.wp.i18n.__("In use", "structura") : void 0,
         locked: builderLocked,
@@ -26177,11 +26347,11 @@ function SignaturePicker({
         )
       }
     ) : /* @__PURE__ */ window.wp.element.createElement(
-      Ql,
+      Jl,
       {
         label: window.wp.i18n.__("Your own", "structura"),
         description: extras.ownDescription ?? window.wp.i18n.__("Set the technique, motifs and framing yourself.", "structura"),
-        tile: /* @__PURE__ */ window.wp.element.createElement(Es, null, window.wp.i18n.__("Build from five fields", "structura")),
+        tile: /* @__PURE__ */ window.wp.element.createElement(Ds, null, window.wp.i18n.__("Build from five fields", "structura")),
         mediumLabel: window.wp.i18n.__("Custom", "structura"),
         locked: builderLocked,
         onClick: extras.onOpenBuilder,
@@ -26189,11 +26359,11 @@ function SignaturePicker({
       }
     )),
     extras?.onSelectFree && /* @__PURE__ */ window.wp.element.createElement(
-      Ql,
+      Jl,
       {
         label: window.wp.i18n.__("Free prompt", "structura"),
         description: window.wp.i18n.__("Describe the look in your own words.", "structura"),
-        tile: /* @__PURE__ */ window.wp.element.createElement(Ss, null),
+        tile: /* @__PURE__ */ window.wp.element.createElement(Ms, null),
         mediumLabel: window.wp.i18n.__("Text prompt", "structura"),
         inUseLabel: bound?.kind === "free" ? window.wp.i18n.__("In use", "structura") : void 0,
         selected: selection?.kind === "free",
@@ -26221,7 +26391,7 @@ function SignatureBuilder({
   media = MEDIA
 }) {
   const { suggest, isSuggesting: drafting } = useMagicSuggest();
-  const { errorToast } = vs();
+  const { errorToast } = ws();
   const [hasDrafted, setHasDrafted] = window.wp.element.useState(() => Object.keys(draft.drafted).length > 0);
   const [draftStatus, setDraftStatus] = window.wp.element.useState("");
   const editField = (field, value) => {
@@ -26308,7 +26478,7 @@ function SignatureBuilder({
     /* @__PURE__ */ window.wp.element.createElement(Sparkles, { "aria-hidden": "true" }),
     drafting ? window.wp.i18n.__("Drafting from your site", "structura") : hasDrafted ? window.wp.i18n.__("Draft again", "structura") : window.wp.i18n.__("Draft from my site", "structura")
   )), /* @__PURE__ */ window.wp.element.createElement("span", { role: "status", className: "sr-only" }, draftStatus), /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[420px]" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       ref: nameRef,
       labelStyle: "prominent",
@@ -26324,7 +26494,7 @@ function SignatureBuilder({
       }
     }
   )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Medium", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    Xr,
+    Yr,
     {
       semantics: "radio",
       "aria-label": window.wp.i18n.__("Medium", "structura"),
@@ -26337,7 +26507,7 @@ function SignatureBuilder({
     const copy = FIELD_COPY[field];
     const value = draft.fields[field];
     return /* @__PURE__ */ window.wp.element.createElement("div", { key: field, className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
-      Na,
+      La,
       {
         ref: fieldRefs[field],
         labelStyle: "prominent",
@@ -26348,11 +26518,11 @@ function SignatureBuilder({
         value,
         loading: drafting,
         error: errors.has(field) ? fieldError : void 0,
-        labelAdornment: draft.drafted[field] ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "indigo", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Drafted", "structura")) : void 0,
+        labelAdornment: draft.drafted[field] ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Drafted", "structura")) : void 0,
         onChange: (event) => editField(field, event.target.value)
       }
     ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-0.5 flex flex-wrap items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Add", "structura")), BUILDER_CHIPS[draft.medium][field].map((phrase) => /* @__PURE__ */ window.wp.element.createElement(
-      Tl,
+      Rl,
       {
         key: phrase,
         pressed: hasPhrase(value, phrase),
@@ -26397,7 +26567,7 @@ function SwatchEditor({
       className: "size-[42px]! shrink-0 cursor-pointer rounded-[10px] border border-neutral-200 bg-white p-0.5! dark:border-neutral-700 dark:bg-neutral-900"
     }
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       size: "sm",
       label: window.wp.i18n.__("Hex", "structura"),
@@ -26479,8 +26649,8 @@ function BrandPaletteField({
   ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Your colors are applied to the style you pick, in images and videos.",
     "structura"
-  ))), palette.length > 0 && !scanning && /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "transparent", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { "aria-hidden": "true" }), window.wp.i18n.__("Re-scan site", "structura"))), scanning ? /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "flex flex-wrap items-center gap-3" }, Array.from({ length: 5 }, (_2, i2) => /* @__PURE__ */ window.wp.element.createElement(He, { key: i2, className: "size-14 rounded-xl" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-2 text-[13px] text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(vt, { size: "sm" }), window.wp.i18n.__("Reading your homepage for colors…", "structura"))) : palette.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3 rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-4 dark:border-neutral-600 dark:bg-neutral-900/50" }, /* @__PURE__ */ window.wp.element.createElement(
-    si,
+  ))), palette.length > 0 && !scanning && /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "transparent", size: "sm", onClick: onScan }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { "aria-hidden": "true" }), window.wp.i18n.__("Re-scan site", "structura"))), scanning ? /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "flex flex-wrap items-center gap-3" }, Array.from({ length: 5 }, (_2, i2) => /* @__PURE__ */ window.wp.element.createElement(ge, { key: i2, className: "size-14 rounded-xl" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-2 text-[13px] text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(vt, { size: "sm" }), window.wp.i18n.__("Reading your homepage for colors…", "structura"))) : palette.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3 rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-4 dark:border-neutral-600 dark:bg-neutral-900/50" }, /* @__PURE__ */ window.wp.element.createElement(
+    pa,
     {
       colors: Object.values(NEUTRAL_PALETTE),
       size: 24,
@@ -26494,8 +26664,8 @@ function BrandPaletteField({
       "aria-label": window.wp.i18n.__("Brand colors", "structura"),
       className: "m-0! flex list-none flex-wrap gap-3 p-0!"
     },
-    palette.map((hex, index2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: `${hex}-${index2}`, className: "m-0! flex w-16 flex-col items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(Ks, null, /* @__PURE__ */ window.wp.element.createElement(
-      Ks.Trigger,
+    palette.map((hex, index2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: `${hex}-${index2}`, className: "m-0! flex w-16 flex-col items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(Xs, null, /* @__PURE__ */ window.wp.element.createElement(
+      Xs.Trigger,
       {
         ref: (node) => {
           triggers.current[index2] = node;
@@ -26512,7 +26682,7 @@ function BrandPaletteField({
         className: `focus-visible:outline-brand-500 size-14 cursor-pointer rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 ${SWATCH_RING}`,
         style: { backgroundColor: hex }
       }
-    ), /* @__PURE__ */ window.wp.element.createElement(Ks.Content, { className: "w-72 max-w-[calc(100vw-2rem)] p-3.5" }, ({ close }) => /* @__PURE__ */ window.wp.element.createElement(
+    ), /* @__PURE__ */ window.wp.element.createElement(Xs.Content, { className: "w-72 max-w-[calc(100vw-2rem)] p-3.5" }, ({ close }) => /* @__PURE__ */ window.wp.element.createElement(
       SwatchEditor,
       {
         hex,
@@ -26667,7 +26837,7 @@ function SignaturePreview({
       }
     ),
     /* @__PURE__ */ window.wp.element.createElement("span", null, error)
-  ), locked ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", disabled: true }, /* @__PURE__ */ window.wp.element.createElement(Lock, { "aria-hidden": "true" }), window.wp.i18n.__("Preview with my colors", "structura")), /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default", variant: "outline", size: "xs" }, window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  ), locked ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", disabled: true }, /* @__PURE__ */ window.wp.element.createElement(Lock, { "aria-hidden": "true" }), window.wp.i18n.__("Preview with my colors", "structura")), /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default", variant: "outline", size: "xs" }, window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: upgradeHref2,
@@ -26844,7 +27014,7 @@ function CharacterCard({
       className: "focus-visible:ring-brand-500/70 h-14 w-[84px] shrink-0 cursor-zoom-in overflow-hidden rounded-lg bg-neutral-100 ring-1 ring-neutral-200 outline-none ring-inset focus-visible:ring-2 dark:bg-neutral-800 dark:ring-neutral-700"
     },
     thumb?.url && /* @__PURE__ */ window.wp.element.createElement("img", { src: thumb.url, alt: "", className: "h-full w-full object-cover" })
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1 basis-40" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, name), needsNewSheet && /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning", size: "xs" }, window.wp.i18n.__("New sheet needed", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0.5! mb-0! text-[12.5px] leading-normal text-neutral-600 dark:text-neutral-400" }, meta)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, canReplace && /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1 basis-40" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, name), needsNewSheet && /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning", size: "xs" }, window.wp.i18n.__("New sheet needed", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0.5! mb-0! text-[12.5px] leading-normal text-neutral-600 dark:text-neutral-400" }, meta)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, canReplace && /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       ref: replaceRef,
@@ -27194,7 +27364,7 @@ function CharacterIntake({
       slotRef: editor.register(`slot-${i2}`)
     }
   ))), errors.images && /* @__PURE__ */ window.wp.element.createElement(FieldError, { id: imagesErrorId }, window.wp.i18n.__("Add at least one image.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("How should we use your images?", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    As,
+    Ss,
     {
       layout: "row",
       ariaLabel: window.wp.i18n.__("How should we use your images?", "structura"),
@@ -27219,7 +27389,7 @@ function CharacterIntake({
       ]
     }
   )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[360px]" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       ref: editor.register("name"),
       labelStyle: "prominent",
@@ -27239,7 +27409,7 @@ function CharacterIntake({
       }
     }
   )), /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       ref: editor.register("description"),
       labelStyle: "prominent",
@@ -27273,7 +27443,7 @@ function CharacterIntake({
       }
     }
   ), person ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Outfit", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    As,
+    Ss,
     {
       ariaLabel: window.wp.i18n.__("Outfit", "structura"),
       value: fields.outfit,
@@ -27298,7 +27468,7 @@ function CharacterIntake({
   )) : sheetPath && // The shared Switch and Checkbox set no margin on their description
   // `<p>`, so wp-admin's own `p { margin: 1em 0 }` would open a gap.
   /* @__PURE__ */ window.wp.element.createElement("div", { className: "[&_p]:m-0!" }, /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Keep its own drawing style", "structura"),
       description: name ? window.wp.i18n.sprintf(
@@ -27325,7 +27495,7 @@ function CharacterIntake({
       )
     },
     /* @__PURE__ */ window.wp.element.createElement("div", { className: "[&_p]:m-0!" }, /* @__PURE__ */ window.wp.element.createElement(
-      xi,
+      bi,
       {
         label: person ? window.wp.i18n.__("This is me, or I have this person’s permission", "structura") : window.wp.i18n.__("I own this artwork or have the right to use it", "structura"),
         description: person ? window.wp.i18n.__("We only draw real people who have agreed to it.", "structura") : window.wp.i18n.__(
@@ -27578,7 +27748,7 @@ function ZoomDialog({
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [open, current, total, onIndexChange, onClose]);
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose: close, size: "xl" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, { className: "flex flex-col max-sm:fixed max-sm:inset-0 max-sm:h-dvh max-sm:max-w-none max-sm:rounded-none max-sm:border-0 max-sm:p-4" }, item && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(de.Title, { className: "max-sm:text-[17px]" }, item.title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-[13px] text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose: close, size: "xl" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, { className: "flex flex-col max-sm:fixed max-sm:inset-0 max-sm:h-dvh max-sm:max-w-none max-sm:rounded-none max-sm:border-0 max-sm:p-4" }, item && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(ae.Title, { className: "max-sm:text-[17px]" }, item.title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-[13px] text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.sprintf(
     /* translators: 1: the image's position, 2: how many images there are */
     window.wp.i18n.__("%1$d of %2$d", "structura"),
     current + 1,
@@ -27774,7 +27944,7 @@ function RemoveCharacterDialog({
   if (!character) return null;
   const { name } = character;
   return /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: open,
       onClose: loading ? () => void 0 : onCancel,
@@ -27911,7 +28081,7 @@ function WhoSelector({
     "Keep the same character in every image, like you or your brand’s mascot.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { ref: groupRef }, /* @__PURE__ */ window.wp.element.createElement(
-    As,
+    Ss,
     {
       ariaLabel: title,
       value,
@@ -27949,7 +28119,7 @@ function WhoSelector({
   )), locked ? /* @__PURE__ */ window.wp.element.createElement(ReasonRow, { icon: /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 14 }) }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
     "A recurring character is part of paid plans. Nobody stays selected until you upgrade.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex flex-wrap items-center gap-x-3 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default", variant: "outline", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex flex-wrap items-center gap-x-3 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default", variant: "outline", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Paid plans", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: upgradeHref2,
@@ -28084,7 +28254,7 @@ const SERVER_REFUSALS = {
 const messageOf = (error, fallback) => characterErrorMessage(errorKeyOf(error)) ?? fallback;
 function useCharacterEditor(options) {
   const { bound, signature, signatureTakesCharacter: signatureTakesCharacter2, onNoStyle, signatureReady } = options;
-  const { errorToast, successToast } = vs();
+  const { errorToast, successToast } = ws();
   const presetId = bound?.presetId ?? "";
   const [removedLive, setRemovedLive] = window.wp.element.useState(void 0);
   const live = bound?.character && bound.character !== removedLive ? bound.character : void 0;
@@ -28622,6 +28792,7 @@ function snapshotOf(d2, selection, custom, isCreate) {
   return JSON.stringify({ label: d2.label, content: buildContent(d2, selection, custom, isCreate) });
 }
 const CHARACTER_MEDIA = ["illustration", "3d_render"];
+const tabFromSection = (section) => section === "video" ? "video" : "images";
 function useImagesResetOn() {
   const { data } = useUsageAnalytics();
   const cycle = data?.cycleUsage;
@@ -28670,6 +28841,8 @@ const VisualsPage = () => {
   const [draft, setDraft] = window.wp.element.useState(null);
   const [isPristine, setIsPristine] = window.wp.element.useState(true);
   const [confirmDelete, setConfirmDelete] = window.wp.element.useState(null);
+  const [switchOpen, setSwitchOpen] = window.wp.element.useState(false);
+  const [switchPending, setSwitchPending] = window.wp.element.useState(null);
   const [selection, setSelection] = window.wp.element.useState(houseSelection);
   const [custom, setCustom] = window.wp.element.useState(null);
   const [mode, setMode] = window.wp.element.useState("picker");
@@ -28734,6 +28907,10 @@ const VisualsPage = () => {
   const builderHeadingId = `${idBase}-builder`;
   const paletteHeadingId = `${idBase}-palette`;
   const previewHeadingId = `${idBase}-preview`;
+  const outputHeadingId = `${idBase}-output`;
+  const aiLabelHeadingId = `${idBase}-ai-label`;
+  const imagesPanelId = `${idBase}-images-panel`;
+  const videoPanelId = `${idBase}-video-panel`;
   const pendingFocus = window.wp.element.useRef(null);
   const setFocusTarget = (target) => {
     pendingFocus.current = target;
@@ -28752,14 +28929,30 @@ const VisualsPage = () => {
     node.focus();
   });
   const videoEligibility = useVideoStylingEligibility();
-  const [searchParams] = useSearchParams();
-  const videoSectionRef = window.wp.element.useRef(null);
+  const hasVideoTab = videoEligibility !== "unknown";
+  const [searchParams, setSearchParams] = useSearchParams();
+  const sectionParam = searchParams.get("section");
+  const [tab, setTab] = window.wp.element.useState(() => tabFromSection(sectionParam));
+  const [tabSection, setTabSection] = window.wp.element.useState(sectionParam);
+  if (sectionParam !== tabSection) {
+    setTabSection(sectionParam);
+    setTab(tabFromSection(sectionParam));
+  }
+  const shownTab = hasVideoTab ? tab : "images";
+  const showTab = (next) => {
+    setTab(next);
+    const params = new URLSearchParams(searchParams);
+    if (next === "video") params.set("section", "video");
+    else params.delete("section");
+    setSearchParams(params, { replace: true });
+  };
+  const [landedOnVideo] = window.wp.element.useState(sectionParam === "video");
+  const tabStripRef = window.wp.element.useRef(null);
   const [videoHighlight, setVideoHighlight] = window.wp.element.useState(false);
-  const wantsVideoAnchor = searchParams.get("section") === "video";
-  const videoSectionMounted = videoEligibility !== "unknown" && !!draft;
+  const videoSectionMounted = hasVideoTab && !!draft;
   window.wp.element.useEffect(() => {
-    if (!wantsVideoAnchor || !videoSectionMounted) return;
-    videoSectionRef.current?.scrollIntoView({
+    if (!landedOnVideo || !videoSectionMounted) return;
+    tabStripRef.current?.scrollIntoView({
       behavior: "smooth",
       block: "center"
     });
@@ -28769,7 +28962,7 @@ const VisualsPage = () => {
       clearTimeout(highlightOn);
       clearTimeout(highlightOff);
     };
-  }, [wantsVideoAnchor, videoSectionMounted]);
+  }, [landedOnVideo, videoSectionMounted]);
   const showOpenAIRatioHint = !isCloud && defaultImageProvider === "openai" && (draft?.aspect_ratio === "16:9" || draft?.aspect_ratio === "9:16");
   const upgradeHref2 = buildMarketingPricingUrl({
     intent: "unlock_visuals",
@@ -28877,8 +29070,16 @@ const VisualsPage = () => {
     setSelection(boundSelection ?? houseSelection());
     setMode("picker");
   };
+  const passesSaveChecks = (checks) => {
+    if (checks()) return true;
+    if (shownTab !== "images") {
+      window.wp.element.flushSync(() => showTab("images"));
+      checks();
+    }
+    return false;
+  };
   const handleSaveBound = async () => {
-    if (!character.validateForSave()) return;
+    if (!passesSaveChecks(() => character.validateForSave() && contentToSave() !== null)) return;
     const content = contentToSave();
     if (!draft || !content) return;
     try {
@@ -28903,6 +29104,7 @@ const VisualsPage = () => {
     }
   };
   const handleSaveAsNew = async () => {
+    if (!passesSaveChecks(() => contentToSave() !== null)) return;
     const content = contentToSave();
     if (!draft || !boundPreset || !content) return;
     try {
@@ -28926,12 +29128,12 @@ const VisualsPage = () => {
       if (result && result.palette.length > 0) {
         updateDraft({ palette: result.palette });
       } else {
-        gs.error(
+        vs.error(
           window.wp.i18n.__("Couldn’t read your site’s colors right now. Try again in a moment.", "structura")
         );
       }
     } catch (err) {
-      gs.error(humanizeSuggestionError(err, { isManagedAiPlan: isManagedPlan(plan) }));
+      vs.error(humanizeSuggestionError(err, { isManagedAiPlan: isManagedPlan(plan) }));
     } finally {
       setScanning(false);
     }
@@ -28973,6 +29175,41 @@ const VisualsPage = () => {
       setConfirmDelete(null);
     }
   };
+  const runSwitchAction = async (presetId, action, run) => {
+    setSwitchPending({ id: presetId, action });
+    try {
+      await run(presetId);
+      setSwitchOpen(false);
+    } catch {
+    } finally {
+      setSwitchPending(null);
+    }
+  };
+  const dateLocale = typeof document !== "undefined" ? document.documentElement.lang : "";
+  const switchRows = [...otherPresets].sort((a3, b2) => a3.updatedAt < b2.updatedAt ? 1 : -1).map((p2) => {
+    const curated = p2.signature?.kind === "curated" ? p2.signature.id : null;
+    const meta = curated ? getSignatureMeta(curated) : void 0;
+    const edited = $s(p2.updatedAt, dateLocale || void 0);
+    return {
+      id: p2.presetId,
+      name: p2.label,
+      thumbnailSrc: meta?.thumbnail.small,
+      thumbnailSrcSet: meta && `${meta.thumbnail.small} 1x, ${meta.thumbnail.large} 2x`,
+      look: curated ? isSignatureId(curated) ? signatureName(curated) : curated : p2.signature?.kind === "custom" ? p2.signature.name : window.wp.i18n.__("Free prompt", "structura"),
+      palette: p2.palette,
+      usage: p2.boundActivationCount > 0 ? window.wp.i18n.sprintf(
+        /* translators: %d: number of sites */
+        window.wp.i18n.__("Used by %d site(s)", "structura"),
+        p2.boundActivationCount
+      ) : edited ? window.wp.i18n.sprintf(
+        /* translators: %s: the day the preset was last edited, e.g. "Sep 12" */
+        window.wp.i18n.__("Not used · edited %s", "structura"),
+        edited
+      ) : window.wp.i18n.__("Not used", "structura"),
+      canDelete: p2.boundActivationCount === 0
+    };
+  });
+  const switchPresetButton = /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", className: "shrink-0", onClick: () => setSwitchOpen(true) }, /* @__PURE__ */ window.wp.element.createElement(ArrowLeftRight, { className: "size-3.5", "aria-hidden": "true" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1.5" }, window.wp.i18n.__("Switch preset", "structura")));
   const videoPatchFromSuggestion = (data) => {
     if (!data) return {};
     return {
@@ -28995,7 +29232,7 @@ const VisualsPage = () => {
     return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Visuals", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Image Generation & Optimization Engine", "structura")))), /* @__PURE__ */ window.wp.element.createElement(UnlicensedTeaser$1, null));
   }
   if (isLoadingPresets || !draft) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Calibrating Optics…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Calibrating Optics…", "structura"), size: "lg", padding: "lg" });
   }
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Visuals", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, boundPreset ? window.wp.i18n.sprintf(
     /* translators: %s: preset label */
@@ -29004,7 +29241,7 @@ const VisualsPage = () => {
   ) : window.wp.i18n.__("Image Generation & Optimization Engine", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { role: "status", className: "text-xs font-semibold text-amber-800 dark:text-amber-300" }, isDirty ? window.wp.i18n.__("Unsaved changes", "structura") : ""), !isShared && /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleSaveBound, disabled: isBusy, loading: isUpdating || isCreating }, /* @__PURE__ */ window.wp.element.createElement(Save, { className: "size-4" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-2" }, window.wp.i18n.__("Save Changes", "structura"))))), !boundPreset && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/60 p-4 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "mt-0.5 h-4 w-4 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-amber-900 dark:text-amber-300" }, window.wp.i18n.__("No visual preset bound to this site", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-amber-900/80 dark:text-amber-300/80" }, window.wp.i18n.__(
     "Image generation will fail until a preset is bound. Configure one below or pick an existing preset from the workspace library.",
     "structura"
-  )))), boundPreset && isShared && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/60 p-4 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "mt-0.5 h-4 w-4 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-amber-900 dark:text-amber-300" }, window.wp.i18n.sprintf(
+  )), otherPresets.length > 0 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-3" }, switchPresetButton))), boundPreset && isShared && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/60 p-4 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "mt-0.5 h-4 w-4 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-amber-900 dark:text-amber-300" }, window.wp.i18n.sprintf(
     /* translators: %d: number of other sites */
     window.wp.i18n.__("Used by %d other site(s) in this workspace", "structura"),
     boundPreset.boundActivationCount - 1
@@ -29034,8 +29271,8 @@ const VisualsPage = () => {
   )), characterMode && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-xs leading-relaxed text-amber-900/80 dark:text-amber-300/80" }, window.wp.i18n.__(
     "A copy is saved without the character, which stays with this preset.",
     "structura"
-  )))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-8 lg:grid-cols-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6 lg:col-span-2" }, /* @__PURE__ */ window.wp.element.createElement(yt, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[420px]" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  )))), /* @__PURE__ */ window.wp.element.createElement(wt, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-end justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[420px] min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       labelStyle: "prominent",
       label: window.wp.i18n.__("Preset name", "structura"),
@@ -29043,208 +29280,7 @@ const VisualsPage = () => {
       onChange: (e2) => updateDraft({ label: e2.target.value }),
       placeholder: window.wp.i18n.__("Site default", "structura")
     }
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" }), characterOffered && boundPreset && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
-    WhoSelector,
-    {
-      headingId: whoHeadingId,
-      value: character.appearance,
-      onChange: chooseAppearance,
-      locked: !characterOpen,
-      unavailable: presetsData?.characterAvailable === false,
-      savedAppearance: boundPreset.appearance ?? "nobody",
-      kept: character.appearance === "nobody" && character.live ? { name: character.live.name, kind: character.live.kind } : null,
-      onRemoveKept: character.openRemove,
-      upgradeHref: upgradeHref2,
-      groupRef: character.register("selector")
-    }
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" })), mode === "builder" && custom ? /* @__PURE__ */ window.wp.element.createElement(
-    SignatureBuilder,
-    {
-      headingId: builderHeadingId,
-      headingRef: builderHeadingRef,
-      nameRef,
-      fieldRefs,
-      draft: custom,
-      onUpdate: (update2) => {
-        setIsPristine(false);
-        setCustom((prev) => update2(prev ?? newCustomDraft(siteName)));
-      },
-      errors: customErrors,
-      onFieldEdited: (field) => setCustomErrors((prev) => {
-        if (!prev.has(field)) return prev;
-        const next = new Set(prev);
-        next.delete(field);
-        return next;
-      }),
-      onBack: () => {
-        setMode("picker");
-        setFocusTarget("custom-card");
-      },
-      draftProvider: defaultTextProvider,
-      draftSources,
-      media: characterMode ? CHARACTER_MEDIA : void 0
-    }
-  ) : /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": signatureHeadingId, className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    "h3",
-    {
-      id: signatureHeadingId,
-      className: "m-0! text-base font-bold tracking-tight text-neutral-900! dark:text-white!"
-    },
-    window.wp.i18n.__("Signature", "structura")
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Pick the look every image on this site shares. Examples are shown in neutral colors.",
-    "structura"
-  ))), characterMode && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(ReasonRow, { icon: /* @__PURE__ */ window.wp.element.createElement(Info, { size: 14 }) }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
-    "Only styles that can draw a character the same way every time are shown. Photo styles and Free prompt are hidden while a character is chosen.",
-    "structura"
-  ), !activeTakesCharacter && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, " ", window.wp.i18n.sprintf(
-    /* translators: %s: the current style's name, e.g. "Editorial reportage" */
-    window.wp.i18n.__(
-      "Your current style, %s, is one of them, so pick a new one here.",
-      "structura"
-    ),
-    activeName
-  )))), gridError && /* @__PURE__ */ window.wp.element.createElement(FieldError, { id: gridErrorId }, characterName ? window.wp.i18n.sprintf(
-    /* translators: %s: the character's name, e.g. "Lena" */
-    window.wp.i18n.__("Pick a style for %s before you save.", "structura"),
-    characterName
-  ) : window.wp.i18n.__("Pick one of these styles before you save.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
-    SignaturePicker,
-    {
-      labelledBy: signatureHeadingId,
-      signatures: characterMode ? characterSignatures() : orderedSignatures(),
-      selection: characterMode && !activeTakesCharacter ? null : selection,
-      bound: boundSelection,
-      plan,
-      pickId: characterMode ? void 0 : suggestion?.pick,
-      reason: characterMode ? void 0 : suggestion?.reason,
-      upgradeHref: upgradeHref2,
-      onSelect: selectSignature,
-      extras: characterMode ? {
-        custom: custom?.medium === "photography" ? null : custom,
-        onOpenBuilder: openBuilder,
-        ownDescription: window.wp.i18n.__(
-          "Set the technique, motifs and framing yourself, as an illustration or a 3D render.",
-          "structura"
-        )
-      } : {
-        custom,
-        onOpenBuilder: openBuilder,
-        onSelectFree: () => {
-          selectSignature({ kind: "free" });
-          setFocusTarget("free-prompt");
-        }
-      },
-      customCardRef,
-      groupRef: gridRef,
-      errorId: characterMode && gridError ? gridErrorId : void 0
-    }
-  ), characterMode && character.needsNewSheet && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ki,
-    {
-      ref: character.register("notice"),
-      state: "open",
-      lead: window.wp.i18n.sprintf(
-        /* translators: 1: the character's name, e.g. "Lena", 2: a style name, e.g. "Ink and fill" */
-        window.wp.i18n.__("%1$s was drawn in %2$s.", "structura"),
-        characterName,
-        oldSignatureName
-      ),
-      reason: window.wp.i18n.sprintf(
-        /* translators: 1: the newly picked style, 2: the style the sheet was drawn in */
-        window.wp.i18n.__(
-          "To use %1$s, approve a new character sheet drawn in it. Until then, Save keeps %2$s.",
-          "structura"
-        ),
-        activeName,
-        oldSignatureName
-      ),
-      primary: {
-        label: window.wp.i18n.sprintf(
-          /* translators: 1: the character's name, e.g. "Lena", 2: the newly picked style */
-          window.wp.i18n.__("Draw %1$s in %2$s · 1 image", "structura"),
-          characterName,
-          activeName
-        ),
-        onClick: character.drawForNewSignature
-      },
-      secondary: {
-        label: window.wp.i18n.sprintf(
-          /* translators: %s: the style the sheet was drawn in, e.g. "Ink and fill" */
-          window.wp.i18n.__("Keep %s", "structura"),
-          oldSignatureName
-        ),
-        onClick: keepSheetSignature
-      },
-      announcement: character.changeAnnounced ? window.wp.i18n.sprintf(
-        /* translators: 1: the character's name, e.g. "Lena", 2: the newly picked style */
-        window.wp.i18n.__("%1$s needs a new sheet for %2$s.", "structura"),
-        characterName,
-        activeName
-      ) : void 0
-    }
-  ), character.errors.change && /* @__PURE__ */ window.wp.element.createElement(FieldError, null, window.wp.i18n.sprintf(
-    /* translators: 1: the newly picked style, 2: the style the sheet was drawn in */
-    window.wp.i18n.__("Approve a sheet in %1$s first, or keep %2$s.", "structura"),
-    activeName,
-    oldSignatureName
-  ))), characterMode && noSheetNeeded && /* @__PURE__ */ window.wp.element.createElement(
-    "p",
-    {
-      role: "status",
-      className: "m-0! flex items-start gap-2 text-[12.5px] leading-[1.45] text-neutral-600 dark:text-neutral-300"
-    },
-    /* @__PURE__ */ window.wp.element.createElement(
-      CircleCheck,
-      {
-        size: 15,
-        "aria-hidden": "true",
-        className: "mt-px shrink-0 text-emerald-700 dark:text-emerald-400"
-      }
-    ),
-    character.effective?.reference === "asIs" ? window.wp.i18n.sprintf(
-      /* translators: %s: the character's name, e.g. "Lena" */
-      window.wp.i18n.__(
-        "%s uses your image as it is, so no new sheet is needed for this style.",
-        "structura"
-      ),
-      characterName
-    ) : window.wp.i18n.sprintf(
-      /* translators: %s: the character's name, e.g. "Pip" */
-      window.wp.i18n.__(
-        "%s keeps its own drawing style, so no new sheet is needed for this style.",
-        "structura"
-      ),
-      characterName
-    )
-  ), !characterMode && selection.kind === "free" && /* @__PURE__ */ window.wp.element.createElement(
-    Na,
-    {
-      ref: freePromptRef,
-      labelStyle: "prominent",
-      label: window.wp.i18n.__("Your prompt", "structura"),
-      description: window.wp.i18n.__(
-        "Describe the technique, recurring subjects and framing. We add your brand palette to it.",
-        "structura"
-      ),
-      placeholder: window.wp.i18n.__(
-        "Describe the look: technique, recurring subjects, framing, what to avoid",
-        "structura"
-      ),
-      rows: 6,
-      className: "font-mono",
-      value: draft.global_art_direction,
-      onChange: (e2) => updateDraft({ global_art_direction: e2.target.value })
-    }
-  )), characterMode && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-7 mb-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
-    CharacterSection,
-    {
-      editor: character,
-      signatureName: activeTakesCharacter ? activeName : null,
-      sheetSignatureName,
-      canEdit: characterOpen
-    }
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-7 mb-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
+  )), boundPreset && otherPresets.length > 0 && switchPresetButton), /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
     BrandPaletteField,
     {
       headingId: paletteHeadingId,
@@ -29253,26 +29289,345 @@ const VisualsPage = () => {
       scanning,
       onScan: handleScan
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
-    SignaturePreview,
-    {
-      headingId: previewHeadingId,
-      locked: !canUseSignatureLibrary(plan),
-      upgradeHref: upgradeHref2,
-      imagesResetOn,
-      buildRequest: previewRequest,
-      note: characterMode && character.shown !== "card" ? window.wp.i18n.__(
-        "Previews show the style without a character until a character sheet is approved.",
-        "structura"
-      ) : void 0
-    }
-  ), videoEligibility !== "unknown" && /* @__PURE__ */ window.wp.element.createElement(
+  ), hasVideoTab ? (
+    // The strip spans the card in two equal halves, as the head of both panels.
+    // Labels a size up so the full-width strip does not read thin; `!` because
+    // wp-admin's forms.css gives every button an inherited size and weight.
+    /* @__PURE__ */ window.wp.element.createElement("div", { ref: tabStripRef, className: "mt-8 mb-6" }, /* @__PURE__ */ window.wp.element.createElement(
+      Yr,
+      {
+        stretch: true,
+        className: "[&>[role=tab]]:py-2 [&>[role=tab]]:text-sm! [&>[role=tab]]:font-bold!",
+        "aria-label": window.wp.i18n.__("Visuals", "structura"),
+        value: shownTab,
+        onChange: (id) => showTab(id),
+        items: [
+          { id: "images", label: window.wp.i18n.__("Images", "structura"), controls: imagesPanelId },
+          { id: "video", label: window.wp.i18n.__("Video", "structura"), controls: videoPanelId }
+        ]
+      }
+    ))
+  ) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-7 mb-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
     "div",
     {
-      id: "video",
-      ref: videoSectionRef,
+      id: imagesPanelId,
+      role: hasVideoTab ? "tabpanel" : void 0,
+      "aria-label": hasVideoTab ? window.wp.i18n.__("Images", "structura") : void 0,
+      hidden: shownTab !== "images"
+    },
+    characterOffered && boundPreset && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
+      WhoSelector,
+      {
+        headingId: whoHeadingId,
+        value: character.appearance,
+        onChange: chooseAppearance,
+        locked: !characterOpen,
+        unavailable: presetsData?.characterAvailable === false,
+        savedAppearance: boundPreset.appearance ?? "nobody",
+        kept: character.appearance === "nobody" && character.live ? { name: character.live.name, kind: character.live.kind } : null,
+        onRemoveKept: character.openRemove,
+        upgradeHref: upgradeHref2,
+        groupRef: character.register("selector")
+      }
+    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" })),
+    mode === "builder" && custom ? /* @__PURE__ */ window.wp.element.createElement(
+      SignatureBuilder,
+      {
+        headingId: builderHeadingId,
+        headingRef: builderHeadingRef,
+        nameRef,
+        fieldRefs,
+        draft: custom,
+        onUpdate: (update2) => {
+          setIsPristine(false);
+          setCustom((prev) => update2(prev ?? newCustomDraft(siteName)));
+        },
+        errors: customErrors,
+        onFieldEdited: (field) => setCustomErrors((prev) => {
+          if (!prev.has(field)) return prev;
+          const next = new Set(prev);
+          next.delete(field);
+          return next;
+        }),
+        onBack: () => {
+          setMode("picker");
+          setFocusTarget("custom-card");
+        },
+        draftProvider: defaultTextProvider,
+        draftSources,
+        media: characterMode ? CHARACTER_MEDIA : void 0
+      }
+    ) : /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": signatureHeadingId, className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
+      "h3",
+      {
+        id: signatureHeadingId,
+        className: "m-0! text-base font-bold tracking-tight text-neutral-900! dark:text-white!"
+      },
+      window.wp.i18n.__("Signature", "structura")
+    ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+      "Pick the look every image on this site shares. Examples are shown in neutral colors.",
+      "structura"
+    ))), characterMode && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(ReasonRow, { icon: /* @__PURE__ */ window.wp.element.createElement(Info, { size: 14 }) }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
+      "Only styles that can draw a character the same way every time are shown. Photo styles and Free prompt are hidden while a character is chosen.",
+      "structura"
+    ), !activeTakesCharacter && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, " ", window.wp.i18n.sprintf(
+      /* translators: %s: the current style's name, e.g. "Editorial reportage" */
+      window.wp.i18n.__(
+        "Your current style, %s, is one of them, so pick a new one here.",
+        "structura"
+      ),
+      activeName
+    )))), gridError && /* @__PURE__ */ window.wp.element.createElement(FieldError, { id: gridErrorId }, characterName ? window.wp.i18n.sprintf(
+      /* translators: %s: the character's name, e.g. "Lena" */
+      window.wp.i18n.__("Pick a style for %s before you save.", "structura"),
+      characterName
+    ) : window.wp.i18n.__("Pick one of these styles before you save.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
+      SignaturePicker,
+      {
+        labelledBy: signatureHeadingId,
+        signatures: characterMode ? characterSignatures() : orderedSignatures(),
+        selection: characterMode && !activeTakesCharacter ? null : selection,
+        bound: boundSelection,
+        plan,
+        pickId: characterMode ? void 0 : suggestion?.pick,
+        reason: characterMode ? void 0 : suggestion?.reason,
+        upgradeHref: upgradeHref2,
+        onSelect: selectSignature,
+        extras: characterMode ? {
+          custom: custom?.medium === "photography" ? null : custom,
+          onOpenBuilder: openBuilder,
+          ownDescription: window.wp.i18n.__(
+            "Set the technique, motifs and framing yourself, as an illustration or a 3D render.",
+            "structura"
+          )
+        } : {
+          custom,
+          onOpenBuilder: openBuilder,
+          onSelectFree: () => {
+            selectSignature({ kind: "free" });
+            setFocusTarget("free-prompt");
+          }
+        },
+        customCardRef,
+        groupRef: gridRef,
+        errorId: characterMode && gridError ? gridErrorId : void 0
+      }
+    ), characterMode && character.needsNewSheet && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
+      Wi,
+      {
+        ref: character.register("notice"),
+        state: "open",
+        lead: window.wp.i18n.sprintf(
+          /* translators: 1: the character's name, e.g. "Lena", 2: a style name, e.g. "Ink and fill" */
+          window.wp.i18n.__("%1$s was drawn in %2$s.", "structura"),
+          characterName,
+          oldSignatureName
+        ),
+        reason: window.wp.i18n.sprintf(
+          /* translators: 1: the newly picked style, 2: the style the sheet was drawn in */
+          window.wp.i18n.__(
+            "To use %1$s, approve a new character sheet drawn in it. Until then, Save keeps %2$s.",
+            "structura"
+          ),
+          activeName,
+          oldSignatureName
+        ),
+        primary: {
+          label: window.wp.i18n.sprintf(
+            /* translators: 1: the character's name, e.g. "Lena", 2: the newly picked style */
+            window.wp.i18n.__("Draw %1$s in %2$s · 1 image", "structura"),
+            characterName,
+            activeName
+          ),
+          onClick: character.drawForNewSignature
+        },
+        secondary: {
+          label: window.wp.i18n.sprintf(
+            /* translators: %s: the style the sheet was drawn in, e.g. "Ink and fill" */
+            window.wp.i18n.__("Keep %s", "structura"),
+            oldSignatureName
+          ),
+          onClick: keepSheetSignature
+        },
+        announcement: character.changeAnnounced ? window.wp.i18n.sprintf(
+          /* translators: 1: the character's name, e.g. "Lena", 2: the newly picked style */
+          window.wp.i18n.__("%1$s needs a new sheet for %2$s.", "structura"),
+          characterName,
+          activeName
+        ) : void 0
+      }
+    ), character.errors.change && /* @__PURE__ */ window.wp.element.createElement(FieldError, null, window.wp.i18n.sprintf(
+      /* translators: 1: the newly picked style, 2: the style the sheet was drawn in */
+      window.wp.i18n.__("Approve a sheet in %1$s first, or keep %2$s.", "structura"),
+      activeName,
+      oldSignatureName
+    ))), characterMode && noSheetNeeded && /* @__PURE__ */ window.wp.element.createElement(
+      "p",
+      {
+        role: "status",
+        className: "m-0! flex items-start gap-2 text-[12.5px] leading-[1.45] text-neutral-600 dark:text-neutral-300"
+      },
+      /* @__PURE__ */ window.wp.element.createElement(
+        CircleCheck,
+        {
+          size: 15,
+          "aria-hidden": "true",
+          className: "mt-px shrink-0 text-emerald-700 dark:text-emerald-400"
+        }
+      ),
+      character.effective?.reference === "asIs" ? window.wp.i18n.sprintf(
+        /* translators: %s: the character's name, e.g. "Lena" */
+        window.wp.i18n.__(
+          "%s uses your image as it is, so no new sheet is needed for this style.",
+          "structura"
+        ),
+        characterName
+      ) : window.wp.i18n.sprintf(
+        /* translators: %s: the character's name, e.g. "Pip" */
+        window.wp.i18n.__(
+          "%s keeps its own drawing style, so no new sheet is needed for this style.",
+          "structura"
+        ),
+        characterName
+      )
+    ), !characterMode && selection.kind === "free" && /* @__PURE__ */ window.wp.element.createElement(
+      La,
+      {
+        ref: freePromptRef,
+        labelStyle: "prominent",
+        label: window.wp.i18n.__("Your prompt", "structura"),
+        description: window.wp.i18n.__(
+          "Describe the technique, recurring subjects and framing. We add your brand palette to it.",
+          "structura"
+        ),
+        placeholder: window.wp.i18n.__(
+          "Describe the look: technique, recurring subjects, framing, what to avoid",
+          "structura"
+        ),
+        rows: 6,
+        className: "font-mono",
+        value: draft.global_art_direction,
+        onChange: (e2) => updateDraft({ global_art_direction: e2.target.value })
+      }
+    )),
+    characterMode && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-7 mb-6 h-px bg-neutral-200 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement(
+      CharacterSection,
+      {
+        editor: character,
+        signatureName: activeTakesCharacter ? activeName : null,
+        sheetSignatureName,
+        canEdit: characterOpen
+      }
+    )),
+    /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-7 mb-6 h-px bg-neutral-200 dark:bg-neutral-800" }),
+    /* @__PURE__ */ window.wp.element.createElement(
+      SignaturePreview,
+      {
+        headingId: previewHeadingId,
+        locked: !canUseSignatureLibrary(plan),
+        upgradeHref: upgradeHref2,
+        imagesResetOn,
+        buildRequest: previewRequest,
+        note: characterMode && character.shown !== "card" ? window.wp.i18n.__(
+          "Previews show the style without a character until a character sheet is approved.",
+          "structura"
+        ) : void 0
+      }
+    ),
+    /* @__PURE__ */ window.wp.element.createElement("div", { className: "my-6 h-px bg-neutral-200 dark:bg-neutral-800" }),
+    /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": outputHeadingId, className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
+      "h3",
+      {
+        id: outputHeadingId,
+        className: "m-0! text-base font-bold tracking-tight text-neutral-900! dark:text-white!"
+      },
+      window.wp.i18n.__("Output", "structura")
+    ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+      "Every image gets alt text and an SEO-friendly filename automatically.",
+      "structura"
+    ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid max-w-2xl grid-cols-1 gap-4 sm:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
+      Tr,
+      {
+        options: aspectRatioOptions,
+        onValueChange: (val) => updateDraft({ aspect_ratio: val }),
+        value: draft.aspect_ratio
+      },
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Label, { labelStyle: "prominent" }, window.wp.i18n.__("Dimensions", "structura")),
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select dimensions...", "structura") }),
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, aspectRatioOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
+    ), showOpenAIRatioHint && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-3 flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50/60 p-3 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement(Info, { className: "mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-amber-900 dark:text-amber-300" }, draft.aspect_ratio === "16:9" ? window.wp.i18n.__(
+      "OpenAI image models don't support 16:9 natively — your images will be rendered at 3:2 (1536×1024), the closest landscape size. For exact 16:9, switch the image provider to Gemini.",
+      "structura"
+    ) : window.wp.i18n.__(
+      "OpenAI image models don't support 9:16 natively — your images will be rendered at 2:3 (1024×1536), the closest portrait size. For exact 9:16, switch the image provider to Gemini.",
+      "structura"
+    )))), /* @__PURE__ */ window.wp.element.createElement(
+      Tr,
+      {
+        disabled: !isPaidLicense,
+        onValueChange: (val) => updateDraft({ format: val }),
+        value: draft.format,
+        options: assetFormatOptions
+      },
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Label, { labelStyle: "prominent", className: "flex items-center gap-2" }, window.wp.i18n.__("Format", "structura"), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(He, { intent: "premium", variant: "solid", className: "px-2 text-[8px]" }, window.wp.i18n.__("Pro", "structura"))),
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select encoding...", "structura") }),
+      /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, assetFormatOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
+    )), /* @__PURE__ */ window.wp.element.createElement("div", { role: "group", "aria-labelledby": aiLabelHeadingId, className: "mt-3 max-w-2xl" }, /* @__PURE__ */ window.wp.element.createElement(
+      "h4",
+      {
+        id: aiLabelHeadingId,
+        className: "m-0! mb-3! text-sm font-bold text-neutral-900! dark:text-white!"
+      },
+      window.wp.i18n.__("AI label", "structura")
+    ), /* @__PURE__ */ window.wp.element.createElement(
+      ki,
+      {
+        label: window.wp.i18n.__("Label images as AI-generated", "structura"),
+        checked: !!draft.ai_label,
+        onChange: (checked) => updateDraft({ ai_label: checked })
+      }
+    ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-3! mb-0! text-xs leading-relaxed text-gray-600 dark:text-gray-300" }, window.wp.i18n.__(
+      "Adds the EU “AI generated” badge to the corner of every image we create with this preset. EU rules ask publishers to mark realistic AI images.",
+      "structura"
+    )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+      "Images that already exist are not changed. Regenerating an image applies the current setting.",
+      "structura"
+    )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-4 flex flex-wrap items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
+      hi,
+      {
+        variant: "black",
+        height: 18,
+        label: window.wp.i18n.__("EU “AI generated” badge", "structura"),
+        className: "dark:hidden"
+      }
+    ), /* @__PURE__ */ window.wp.element.createElement(
+      hi,
+      {
+        variant: "white",
+        height: 18,
+        label: window.wp.i18n.__("EU “AI generated” badge", "structura"),
+        className: "s-hidden dark:block"
+      }
+    ), /* @__PURE__ */ window.wp.element.createElement(
+      "a",
+      {
+        href: docsUrl("using/generated-posts/visuals#ai-label"),
+        target: "_blank",
+        rel: "noopener noreferrer",
+        className: "inline-flex items-center gap-1 text-xs text-gray-500 underline-offset-2 hover:text-gray-700 hover:underline dark:text-gray-400 dark:hover:text-gray-200"
+      },
+      window.wp.i18n.__("Learn more", "structura"),
+      /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "h-3 w-3" })
+    ))))
+  ), hasVideoTab && /* @__PURE__ */ window.wp.element.createElement(
+    "div",
+    {
+      id: videoPanelId,
+      role: "tabpanel",
+      "aria-label": window.wp.i18n.__("Video", "structura"),
+      hidden: shownTab !== "video",
       className: N(
-        "duration-normal mt-6 border-t border-gray-200 pt-6 transition-shadow dark:border-neutral-800",
+        "duration-normal transition-shadow",
         videoHighlight && "ring-brand-400/60 rounded-xl ring-2"
       )
     },
@@ -29314,118 +29669,29 @@ const VisualsPage = () => {
         )
       }
     ) : /* @__PURE__ */ window.wp.element.createElement(VideoStylingGateTeaser, { plan })
-  ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-6!" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "mt-0! mb-4! flex! items-center gap-2 text-[10px] font-bold text-gray-400 uppercase dark:text-gray-500" }, /* @__PURE__ */ window.wp.element.createElement(Maximize, { className: "h-3.5 w-3.5" }), window.wp.i18n.__("Output Dimensions", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    Tr,
+  )), /* @__PURE__ */ window.wp.element.createElement(
+    Ps,
     {
-      options: aspectRatioOptions,
-      onValueChange: (val) => updateDraft({ aspect_ratio: val }),
-      value: draft.aspect_ratio
-    },
-    /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select dimensions...", "structura") }),
-    /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, aspectRatioOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
-  ), showOpenAIRatioHint && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-3 flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50/60 p-3 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement(Info, { className: "mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-amber-900 dark:text-amber-300" }, draft.aspect_ratio === "16:9" ? window.wp.i18n.__(
-    "OpenAI image models don't support 16:9 natively — your images will be rendered at 3:2 (1536×1024), the closest landscape size. For exact 16:9, switch the image provider to Gemini.",
-    "structura"
-  ) : window.wp.i18n.__(
-    "OpenAI image models don't support 9:16 natively — your images will be rendered at 2:3 (1024×1536), the closest portrait size. For exact 9:16, switch the image provider to Gemini.",
-    "structura"
-  )))), /* @__PURE__ */ window.wp.element.createElement(
-    yt,
-    {
-      className: N(
-        "duration-normal p-6! transition-all",
-        !isPaidLicense && "pointer-events-none border-dashed border-gray-300 opacity-60 grayscale-[0.5]"
-      )
-    },
-    /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-[10px] font-bold text-gray-400 uppercase dark:text-gray-500" }, /* @__PURE__ */ window.wp.element.createElement(FileCode, { className: "h-3.5 w-3.5 text-emerald-500" }), window.wp.i18n.__("Format Encoding", "structura")), !isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "premium", variant: "solid", className: "px-2 text-[8px]" }, window.wp.i18n.__("Pro", "structura"))),
-    /* @__PURE__ */ window.wp.element.createElement(
-      Tr,
-      {
-        disabled: !isPaidLicense,
-        onValueChange: (val) => updateDraft({ format: val }),
-        value: draft.format,
-        options: assetFormatOptions
-      },
-      /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select encoding...", "structura") }),
-      /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, assetFormatOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
-    )
-  ), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-6!" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "mt-0! mb-4! flex! items-center gap-2 text-[10px] font-bold text-gray-400 uppercase dark:text-gray-500" }, /* @__PURE__ */ window.wp.element.createElement(Stamp, { className: "text-brand-500 h-3.5 w-3.5" }), window.wp.i18n.__("AI label", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
-    {
-      label: window.wp.i18n.__("Label images as AI-generated", "structura"),
-      checked: !!draft.ai_label,
-      onChange: (checked) => updateDraft({ ai_label: checked })
+      open: switchOpen,
+      onClose: () => setSwitchOpen(false),
+      rows: switchRows,
+      onUse: (id) => void runSwitchAction(id, "use", handleUseHere),
+      onDuplicate: (id) => void runSwitchAction(id, "duplicate", handleDuplicate),
+      onDelete: (id) => setConfirmDelete(otherPresets.find((p2) => p2.presetId === id) ?? null),
+      pending: switchPending,
+      labels: {
+        title: window.wp.i18n.__("Switch preset", "structura"),
+        close: window.wp.i18n.__("Close", "structura"),
+        search: window.wp.i18n.__("Search by name", "structura"),
+        useHere: window.wp.i18n.__("Use here", "structura"),
+        duplicate: window.wp.i18n.__("Duplicate to this site", "structura"),
+        delete: window.wp.i18n.__("Delete", "structura"),
+        palette: window.wp.i18n.__("Brand colors", "structura"),
+        empty: window.wp.i18n.__("No other presets in your library.", "structura"),
+        noMatches: window.wp.i18n.__("No presets match your search.", "structura")
+      }
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-3! mb-0! text-xs leading-relaxed text-gray-600 dark:text-gray-300" }, window.wp.i18n.__(
-    "Adds the EU “AI generated” badge to the corner of every image we create with this preset. EU rules ask publishers to mark realistic AI images.",
-    "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
-    "Images that already exist are not changed. Regenerating an image applies the current setting.",
-    "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-4 flex flex-wrap items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
-    ui,
-    {
-      variant: "black",
-      height: 18,
-      label: window.wp.i18n.__("EU “AI generated” badge", "structura"),
-      className: "dark:hidden"
-    }
-  ), /* @__PURE__ */ window.wp.element.createElement(
-    ui,
-    {
-      variant: "white",
-      height: 18,
-      label: window.wp.i18n.__("EU “AI generated” badge", "structura"),
-      className: "s-hidden dark:block"
-    }
-  ), /* @__PURE__ */ window.wp.element.createElement(
-    "a",
-    {
-      href: docsUrl("using/generated-posts/visuals#ai-label"),
-      target: "_blank",
-      rel: "noopener noreferrer",
-      className: "inline-flex items-center gap-1 text-xs text-gray-500 underline-offset-2 hover:text-gray-700 hover:underline dark:text-gray-400 dark:hover:text-gray-200"
-    },
-    window.wp.i18n.__("Learn more", "structura"),
-    /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "h-3 w-3" })
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-6!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-[10px] font-bold text-gray-400 uppercase dark:text-gray-500" }, /* @__PURE__ */ window.wp.element.createElement(SearchCheck, { className: "text-brand-500 h-3.5 w-3.5" }), window.wp.i18n.__("SEO Automation", "structura")), /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success", variant: "solid", className: "px-2 text-[8px]" }, window.wp.i18n.__("Always on", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
-    "Every generated image automatically gets accessible alt-text and a human-friendly, SEO-ready filename. No setup required.",
-    "structura"
-  ))))), otherPresets.length > 0 && /* @__PURE__ */ window.wp.element.createElement(yt, null, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! mb-4! flex! items-center gap-2 text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, /* @__PURE__ */ window.wp.element.createElement(Palette, { className: "text-brand-500 h-4 w-4" }), window.wp.i18n.__("Other presets in this workspace", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-6! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
-    "Use here binds this site to that preset (edits will propagate). Duplicate clones it into a new preset bound only to this site.",
-    "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "list-none space-y-3 p-0" }, otherPresets.map((p2) => /* @__PURE__ */ window.wp.element.createElement(
-    "li",
-    {
-      key: p2.presetId,
-      className: "flex flex-col gap-3 rounded-xl border border-gray-200 bg-gray-50 p-4 sm:flex-row sm:items-center sm:justify-between dark:border-neutral-800 dark:bg-neutral-950"
-    },
-    /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate text-sm font-medium text-gray-900 dark:text-white" }, p2.label), /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "outline", className: "text-[10px]" }, window.wp.i18n.sprintf(
-      /* translators: %d: number of sites */
-      window.wp.i18n.__("Used by %d site(s)", "structura"),
-      p2.boundActivationCount
-    ))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! line-clamp-2 text-xs text-gray-500 dark:text-gray-400" }, p2.signature?.kind === "curated" ? signatureName(p2.signature.id) : p2.signature?.kind === "custom" ? p2.signature.name : p2.globalArtDirection || window.wp.i18n.__("(no art direction)", "structura"))),
-    /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", onClick: () => handleUseHere(p2.presetId), disabled: isBusy }, window.wp.i18n.__("Use here", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-      Rr,
-      {
-        size: "sm",
-        variant: "secondary",
-        onClick: () => handleDuplicate(p2.presetId),
-        disabled: isBusy
-      },
-      /* @__PURE__ */ window.wp.element.createElement(Copy, { className: "size-3.5" }),
-      /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1.5" }, window.wp.i18n.__("Duplicate to this site", "structura"))
-    ), p2.boundActivationCount === 0 && /* @__PURE__ */ window.wp.element.createElement(
-      Rr,
-      {
-        size: "sm",
-        variant: "transparent",
-        onClick: () => setConfirmDelete(p2),
-        disabled: isBusy
-      },
-      /* @__PURE__ */ window.wp.element.createElement(Trash2, { className: "size-3.5" })
-    ))
-  )))), characterOffered && boundPreset && /* @__PURE__ */ window.wp.element.createElement(
+  ), characterOffered && boundPreset && /* @__PURE__ */ window.wp.element.createElement(
     RemoveCharacterDialog,
     {
       open: character.removeOpen,
@@ -29436,7 +29702,7 @@ const VisualsPage = () => {
       onConfirm: () => void character.confirmRemove()
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: !!confirmDelete,
       onClose: () => setConfirmDelete(null),
@@ -29498,7 +29764,7 @@ const useSettingsMutations = () => {
     }),
     onSuccess: (_data, vars) => {
       capture("settings_saved", { slice: vars.slice });
-      gs.success(window.wp.i18n.__("Settings synchronized.", "structura"));
+      vs.success(window.wp.i18n.__("Settings synchronized.", "structura"));
       queryClient2.invalidateQueries({ queryKey: settingsKeys.all });
     }
   });
@@ -29506,7 +29772,7 @@ const useSettingsMutations = () => {
     mutationFn: (vars) => window.wp.apiFetch({ path: "/structura/v1/keys", method: "POST", data: vars }),
     onSuccess: (_data, vars) => {
       capture("ai_key_saved", { provider: vars.provider });
-      gs.success(window.wp.i18n.__("API key secured.", "structura"));
+      vs.success(window.wp.i18n.__("API key secured.", "structura"));
       queryClient2.invalidateQueries({ queryKey: settingsKeys.all });
     }
   });
@@ -30181,7 +30447,7 @@ const useDisconnectProvider = () => {
       method: "DELETE"
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Provider disconnected successfully.", "structura"));
+      vs.success(window.wp.i18n.__("Provider disconnected successfully.", "structura"));
       queryClient2.invalidateQueries({ queryKey: settingsKeys.all });
     }
   });
@@ -30235,7 +30501,7 @@ const InstalledProviderCard = ({
         return /* @__PURE__ */ window.wp.element.createElement(Icon2, { size: 22 });
       })()
     ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! truncate text-sm leading-tight font-bold text-neutral-900 dark:text-neutral-100" }, name), !isCloud && providerRecommendationLabel(id) && /* @__PURE__ */ window.wp.element.createElement(pe, { label: providerRecommendationLabel(id) }), incomplete ? /* @__PURE__ */ window.wp.element.createElement(
-      ve,
+      ye,
       {
         title: window.wp.i18n.__(
           "Setup incomplete — select models in the provider settings",
@@ -30260,7 +30526,7 @@ const InstalledProviderCard = ({
         /* @__PURE__ */ window.wp.element.createElement(Icon2, { size: 10 }),
         cfg.label
       );
-    }), incomplete && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-300 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-700 uppercase dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { size: 9 }), window.wp.i18n.__("Incomplete Setup", "structura")), isDefaultText && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-600 uppercase dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(Star, { size: 9 }), window.wp.i18n.__("Default Text", "structura")), isDefaultImage && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-600 uppercase dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(Star, { size: 9 }), window.wp.i18n.__("Default Image", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-t border-neutral-100 pt-3 dark:border-neutral-800" }, isCloud ? /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1.5 text-[10px] font-medium text-emerald-600 dark:text-emerald-400" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { size: 12 }), window.wp.i18n.__("Managed by Structura Cloud", "structura")) : /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[10px] text-neutral-300 dark:text-neutral-600" }, maskedKey), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-1" }, latency !== null && /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "outline", intent: "secondary", className: "py-0 font-mono text-[9px]" }, latency, "ms"), !isCloud && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
+    }), incomplete && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-300 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-700 uppercase dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { size: 9 }), window.wp.i18n.__("Incomplete Setup", "structura")), isDefaultText && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-600 uppercase dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(Star, { size: 9 }), window.wp.i18n.__("Default Text", "structura")), isDefaultImage && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[9px] font-bold text-amber-600 uppercase dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-400" }, /* @__PURE__ */ window.wp.element.createElement(Star, { size: 9 }), window.wp.i18n.__("Default Image", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-t border-neutral-100 pt-3 dark:border-neutral-800" }, isCloud ? /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1.5 text-[10px] font-medium text-emerald-600 dark:text-emerald-400" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { size: 12 }), window.wp.i18n.__("Managed by Structura Cloud", "structura")) : /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[10px] text-neutral-300 dark:text-neutral-600" }, maskedKey), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-1" }, latency !== null && /* @__PURE__ */ window.wp.element.createElement(He, { variant: "outline", intent: "secondary", className: "py-0 font-mono text-[9px]" }, latency, "ms"), !isCloud && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
       Rr,
       {
         variant: "secondary",
@@ -30290,7 +30556,7 @@ const InstalledProviderCard = ({
       /* @__PURE__ */ window.wp.element.createElement(Trash2, { className: "size-3 text-red-500" })
     )))))
   ), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: confirmOpen,
       variant: "danger",
@@ -30396,7 +30662,7 @@ const effectiveTier = (provider, capability, storedTier2, storedModel) => {
 };
 const useSaveKey = () => {
   const queryClient2 = useQueryClient();
-  const { successToast } = vs();
+  const { successToast } = ws();
   return useMutation({
     mutationFn: (data) => window.wp.apiFetch({
       path: "/structura/v1/keys",
@@ -30432,7 +30698,7 @@ const useRefreshModels = () => {
 };
 const useUpdateAiSettings = () => {
   const queryClient2 = useQueryClient();
-  const { successToast, errorToast } = vs();
+  const { successToast, errorToast } = ws();
   return useMutation({
     mutationFn: (data) => window.wp.apiFetch({
       path: "/structura/v1/settings",
@@ -30660,7 +30926,7 @@ const ProviderSetupWizard = ({
     setTestFailure(null);
     onClose();
   };
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose: handleClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center justify-center gap-1" }, STEPS.map((s2, i2) => {
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose: handleClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center justify-center gap-1" }, STEPS.map((s2, i2) => {
     const isActive = s2 === step;
     const isComplete = i2 < currentStepIndex;
     return /* @__PURE__ */ window.wp.element.createElement("div", { key: s2, className: "flex items-center gap-1" }, i2 > 0 && /* @__PURE__ */ window.wp.element.createElement(
@@ -30713,7 +30979,7 @@ const ProviderSetupWizard = ({
     "Your key is encrypted with AES-256-CBC and never leaves your server.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("API Key", "structura"),
       type: "password",
@@ -30738,7 +31004,7 @@ const ProviderSetupWizard = ({
         "That looks like a web address, not an API key. Paste the key itself from your provider's dashboard.",
         "structura"
       ) : testFailure ? testFailure.providerMessage ? /* @__PURE__ */ window.wp.element.createElement(
-        Ps,
+        js,
         {
           text: testFailure.providerMessage,
           newTabLabel: window.wp.i18n.__("(opens in a new tab)", "structura")
@@ -30797,14 +31063,14 @@ const ProviderSetupWizard = ({
     "New campaigns will use default providers automatically. You can override per campaign.",
     "structura"
   )), hasText && /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Default for text generation", "structura"),
       checked: setDefaultText,
       onChange: setSetDefaultText
     }
   ), imageEnabled && /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Default for image generation", "structura"),
       checked: setDefaultImage,
@@ -30813,7 +31079,7 @@ const ProviderSetupWizard = ({
   )), noModelsAvailable && /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-amber-100 bg-amber-50/50 p-4 text-center dark:border-amber-900/30 dark:bg-amber-950/20" }, isRefreshing ? /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 14, className: "mx-auto mb-1.5 animate-spin text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-600 dark:text-amber-400" }, window.wp.i18n.__("Refreshing model catalog…", "structura"))) : /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2 text-xs text-amber-600 dark:text-amber-400" }, window.wp.i18n.__(
     "No models available for this provider yet. The model catalog may need to sync.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", onClick: () => refreshModels() }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 12, className: "mr-1.5" }), window.wp.i18n.__("Refresh Models", "structura")))))), /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex w-full items-center justify-between" }, currentStepIndex > 0 && !isConnected ? /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: goBack }, /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Back", "structura")) : /* @__PURE__ */ window.wp.element.createElement("div", null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: handleClose }, window.wp.i18n.__("Cancel", "structura")), step === "intro" && /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "accent", onClick: goNext }, window.wp.i18n.__("Get Started", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-1.5" })), step === "key" && /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", onClick: () => refreshModels() }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 12, className: "mr-1.5" }), window.wp.i18n.__("Refresh Models", "structura")))))), /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex w-full items-center justify-between" }, currentStepIndex > 0 && !isConnected ? /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: goBack }, /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Back", "structura")) : /* @__PURE__ */ window.wp.element.createElement("div", null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: handleClose }, window.wp.i18n.__("Cancel", "structura")), step === "intro" && /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "accent", onClick: goNext }, window.wp.i18n.__("Get Started", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-1.5" })), step === "key" && /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "accent",
@@ -30841,7 +31107,7 @@ const RecommendedModelSwitch = ({
   showChip,
   explain = false
 }) => /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5 rounded-xl border border-neutral-100 bg-neutral-50/50 p-3 dark:border-neutral-800 dark:bg-neutral-800/30" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-sm font-medium text-neutral-700 dark:text-neutral-200" }, window.wp.i18n.__("Use recommended model", "structura")), showChip && /* @__PURE__ */ window.wp.element.createElement(pe, { label: recommendedWord() })), /* @__PURE__ */ window.wp.element.createElement(
-  fi,
+  ki,
   {
     hiddenLabel: true,
     label: window.wp.i18n.__("Use recommended model", "structura"),
@@ -30864,7 +31130,7 @@ const useWorkspaceKeysQuery = () => {
 };
 const useBindWorkspaceKey = () => {
   const queryClient2 = useQueryClient();
-  const { successToast } = vs();
+  const { successToast } = ws();
   return useMutation({
     mutationFn: (data) => window.wp.apiFetch({
       path: "/structura/v1/keys/bind",
@@ -30941,7 +31207,7 @@ const WorkspaceKeysPicker = ({ providerLabels }) => {
   return /* @__PURE__ */ window.wp.element.createElement("section", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Library, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-[11px] font-black tracking-widest text-neutral-500 uppercase" }, window.wp.i18n.__("Use a key from this workspace", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     'Keys saved on other sites in this workspace. Click "Use here" to bind one of them to this site without re-entering the key.',
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "divide-y divide-neutral-100 p-0! dark:divide-neutral-800" }, candidates.map((c2) => /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "divide-y divide-neutral-100 p-0! dark:divide-neutral-800" }, candidates.map((c2) => /* @__PURE__ */ window.wp.element.createElement(
     CandidateRow,
     {
       key: c2.credId,
@@ -30991,7 +31257,7 @@ const CandidateRow = ({
     ) : /* @__PURE__ */ window.wp.element.createElement(Logo, { size: 12, className: visual.color }),
     providerName
   ), /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1 truncate text-sm font-semibold text-neutral-900 dark:text-neutral-100" }, decodeEntities(credential.label)), credential.boundActivationCount > 0 && /* @__PURE__ */ window.wp.element.createElement(
-    Be,
+    He,
     { variant: "outline", className: "shrink-0 text-[10px]" },
     /* translators: %d: number of sites */
     window.wp.i18n.__("Used on", "structura"),
@@ -31035,7 +31301,7 @@ const AiEngine = () => {
     return /* @__PURE__ */ window.wp.element.createElement(Navigate, { to: "/", replace: true });
   }
   if (isLoading || !settings || !catalog || !providers || !defaults) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Syncing AI Vault…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Syncing AI Vault…", "structura"), size: "lg", padding: "lg" });
   }
   const openWizard = (id, reconfigure = false) => {
     const meta = catalog[id];
@@ -31058,7 +31324,7 @@ const AiEngine = () => {
     });
   };
   return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("AI Engine", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Provider Management", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "hidden items-center gap-2 sm:flex" }, /* @__PURE__ */ window.wp.element.createElement(
-    Be,
+    He,
     {
       variant: "outline",
       intent: connectedTextCount > 0 ? "success" : "secondary",
@@ -31067,7 +31333,7 @@ const AiEngine = () => {
     /* @__PURE__ */ window.wp.element.createElement(Type, { size: 12 }),
     /* @__PURE__ */ window.wp.element.createElement("span", null, connectedTextCount, " ", window.wp.i18n.__("Text", "structura"))
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Be,
+    He,
     {
       variant: "outline",
       intent: connectedImageCount > 0 ? "success" : "secondary",
@@ -31075,7 +31341,7 @@ const AiEngine = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Image, { size: 12 }),
     /* @__PURE__ */ window.wp.element.createElement("span", null, connectedImageCount, " ", window.wp.i18n.__("Image", "structura"))
-  )), !isCloud && /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "success", className: "py-1" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "mr-2 size-4" }), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("AES-256-CBC Encrypted", "structura"))))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("section", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 14, className: "text-emerald-500" }), /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-[11px] font-black tracking-widest text-neutral-500 uppercase" }, window.wp.i18n.__("Your Providers", "structura"))), installed.length > 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, installed.map((id) => {
+  )), !isCloud && /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "success", className: "py-1" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "mr-2 size-4" }), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("AES-256-CBC Encrypted", "structura"))))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("section", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 14, className: "text-emerald-500" }), /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-[11px] font-black tracking-widest text-neutral-500 uppercase" }, window.wp.i18n.__("Your Providers", "structura"))), installed.length > 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, installed.map((id) => {
     const meta = catalog[id];
     const status = providers[id];
     if (!meta || !status) return null;
@@ -31225,10 +31491,10 @@ const usePublicSiteProfileMutation = () => {
     }),
     onSuccess: (data) => {
       queryClient2.setQueryData(settingsKeys.publicSiteProfile(), data);
-      gs.success(window.wp.i18n.__("Public website settings saved.", "structura"));
+      vs.success(window.wp.i18n.__("Public website settings saved.", "structura"));
     },
     onError: (err) => {
-      gs.error(
+      vs.error(
         err?.message ?? window.wp.i18n.__("Could not save public website settings. Please try again.", "structura")
       );
     }
@@ -31339,13 +31605,13 @@ const useVideoRetryMutation = () => {
       data: { job_id: jobId }
     }),
     onSuccess: () => {
-      gs.success(
+      vs.success(
         window.wp.i18n.__("Render restarted — it will appear here in a few minutes.", "structura")
       );
       void queryClient2.invalidateQueries({ queryKey: channelKeys.events() });
     },
     onError: (error) => {
-      gs.error(
+      vs.error(
         error instanceof Error && error.message ? error.message : window.wp.i18n.__("Could not restart the render. Please try again.", "structura")
       );
     }
@@ -31358,7 +31624,7 @@ const CaptionPackage = ({ packages }) => {
     // `@max-[…]` variants respond to the nearest ANCESTOR container, so
     // the queried element can't be the container itself.
     /* @__PURE__ */ window.wp.element.createElement("div", { className: "@container mt-3 min-w-0" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl bg-neutral-50 p-3.5 ring-1 ring-neutral-200/60 @max-[480px]:p-3 dark:bg-white/[.03] dark:ring-white/[.06]" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center justify-between gap-x-3 gap-y-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Suggested captions", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-      Xr,
+      Yr,
       {
         size: "xs",
         value: active,
@@ -31549,7 +31815,7 @@ const useChannelConnectionMutations = () => {
         integration_id: input.integration_id,
         auth_type: "webhook"
       });
-      gs.success(window.wp.i18n.__("Channel connected.", "structura"));
+      vs.success(window.wp.i18n.__("Channel connected.", "structura"));
       invalidate();
     }
   });
@@ -31564,7 +31830,7 @@ const useChannelConnectionMutations = () => {
         integration_id: input.integration_id,
         auth_type: "credential"
       });
-      gs.success(window.wp.i18n.__("Channel connected.", "structura"));
+      vs.success(window.wp.i18n.__("Channel connected.", "structura"));
       invalidate();
     }
   });
@@ -31594,7 +31860,7 @@ const useChannelConnectionMutations = () => {
       data: input
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Settings saved.", "structura"));
+      vs.success(window.wp.i18n.__("Settings saved.", "structura"));
       invalidate();
     }
   });
@@ -31605,7 +31871,7 @@ const useChannelConnectionMutations = () => {
     }),
     onSuccess: () => {
       capture("channel_disconnected");
-      gs.success(window.wp.i18n.__("Channel disconnected.", "structura"));
+      vs.success(window.wp.i18n.__("Channel disconnected.", "structura"));
       invalidate();
     }
   });
@@ -31755,12 +32021,12 @@ function PropertyTypeLine({
 }
 function GscPermissionBadge({ level }) {
   if (level === "siteOwner") {
-    return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Owner", "structura"));
+    return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Owner", "structura"));
   }
   if (level === "siteFullUser") {
-    return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success" }, /* @__PURE__ */ window.wp.element.createElement(Check, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Full access", "structura"));
+    return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success" }, /* @__PURE__ */ window.wp.element.createElement(Check, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Full access", "structura"));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default" }, /* @__PURE__ */ window.wp.element.createElement(Eye, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Restricted — read-only, enough for Structura", "structura"));
+  return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default" }, /* @__PURE__ */ window.wp.element.createElement(Eye, { size: 10, "aria-hidden": true }), window.wp.i18n.__("Restricted — read-only, enough for Structura", "structura"));
 }
 function GscAccountRow({
   email,
@@ -31880,9 +32146,9 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     );
     try {
       await navigator.clipboard.writeText(request);
-      gs.success(window.wp.i18n.__("Request copied to your clipboard.", "structura"));
+      vs.success(window.wp.i18n.__("Request copied to your clipboard.", "structura"));
     } catch {
-      gs.error(window.wp.i18n.__("Couldn't copy to the clipboard — please try again.", "structura"));
+      vs.error(window.wp.i18n.__("Couldn't copy to the clipboard — please try again.", "structura"));
     }
   };
   const title = view === "auto_matched" ? window.wp.i18n.__("Connect Search Console", "structura") : view === "picker" ? window.wp.i18n.__("Choose your property", "structura") : view === "no_property" ? window.wp.i18n.__("One step first: verify your site with Google", "structura") : window.wp.i18n.__("You need more access to this property", "structura");
@@ -31908,7 +32174,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     /* @__PURE__ */ window.wp.element.createElement(Mono, null, flow.googleEmail),
     /* @__PURE__ */ window.wp.element.createElement(Mono, null, siteHost)
   ) : window.wp.i18n.__("This property exists, but your account can't read its data yet.", "structura");
-  const errorAlert = inlineError ? /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { "aria-hidden": true }), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, inlineError)) : null;
+  const errorAlert = inlineError ? /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { "aria-hidden": true }), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, inlineError)) : null;
   const accountRow = flow.googleEmail ? /* @__PURE__ */ window.wp.element.createElement(GscAccountRow, { email: flow.googleEmail, onSwitch: () => void switchAccount(), disabled: busy }) : null;
   const spinnerBody = /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center gap-3 py-10", role: "status" }, /* @__PURE__ */ window.wp.element.createElement(vt, { size: "md" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Checking your Search Console properties…", "structura")));
   const confirmBody = /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3" }, accountRow, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-neutral-200 px-3.5 py-3 dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
@@ -31951,7 +32217,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
             className: "mt-0.5!size-4 checked:border-brand-600 checked:bg-brand-600 focus-visible:ring-brand-500 dark:checked:border-brand-400 dark:checked:bg-brand-400 mb-0! shrink-0 appearance-none rounded-full border-2 border-neutral-300 bg-white focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:outline-none dark:border-neutral-600 dark:bg-neutral-800"
           }
         ),
-        /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200" }, property.siteUrl), isBest && /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "indigo" }, window.wp.i18n.__("Best match", "structura"))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-1 block text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(PropertyTypeLine, { siteUrl: property.siteUrl, siteHost })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-1.5 block" }, /* @__PURE__ */ window.wp.element.createElement(GscPermissionBadge, { level: property.permissionLevel })))
+        /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200" }, property.siteUrl), isBest && /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo" }, window.wp.i18n.__("Best match", "structura"))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-1 block text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(PropertyTypeLine, { siteUrl: property.siteUrl, siteHost })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-1.5 block" }, /* @__PURE__ */ window.wp.element.createElement(GscPermissionBadge, { level: property.permissionLevel })))
       );
     })
   ), errorAlert);
@@ -31994,7 +32260,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-semibold" }, window.wp.i18n.__("Settings → Users and permissions", "structura"))
   ))), errorAlert, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__("Or connect with a Google account that already has access.", "structura")), accountRow);
   const body = busy ? spinnerBody : view === "auto_matched" ? confirmBody : view === "picker" ? pickerBody : view === "no_property" ? noPropertyBody : insufficientBody;
-  const footer = view === "auto_matched" ? /* @__PURE__ */ window.wp.element.createElement(de.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
+  const footer = view === "auto_matched" ? /* @__PURE__ */ window.wp.element.createElement(ae.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "transparent",
@@ -32018,7 +32284,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Check, { size: 14, "aria-hidden": true }),
     window.wp.i18n.__("Confirm & connect", "structura")
-  )) : view === "picker" ? /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement(
+  )) : view === "picker" ? /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "secondary",
@@ -32045,7 +32311,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Check, { size: 14, "aria-hidden": true }),
     window.wp.i18n.__("Connect property", "structura")
-  )) : view === "no_property" ? /* @__PURE__ */ window.wp.element.createElement(de.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
+  )) : view === "no_property" ? /* @__PURE__ */ window.wp.element.createElement(ae.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "secondary",
@@ -32056,7 +32322,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     },
     /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { size: 14, "aria-hidden": true }),
     window.wp.i18n.__("Open Search Console", "structura")
-  ), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", size: "sm", disabled: busy, onClick: () => void refresh() }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, "aria-hidden": true }), window.wp.i18n.__("I've verified — check again", "structura"))) : /* @__PURE__ */ window.wp.element.createElement(de.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", size: "sm", disabled: busy, onClick: () => void refresh() }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, "aria-hidden": true }), window.wp.i18n.__("I've verified — check again", "structura"))) : /* @__PURE__ */ window.wp.element.createElement(ae.Footer, { className: "sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "transparent",
@@ -32067,7 +32333,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
     /* @__PURE__ */ window.wp.element.createElement(Copy, { size: 14, "aria-hidden": true }),
     window.wp.i18n.__("Copy request for the owner", "structura")
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col-reverse gap-3 sm:flex-row" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", disabled: busy, onClick: onClose }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", size: "sm", disabled: busy, onClick: () => void refresh() }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, "aria-hidden": true }), window.wp.i18n.__("Try again", "structura"))));
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(
     "button",
     {
       type: "button",
@@ -32076,7 +32342,7 @@ const GscConnectModal = ({ connection, open, onClose }) => {
       className: "focus-visible:ring-brand-400 absolute top-4 right-4 inline-flex size-8 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 focus:outline-none focus-visible:ring-2 dark:text-neutral-400 dark:hover:bg-neutral-700/60 dark:hover:text-neutral-200"
     },
     /* @__PURE__ */ window.wp.element.createElement(X, { size: 16 })
-  ), /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement(de.Title, { className: "flex! items-center gap-2 text-base!" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 20, className: "shrink-0" }), title), /* @__PURE__ */ window.wp.element.createElement(de.Description, { className: "mt-1.5 text-[13px] leading-relaxed" }, description)), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, body), footer));
+  ), /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement(ae.Title, { className: "flex! items-center gap-2 text-base!" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 20, className: "shrink-0" }), title), /* @__PURE__ */ window.wp.element.createElement(ae.Description, { className: "mt-1.5 text-[13px] leading-relaxed" }, description)), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, body), footer));
 };
 const BRAND_MONOGRAMS = {
   "slack-webhook": {
@@ -32145,7 +32411,7 @@ const IntegrationIcon = ({
         ),
         "aria-hidden": true
       },
-      /* @__PURE__ */ window.wp.element.createElement(Ms, { className: "h-[55%] w-[55%]" })
+      /* @__PURE__ */ window.wp.element.createElement(Fs, { className: "h-[55%] w-[55%]" })
     );
   }
   if (integrationId === GSC_INTEGRATION_ID) {
@@ -32249,16 +32515,16 @@ function StateBadge({
 }) {
   switch (state) {
     case "rendering":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "indigo", variant: "solid", dotPulse: true }, window.wp.i18n.__("Rendering", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo", variant: "solid", dotPulse: true }, window.wp.i18n.__("Rendering", "structura"));
     case "ready":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success", variant: "solid" }, window.wp.i18n.__("Ready", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success", variant: "solid" }, window.wp.i18n.__("Ready", "structura"));
     case "expired":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default", variant: "solid" }, window.wp.i18n.__("Expired", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default", variant: "solid" }, window.wp.i18n.__("Expired", "structura"));
     case "skipped_quota":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Skipped", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Skipped", "structura"));
     case "failed":
     default:
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "destructive", variant: "solid" }, window.wp.i18n.__("Failed", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "destructive", variant: "solid" }, window.wp.i18n.__("Failed", "structura"));
   }
 }
 function StateBody({
@@ -32366,7 +32632,7 @@ function ReadyBody({ job, event }) {
     /* @__PURE__ */ window.wp.element.createElement(RotateCcw, { size: 14, className: "mr-1.5", "aria-hidden": true }),
     retry.isPending ? window.wp.i18n.__("Regenerating…", "structura") : window.wp.i18n.__("Regenerate", "structura")
   )), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: regenerateOpen,
       onClose: () => setRegenerateOpen(false),
@@ -32391,7 +32657,7 @@ function ReadyBody({ job, event }) {
       confirmButtonProps: { label: window.wp.i18n.__("Regenerate", "structura") }
     }
   ), job.downloadUrl && /* @__PURE__ */ window.wp.element.createElement(
-    Hl,
+    Vl,
     {
       open: previewOpen,
       onClose: () => setPreviewOpen(false),
@@ -32557,7 +32823,7 @@ const ChannelEventRow = ({ event }) => {
     /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { size: 12 })
   )), hasResults ? /* @__PURE__ */ window.wp.element.createElement("ul", { className: "mt-2 flex flex-wrap items-center gap-2" }, resultEntries.map(([rowKey, result]) => {
     const integrationId = result.integrationId ?? rowKey;
-    return /* @__PURE__ */ window.wp.element.createElement("li", { key: rowKey, className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: statusIntent(result.status), variant: "solid" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-semibold" }, integrationId), /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1 opacity-80" }, statusLabel(result.status))), result.externalUrl && /* @__PURE__ */ window.wp.element.createElement(
+    return /* @__PURE__ */ window.wp.element.createElement("li", { key: rowKey, className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: statusIntent(result.status), variant: "solid" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-semibold" }, integrationId), /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-1 opacity-80" }, statusLabel(result.status))), result.externalUrl && /* @__PURE__ */ window.wp.element.createElement(
       "a",
       {
         href: result.externalUrl,
@@ -32605,9 +32871,9 @@ const ChannelsSubNav = () => /* @__PURE__ */ window.wp.element.createElement(
   /* @__PURE__ */ window.wp.element.createElement(Tab$1, { to: "/channels/activity", icon: /* @__PURE__ */ window.wp.element.createElement(Activity, { size: 14 }) }, window.wp.i18n.__("Activity", "structura"))
 );
 const VideoFirstRunEmptyState = () => /* @__PURE__ */ window.wp.element.createElement(
-  jl,
+  Ol,
   {
-    icon: /* @__PURE__ */ window.wp.element.createElement(Ms, { className: "h-6 w-6" }),
+    icon: /* @__PURE__ */ window.wp.element.createElement(Fs, { className: "h-6 w-6" }),
     title: window.wp.i18n.__("Your first video is on its way", "structura"),
     description: window.wp.i18n.__(
       "It will appear here after your next post publishes. Rendering takes a few minutes — you’ll see live progress.",
@@ -32619,7 +32885,7 @@ const VideoFirstRunEmptyState = () => /* @__PURE__ */ window.wp.element.createEl
 const VideoUpgradeGate = () => {
   const domain = typeof window !== "undefined" ? window.location.hostname : void 0;
   return /* @__PURE__ */ window.wp.element.createElement(
-    jl,
+    Ol,
     {
       icon: /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 22 }),
       title: window.wp.i18n.__("Video is included with Cloud", "structura"),
@@ -32649,7 +32915,7 @@ const ChannelsActivityPage = () => {
     (connection) => connection.integrationId === VIDEO_INTEGRATION_ID && connection.status === "connected"
   );
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(ChannelsSubNav, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-6 w-48" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-4 w-80" })), /* @__PURE__ */ window.wp.element.createElement(
+    return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(ChannelsSubNav, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-6 w-48" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-4 w-80" })), /* @__PURE__ */ window.wp.element.createElement(
       "ul",
       {
         className: "m-0! list-none space-y-3 p-0!",
@@ -32662,7 +32928,7 @@ const ChannelsActivityPage = () => {
           key: i2,
           className: "rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm dark:border-neutral-700 dark:bg-neutral-800"
         },
-        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1 space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-4 w-2/3" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-1/3" })), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-5 w-16 rounded-full" }))
+        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1 space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-4 w-2/3" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-1/3" })), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-5 w-16 rounded-full" }))
       ))
     )));
   }
@@ -32682,7 +32948,7 @@ const ChannelsActivityPage = () => {
     "Every time Structura publishes a post, the cloud dispatcher records what it sent to each connected channel. The 25 most recent events are shown here.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(Rr, { asChild: true, variant: "primary", size: "sm", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Link$2, { to: "/channels/connections" }, /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Connect a channel", "structura")))), list.length === 0 && hasVideoConnection ? /* @__PURE__ */ window.wp.element.createElement(VideoFirstRunEmptyState, null) : list.length === 0 ? /* @__PURE__ */ window.wp.element.createElement(
-    jl,
+    Ol,
     {
       icon: /* @__PURE__ */ window.wp.element.createElement(Inbox, { size: 22 }),
       title: window.wp.i18n.__("No channel events yet", "structura"),
@@ -32820,8 +33086,8 @@ const ChannelConnectionRow = ({
     // The exhausted state outranks the green "Connected" pill —
     // the row's most useful fact is now "why did my post get
     // skipped". Real error statuses still win over quota.
-    /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Quota reached", "structura"))
-  ) : /* @__PURE__ */ window.wp.element.createElement(Be, { intent, variant: "solid" }, connectionStatusLabel(connection.status)), onEdit && connection.connectionId && /* @__PURE__ */ window.wp.element.createElement(
+    /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Quota reached", "structura"))
+  ) : /* @__PURE__ */ window.wp.element.createElement(He, { intent, variant: "solid" }, connectionStatusLabel(connection.status)), onEdit && connection.connectionId && /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "transparent",
@@ -32851,7 +33117,7 @@ const ChannelConnectionRow = ({
     },
     connection.lastError.message
   ), isVideo && videoQuota && /* @__PURE__ */ window.wp.element.createElement(
-    hi,
+    xi,
     {
       className: "mt-4 max-w-xs",
       used: videoQuota.used,
@@ -32879,7 +33145,7 @@ const ChannelConnectionRow = ({
     },
     window.wp.i18n.__("Upgrade for more videos", "structura")
   )), connection.integrationId === "indexnow" && /* @__PURE__ */ window.wp.element.createElement(IndexNowVerifyRow, { connection }))), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: confirmOpen,
       onClose: () => setConfirmOpen(false),
@@ -32913,7 +33179,7 @@ function IndexNowVerifyRow({ connection }) {
   const verify = useVerifyIndexNowKeyfile();
   const handleVerify = async () => {
     if (!connectionId) {
-      gs.error(
+      vs.error(
         window.wp.i18n.__("This connection is missing its id. Reconnect IndexNow.", "structura")
       );
       return;
@@ -32921,15 +33187,15 @@ function IndexNowVerifyRow({ connection }) {
     try {
       const result = await verify.mutateAsync(connectionId);
       if (result.verified) {
-        gs.success(window.wp.i18n.__("IndexNow keyfile verified.", "structura"));
+        vs.success(window.wp.i18n.__("IndexNow keyfile verified.", "structura"));
       } else {
-        gs.error(
+        vs.error(
           result.error?.message ?? window.wp.i18n.__("Could not verify the IndexNow keyfile.", "structura")
         );
       }
     } catch (err) {
       const message = err?.message ?? window.wp.i18n.__("Verification request failed.", "structura");
-      gs.error(message);
+      vs.error(message);
     }
   };
   const verifiedAt = typeof meta.verifiedAt === "string" && meta.verifiedAt ? meta.verifiedAt : null;
@@ -32977,7 +33243,7 @@ const CadencePicker = ({
     display
   ));
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       id,
       type: "number",
@@ -33304,7 +33570,7 @@ const StandardConfigureConnectionModal = ({
       });
       onClose();
     } catch (err) {
-      if (err instanceof Error) gs.error(err.message);
+      if (err instanceof Error) vs.error(err.message);
     }
   };
   const localeOptions = NOTIFICATION_LOCALE_OPTIONS$2.map(
@@ -33338,7 +33604,7 @@ const StandardConfigureConnectionModal = ({
     },
     isSaving ? window.wp.i18n.__("Saving…", "structura") : window.wp.i18n.__("Save settings", "structura")
   ));
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(
     "button",
     {
       type: "button",
@@ -33347,11 +33613,11 @@ const StandardConfigureConnectionModal = ({
       className: "absolute top-4 right-4 inline-flex size-8 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 dark:text-neutral-400 dark:hover:bg-neutral-700/60 dark:hover:text-neutral-200"
     },
     /* @__PURE__ */ window.wp.element.createElement(X, { size: 16 })
-  ), /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, window.wp.i18n.sprintf(
+  ), /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, window.wp.i18n.sprintf(
     /* translators: %s = integration display name, e.g. "LinkedIn". */
     window.wp.i18n.__("Configure %s", "structura"),
     connection.displayName || connection.integrationId
-  )), /* @__PURE__ */ window.wp.element.createElement(de.Description, null, isVideo ? (
+  )), /* @__PURE__ */ window.wp.element.createElement(ae.Description, null, isVideo ? (
     // Sets the fixed-format expectation up front — there is no
     // aspect-ratio control anywhere in the modal (handoff §2).
     window.wp.i18n.__(
@@ -33369,8 +33635,8 @@ const StandardConfigureConnectionModal = ({
   ) : window.wp.i18n.__(
     "Choose which campaigns this channel posts for and how often you’d like it to share. Changes apply to your next published post.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-5" }, credentialFields.map((field) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  ))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-5" }, credentialFields.map((field) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       label: field.label,
       placeholder: field.placeholder,
@@ -33452,7 +33718,7 @@ const StandardConfigureConnectionModal = ({
       }
     )
   ), supportsFeaturedImage && /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Attach featured image", "structura"),
       description: window.wp.i18n.__(
@@ -33467,8 +33733,8 @@ const StandardConfigureConnectionModal = ({
     // renders left this month?"), actions right. `items-end` keeps
     // the buttons baseline-aligned with the meter's bar; flex-wrap
     // lets the pair stack under German text expansion (<420px).
-    /* @__PURE__ */ window.wp.element.createElement(de.Footer, { className: "flex-wrap items-end sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
-      hi,
+    /* @__PURE__ */ window.wp.element.createElement(ae.Footer, { className: "flex-wrap items-end sm:justify-between" }, /* @__PURE__ */ window.wp.element.createElement(
+      xi,
       {
         used: videoQuota.used,
         total: videoQuota.cap,
@@ -33481,7 +33747,7 @@ const StandardConfigureConnectionModal = ({
         barClassName: "w-44"
       }
     ), footerButtons)
-  ) : /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, footerButtons)));
+  ) : /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, footerButtons)));
 };
 function useVoicePreview() {
   const [playingVoiceId, setPlayingVoiceId] = window.wp.element.useState(null);
@@ -33641,7 +33907,7 @@ function VideoVoiceSection({
     0
   );
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, overline, /* @__PURE__ */ window.wp.element.createElement(
-    Yi,
+    Ji,
     {
       value: selected.id,
       onChange,
@@ -33739,14 +34005,14 @@ function VideoStyleSection({
   onChange
 }) {
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mb-2 block text-[10px] font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Visual style", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    ia,
+    sa,
     {
       "aria-label": window.wp.i18n.__("Visual style", "structura"),
       value,
       onValueChange: onChange
     },
     VIDEO_STYLE_PRESETS.map((preset) => /* @__PURE__ */ window.wp.element.createElement(
-      Xl,
+      Yl,
       {
         key: preset.id,
         value: preset.id,
@@ -33897,7 +34163,7 @@ const AddCredentialForm = ({
     ));
   };
   return /* @__PURE__ */ window.wp.element.createElement("form", { onSubmit: handleSubmit, className: "space-y-4" }, renderIndexNowSetup(), fields.map((field, idx) => /* @__PURE__ */ window.wp.element.createElement("div", { key: field.key, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: field.label,
       placeholder: field.placeholder,
@@ -33907,7 +34173,7 @@ const AddCredentialForm = ({
       required: true
     }
   ), field.help && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, field.help))), saveError && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-red-600 dark:text-red-400" }, saveError), /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Display name (optional)", "structura"),
       placeholder: entry.name,
@@ -34129,7 +34395,7 @@ const AddWebhookForm = ({
       /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Choose an integration…", "structura") }),
       /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, selectOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
     ), /* @__PURE__ */ window.wp.element.createElement(
-      Ie,
+      Ne,
       {
         label: window.wp.i18n.__("Display name (optional)", "structura"),
         placeholder: displayNamePlaceholder,
@@ -34141,7 +34407,7 @@ const AddWebhookForm = ({
       "Paste the webhook URL again to save changes — we never display your saved URL for security.",
       "structura"
     )), /* @__PURE__ */ window.wp.element.createElement(
-      Ie,
+      Ne,
       {
         label: window.wp.i18n.__("Webhook URL", "structura"),
         placeholder: webhookUrlPlaceholder,
@@ -34156,7 +34422,7 @@ const AddWebhookForm = ({
       "Leave this blank to keep your current signing secret. Click Generate to rotate — your consumer will need the new value too.",
       "structura"
     )), /* @__PURE__ */ window.wp.element.createElement(
-      Ie,
+      Ne,
       {
         label: window.wp.i18n.__("Signing secret", "structura"),
         placeholder: window.wp.i18n.__("64 hex characters — click Generate to mint", "structura"),
@@ -34227,7 +34493,7 @@ const InstallModal = ({ entry, open, onClose, editingConnection }) => {
     // makes the modal taller than tall and wraps the URL awkwardly.
     // 672px gives the URL room to breathe in one line. (Yurii
     // feedback 2026-05-01.)
-    /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(
+    /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(
       "button",
       {
         type: "button",
@@ -34236,14 +34502,14 @@ const InstallModal = ({ entry, open, onClose, editingConnection }) => {
         className: "focus-visible:ring-brand-400 absolute top-4 right-4 inline-flex size-8 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 focus:outline-none focus-visible:ring-2 dark:text-neutral-400 dark:hover:bg-neutral-700/60 dark:hover:text-neutral-200"
       },
       /* @__PURE__ */ window.wp.element.createElement(X, { size: 16 })
-    ), /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3 pr-8" }, /* @__PURE__ */ window.wp.element.createElement(
+    ), /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3 pr-8" }, /* @__PURE__ */ window.wp.element.createElement(
       IntegrationIcon,
       {
         integrationId: entry.id,
         iconUrl: entry.iconUrl,
         sizeClassName: "size-10"
       }
-    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, title), /* @__PURE__ */ window.wp.element.createElement(de.Description, null, entry.description)))), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, /* @__PURE__ */ window.wp.element.createElement(InstallBody, { entry, onClose, editingConnection }))))
+    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, title), /* @__PURE__ */ window.wp.element.createElement(ae.Description, null, entry.description)))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, /* @__PURE__ */ window.wp.element.createElement(InstallBody, { entry, onClose, editingConnection }))))
   );
 };
 function InstallBody({
@@ -34291,7 +34557,7 @@ function IndexNowVisibilityWarning() {
   const isHeadless = profile.isHeadless;
   const isDiscouraging = indexing.discourageSearchEngines;
   if (!isHeadless && isDiscouraging) {
-    return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(EyeOff, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("This site is hidden from search engines", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", null, window.wp.i18n.__(
+    return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(EyeOff, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("This site is hidden from search engines", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", null, window.wp.i18n.__(
       "WordPress is currently set to discourage search engines from indexing this site, so IndexNow pings will be ignored.",
       "structura"
     )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2" }, window.wp.i18n.__(
@@ -34300,7 +34566,7 @@ function IndexNowVisibilityWarning() {
     ))));
   }
   if (isHeadless && !isDiscouraging) {
-    return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(EyeOff, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Your WordPress install is exposed to search engines", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", null, window.wp.i18n.__(
+    return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(EyeOff, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Your WordPress install is exposed to search engines", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", null, window.wp.i18n.__(
       "You’re running in headless mode, so your public website lives elsewhere — but this WordPress install isn’t currently set to discourage indexing. Search engines may crawl your CMS alongside your public site and split SEO authority between the two.",
       "structura"
     )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2" }, window.wp.i18n.__(
@@ -34338,7 +34604,7 @@ function OAuthConnectPanel({
       const message = err instanceof Error ? err.message : window.wp.i18n.__("Connection failed.", "structura");
       setError(message);
       setIsConnecting(false);
-      gs.error(message);
+      vs.error(message);
     }
   };
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.sprintf(
@@ -34506,9 +34772,9 @@ const ChannelsConnectionsPage = () => {
         key: i2,
         className: "flex items-start gap-3 rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm dark:border-neutral-700 dark:bg-neutral-800"
       },
-      /* @__PURE__ */ window.wp.element.createElement(He, { className: "mt-0.5 size-9 shrink-0 rounded-xl" }),
-      /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1 space-y-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-4 w-32" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-12" })), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-48" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-40" })),
-      /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-7 w-24 rounded-full" })
+      /* @__PURE__ */ window.wp.element.createElement(ge, { className: "mt-0.5 size-9 shrink-0 rounded-xl" }),
+      /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1 space-y-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-4 w-32" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-12" })), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-48" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-40" })),
+      /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-7 w-24 rounded-full" })
     ))
   ), !showVideoGate && isError && /* @__PURE__ */ window.wp.element.createElement(
     "div",
@@ -34519,7 +34785,7 @@ const ChannelsConnectionsPage = () => {
     window.wp.i18n.__("We couldn't load your channel connections.", "structura"),
     error instanceof Error && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs text-red-700" }, error.message)
   ), !showVideoGate && !isLoading && !isError && (connections?.length ?? 0) === 0 && /* @__PURE__ */ window.wp.element.createElement(
-    jl,
+    Ol,
     {
       icon: /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 22 }),
       title: window.wp.i18n.__("No channels connected yet", "structura"),
@@ -34622,7 +34888,7 @@ const CatalogEntryCard = ({ entry }) => {
       )
     },
     categoryLabel$1(entry.category)
-  ))), tierBadge), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! line-clamp-3 text-xs leading-relaxed text-neutral-600 dark:text-neutral-300" }, entry.description), isVideo && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-1.5" }, VIDEO_CAPABILITY_CHIPS().map((label) => /* @__PURE__ */ window.wp.element.createElement(Be, { key: label, size: "sm" }, label))), capabilityChips.length > 0 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-1.5" }, capabilityChips.map((label) => /* @__PURE__ */ window.wp.element.createElement(Be, { key: label, size: "sm" }, label))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-auto flex items-center justify-between gap-2 pt-2" }, /* @__PURE__ */ window.wp.element.createElement(GatingHint, { entry }), cta), entitlement.canInstall && /* @__PURE__ */ window.wp.element.createElement(
+  ))), tierBadge), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! line-clamp-3 text-xs leading-relaxed text-neutral-600 dark:text-neutral-300" }, entry.description), isVideo && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-1.5" }, VIDEO_CAPABILITY_CHIPS().map((label) => /* @__PURE__ */ window.wp.element.createElement(He, { key: label, size: "sm" }, label))), capabilityChips.length > 0 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap gap-1.5" }, capabilityChips.map((label) => /* @__PURE__ */ window.wp.element.createElement(He, { key: label, size: "sm" }, label))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-auto flex items-center justify-between gap-2 pt-2" }, /* @__PURE__ */ window.wp.element.createElement(GatingHint, { entry }), cta), entitlement.canInstall && /* @__PURE__ */ window.wp.element.createElement(
     InstallModal,
     {
       entry,
@@ -34649,19 +34915,19 @@ const CatalogEntryCard = ({ entry }) => {
       ), body)
     );
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: N("flex flex-col gap-4 p-5", !entitlement.canInstall && "opacity-95") }, body);
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: N("flex flex-col gap-4 p-5", !entitlement.canInstall && "opacity-95") }, body);
 };
 function renderTierBadge(entry) {
   if (entry.comingSoon) {
-    return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "secondary", variant: "solid" }, window.wp.i18n.__("Coming soon", "structura"));
+    return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "secondary", variant: "solid" }, window.wp.i18n.__("Coming soon", "structura"));
   }
   if (entry.gating.requiredAddon === "channels") {
-    return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "indigo", variant: "solid" }, window.wp.i18n.__("Channels", "structura"));
+    return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo", variant: "solid" }, window.wp.i18n.__("Channels", "structura"));
   }
   if (entry.gating.requiredPlan !== "free") {
-    return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "premium", variant: "solid" }, window.wp.i18n.__("Pro", "structura"));
+    return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "premium", variant: "solid" }, window.wp.i18n.__("Pro", "structura"));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success", variant: "solid" }, window.wp.i18n.__("Free", "structura"));
+  return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success", variant: "solid" }, window.wp.i18n.__("Free", "structura"));
 }
 function renderCta$1(entry, openInstall) {
   const { entitlement } = entry;
@@ -34761,7 +35027,7 @@ const ChannelsStorePage = () => {
       "aria-label": window.wp.i18n.__("Loading the integration catalog", "structura"),
       "aria-busy": true
     },
-    [0, 1, 2, 3, 4, 5].map((i2) => /* @__PURE__ */ window.wp.element.createElement(yt, { key: i2, className: "flex flex-col gap-4 p-5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "size-10 shrink-0 rounded-xl" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-4 w-24" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-16 rounded-full" }))), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-5 w-14 rounded-full" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-full" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-11/12" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-2/3" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-auto flex items-center justify-between gap-2 pt-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-20" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-8 w-20 rounded-md" }))))
+    [0, 1, 2, 3, 4, 5].map((i2) => /* @__PURE__ */ window.wp.element.createElement(wt, { key: i2, className: "flex flex-col gap-4 p-5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "size-10 shrink-0 rounded-xl" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-4 w-24" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-16 rounded-full" }))), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-5 w-14 rounded-full" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-full" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-11/12" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-2/3" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-auto flex items-center justify-between gap-2 pt-2" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-20" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-8 w-20 rounded-md" }))))
   ), isError && /* @__PURE__ */ window.wp.element.createElement(
     "div",
     {
@@ -35082,10 +35348,10 @@ const Notices = () => {
   return /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Notices", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__(
     "Account, billing, and connection issues that need your attention.",
     "structura"
-  )), isLoading ? /* @__PURE__ */ window.wp.element.createElement(ys, null) : sorted.length === 0 ? /* @__PURE__ */ window.wp.element.createElement(yt, { className: "mt-6 p-6 text-center" }, /* @__PURE__ */ window.wp.element.createElement(CircleCheckBig, { className: "mx-auto h-8 w-8 text-emerald-500", "aria-hidden": true }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-3 text-base font-semibold" }, window.wp.i18n.__("All clear.", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1 text-sm text-zinc-500" }, isFetching ? window.wp.i18n.__("Refreshing…", "structura") : window.wp.i18n.__("No active notices for this workspace right now.", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("ul", { className: "mt-6 space-y-3" }, sorted.map((notice) => {
+  )), isLoading ? /* @__PURE__ */ window.wp.element.createElement(Cs, null) : sorted.length === 0 ? /* @__PURE__ */ window.wp.element.createElement(wt, { className: "mt-6 p-6 text-center" }, /* @__PURE__ */ window.wp.element.createElement(CircleCheckBig, { className: "mx-auto h-8 w-8 text-emerald-500", "aria-hidden": true }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-3 text-base font-semibold" }, window.wp.i18n.__("All clear.", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1 text-sm text-zinc-500" }, isFetching ? window.wp.i18n.__("Refreshing…", "structura") : window.wp.i18n.__("No active notices for this workspace right now.", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("ul", { className: "mt-6 space-y-3" }, sorted.map((notice) => {
     const cta = resolveCta(notice.cta);
     const isPending = acknowledge.isPending && acknowledge.variables?.noticeId === notice.noticeId || dismiss.isPending && dismiss.variables?.noticeId === notice.noticeId;
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { key: notice.noticeId, className: "p-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-2 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: SEVERITY_INTENT[notice.severity] }, categoryLabel(notice.category)), notice.status === "acknowledged" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default" }, window.wp.i18n.__("Acknowledged", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-base font-semibold" }, resolveCopy(notice.titleKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1 text-sm text-zinc-600 dark:text-zinc-300" }, resolveCopy(notice.bodyKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2 text-xs text-zinc-500" }, window.wp.i18n.sprintf(
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { key: notice.noticeId, className: "p-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-2 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: SEVERITY_INTENT[notice.severity] }, categoryLabel(notice.category)), notice.status === "acknowledged" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default" }, window.wp.i18n.__("Acknowledged", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-base font-semibold" }, resolveCopy(notice.titleKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1 text-sm text-zinc-600 dark:text-zinc-300" }, resolveCopy(notice.bodyKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2 text-xs text-zinc-500" }, window.wp.i18n.sprintf(
       // translators: %1$s is a localized "Xm ago" / "Xh ago"
       // / "Xd ago" string; %2$d is the integer count of times
       // the notice has been re-upserted (occurrences).
@@ -35146,7 +35412,7 @@ const BellTrigger = ({ openCount }) => /* @__PURE__ */ window.wp.element.createE
 );
 const PopoverNoticeRow = ({ notice, isPending, onAcknowledge, onDismiss }) => {
   const cta = resolveCta(notice.cta);
-  return /* @__PURE__ */ window.wp.element.createElement("li", { className: "border-b border-neutral-200 px-3 py-3 last:border-b-0 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-1 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: SEVERITY_INTENT[notice.severity] }, categoryLabel(notice.category)), notice.status === "acknowledged" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default" }, window.wp.i18n.__("Acknowledged", "structura")) : null, /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-auto text-[11px] text-neutral-500" }, formatRelative(notice.lastSeenAt))), /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-semibold text-neutral-900 dark:text-neutral-100" }, resolveCopy(notice.titleKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, resolveCopy(notice.bodyKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex flex-wrap items-center gap-2" }, cta ? /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("li", { className: "border-b border-neutral-200 px-3 py-3 last:border-b-0 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-1 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: SEVERITY_INTENT[notice.severity] }, categoryLabel(notice.category)), notice.status === "acknowledged" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default" }, window.wp.i18n.__("Acknowledged", "structura")) : null, /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-auto text-[11px] text-neutral-500" }, formatRelative(notice.lastSeenAt))), /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-semibold text-neutral-900 dark:text-neutral-100" }, resolveCopy(notice.titleKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, resolveCopy(notice.bodyKey, notice.bodyParams)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex flex-wrap items-center gap-2" }, cta ? /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: cta.href,
@@ -35191,8 +35457,8 @@ const NoticesBell = () => {
     });
     return all.slice(0, POPOVER_LIMIT);
   }, [data]);
-  return /* @__PURE__ */ window.wp.element.createElement(Ks, null, /* @__PURE__ */ window.wp.element.createElement(Ks.Trigger, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex" }, /* @__PURE__ */ window.wp.element.createElement(BellTrigger, { openCount }))), /* @__PURE__ */ window.wp.element.createElement(
-    Ks.Content,
+  return /* @__PURE__ */ window.wp.element.createElement(Xs, null, /* @__PURE__ */ window.wp.element.createElement(Xs.Trigger, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex" }, /* @__PURE__ */ window.wp.element.createElement(BellTrigger, { openCount }))), /* @__PURE__ */ window.wp.element.createElement(
+    Xs.Content,
     {
       anchor: { to: "bottom end", gap: 8 },
       className: "w-[360px] max-w-[calc(100vw-2rem)]"
@@ -35321,7 +35587,7 @@ const Header = () => {
     plan
   });
   const upgradeHref2 = menu.upgradeTarget === "pricing" ? buildMarketingPricingUrl({ intent: "general_upgrade", domain, plan }) : buildPortalSignupUrl({ intent: "general_upgrade", domain, plan });
-  return /* @__PURE__ */ window.wp.element.createElement("nav", { className: "sticky top-0 z-50 border-b border-neutral-200 bg-white sm:top-11.5 md:top-8 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex h-16 justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex" }, /* @__PURE__ */ window.wp.element.createElement(Xs, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "s-hidden items-center md:ml-8 md:flex md:space-x-1.5" }, navLinks.map((link) => /* @__PURE__ */ window.wp.element.createElement(NavLink, { key: link.to, to: link.to, className: getNavClass }, link.label)))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-4" }, /* @__PURE__ */ window.wp.element.createElement(NoticesBell, null), /* @__PURE__ */ window.wp.element.createElement(Ks, null, /* @__PURE__ */ window.wp.element.createElement(Ks.Trigger, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("nav", { className: "sticky top-0 z-50 border-b border-neutral-200 bg-white sm:top-11.5 md:top-8 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex h-16 justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex" }, /* @__PURE__ */ window.wp.element.createElement(ed, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "s-hidden items-center md:ml-8 md:flex md:space-x-1.5" }, navLinks.map((link) => /* @__PURE__ */ window.wp.element.createElement(NavLink, { key: link.to, to: link.to, className: getNavClass }, link.label)))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-4" }, /* @__PURE__ */ window.wp.element.createElement(NoticesBell, null), /* @__PURE__ */ window.wp.element.createElement(Xs, null, /* @__PURE__ */ window.wp.element.createElement(Xs.Trigger, { asChild: true }, /* @__PURE__ */ window.wp.element.createElement(
     "button",
     {
       type: "button",
@@ -35332,7 +35598,7 @@ const Header = () => {
       "aria-label": window.wp.i18n.__("Account menu", "structura")
     },
     /* @__PURE__ */ window.wp.element.createElement(
-      Be,
+      He,
       {
         variant: "solid",
         intent: badge.intent,
@@ -35349,7 +35615,7 @@ const Header = () => {
       }
     )
   )), /* @__PURE__ */ window.wp.element.createElement(
-    Ks.Content,
+    Xs.Content,
     {
       anchor: { to: "bottom end", gap: 8 },
       className: "min-w-[14rem]"
@@ -35530,7 +35796,7 @@ const StatCard$1 = ({ label, value, subtext, variant, trend }) => {
     emerald: "border-l-emerald-500",
     purple: "border-l-purple-500"
   };
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: N("rounded-lg border-l-4 p-6! shadow-sm", borderColors[variant]) }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-1! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, label), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, value), trend && /* @__PURE__ */ window.wp.element.createElement("span", { className: "rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-600 dark:bg-brand-900/30 dark:text-brand-300" }, trend)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, subtext));
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: N("rounded-lg border-l-4 p-6! shadow-sm", borderColors[variant]) }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-1! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, label), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, value), trend && /* @__PURE__ */ window.wp.element.createElement("span", { className: "rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-600 dark:bg-brand-900/30 dark:text-brand-300" }, trend)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, subtext));
 };
 function formatMetricCount(value, locale) {
   if (Math.abs(value) >= 1e4) {
@@ -36051,7 +36317,7 @@ const PopulatedCard = ({
   const totals28 = data.totals28;
   const delta = countDelta(totals28.clicks, data.prev28?.clicks ?? 0, locale);
   const topMover = data.topMover ?? null;
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, formatMetricCount(totals28.clicks, locale)), delta.label && /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, formatMetricCount(totals28.clicks, locale)), delta.label && /* @__PURE__ */ window.wp.element.createElement(
     "span",
     {
       className: N(
@@ -36086,8 +36352,8 @@ function formatMoverDelta(deltaPercent, locale) {
     maximumFractionDigits: 0
   }).format(deltaPercent / 100);
 }
-const TeaserCard = ({ cta, href }) => /* @__PURE__ */ window.wp.element.createElement(yt, { className: N(SHELL, "border-l-neutral-300 dark:border-l-neutral-600") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-1 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! min-w-0 items-center gap-2 text-[13px] text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 14, className: "shrink-0" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate" }, window.wp.i18n.__("See your posts' Google Search clicks here.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", href, className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 14, "aria-hidden": true, className: "mr-1.5" }), cta)));
-const CollectingCard = () => /* @__PURE__ */ window.wp.element.createElement(yt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-300 dark:text-neutral-600" }, "—")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Collecting — first numbers within a couple of days", "structura")));
+const TeaserCard = ({ cta, href }) => /* @__PURE__ */ window.wp.element.createElement(wt, { className: N(SHELL, "border-l-neutral-300 dark:border-l-neutral-600") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-1 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! min-w-0 items-center gap-2 text-[13px] text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(GoogleGGlyph, { size: 14, className: "shrink-0" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate" }, window.wp.i18n.__("See your posts' Google Search clicks here.", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", href, className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 14, "aria-hidden": true, className: "mr-1.5" }), cta)));
+const CollectingCard = () => /* @__PURE__ */ window.wp.element.createElement(wt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-300 dark:text-neutral-600" }, "—")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Collecting — first numbers within a couple of days", "structura")));
 const ExpiredCard = ({
   freshThrough,
   locale
@@ -36124,7 +36390,7 @@ const ExpiredCard = ({
     window.wp.i18n.__("Reconnect", "structura")
   ));
 };
-const SkeletonCard = () => /* @__PURE__ */ window.wp.element.createElement(yt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("div", { role: "status" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "animate-pulse", "aria-hidden": true }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "h-9 w-24 rounded bg-neutral-100 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-4 h-4 w-40 rounded bg-neutral-100 dark:bg-neutral-800" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Loading search data…", "structura"))));
+const SkeletonCard = () => /* @__PURE__ */ window.wp.element.createElement(wt, { className: N(SHELL, "border-l-emerald-500") }, /* @__PURE__ */ window.wp.element.createElement("div", { role: "status" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: OVERLINE$1 }, window.wp.i18n.__("Search Clicks · 28d", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "animate-pulse", "aria-hidden": true }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "h-9 w-24 rounded bg-neutral-100 dark:bg-neutral-800" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-4 h-4 w-40 rounded bg-neutral-100 dark:bg-neutral-800" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Loading search data…", "structura"))));
 const DISMISS_KEY$2 = "structura-gsc-connect-banner-dismissed";
 const GscConnectBanner = () => {
   const { isPaidLicense } = useLicense();
@@ -36165,10 +36431,10 @@ dayjs.extend(relativeTime$1);
 const IntelligenceUsage = () => {
   const { data: usageData, isLoading } = useUsageAnalytics();
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "animate-pulse rounded-lg border-l-4 border-l-gray-200 p-6! shadow-sm dark:border-l-neutral-700 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 h-3 w-24 rounded bg-gray-200 dark:bg-neutral-700" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "h-8 w-48 rounded bg-gray-200 dark:bg-neutral-700" }));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "animate-pulse rounded-lg border-l-4 border-l-gray-200 p-6! shadow-sm dark:border-l-neutral-700 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 h-3 w-24 rounded bg-gray-200 dark:bg-neutral-700" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "h-8 w-48 rounded bg-gray-200 dark:bg-neutral-700" }));
   }
   if (!usageData?.cycleUsage) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "rounded-lg border-l-4 border-l-red-500 p-6! shadow-sm dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-red-600 dark:text-red-400" }, window.wp.i18n.__("Unable to load usage data. Please try again later.", "structura")));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "rounded-lg border-l-4 border-l-red-500 p-6! shadow-sm dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-red-600 dark:text-red-400" }, window.wp.i18n.__("Unable to load usage data. Please try again later.", "structura")));
   }
   const cycle = usageData.cycleUsage;
   if (cycle.kind === "managed") return /* @__PURE__ */ window.wp.element.createElement(ManagedCycleCard, { cycle });
@@ -36188,7 +36454,7 @@ const ManagedCycleCard = ({
   const isNearingLimit = usage.utilizationPercent >= 80 && !isAtLimit;
   const cycleEndsAt = dayjs(cycle.cycleResetsAt);
   return /* @__PURE__ */ window.wp.element.createElement(
-    yt,
+    wt,
     {
       className: N(
         "rounded-lg border-l-4 p-6! shadow-sm transition-all duration-500 dark:bg-neutral-900",
@@ -36241,7 +36507,7 @@ function formatTokens$1(n2) {
 const ByokCycleCard = ({
   cycle
 }) => {
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "rounded-lg border-l-4 border-l-brand-500 p-6! shadow-sm dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-1! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, window.wp.i18n.__("Cycle Usage", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, cycle.postsUsed.toLocaleString()), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-400" }, window.wp.i18n.__("posts this cycle", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-600 dark:bg-brand-900/30 dark:text-brand-300" }, window.wp.i18n.__("BYOK", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "rounded-lg border-l-4 border-l-brand-500 p-6! shadow-sm dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-1! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, window.wp.i18n.__("Cycle Usage", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-3xl! font-black! text-neutral-900 dark:text-white" }, cycle.postsUsed.toLocaleString()), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-400" }, window.wp.i18n.__("posts this cycle", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-600 dark:bg-brand-900/30 dark:text-brand-300" }, window.wp.i18n.__("BYOK", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! font-mono text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.sprintf(
     /* translators: 1: token count, 2: image count. */
     window.wp.i18n.__("%1$s tokens · %2$s images this cycle", "structura"),
     cycle.tokensUsed.toLocaleString(),
@@ -36249,7 +36515,7 @@ const ByokCycleCard = ({
   )));
 };
 const NoneCycleCard = ({ reason: _reason }) => {
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "rounded-lg border-l-4 border-l-gray-300 p-6! shadow-sm dark:border-l-neutral-700 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, window.wp.i18n.__("Cycle Usage", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "rounded-lg border-l-4 border-l-gray-300 p-6! shadow-sm dark:border-l-neutral-700 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, window.wp.i18n.__("Cycle Usage", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
     "Connect a license to start tracking your monthly usage.",
     "structura"
   )));
@@ -36425,14 +36691,14 @@ const setupRationaleItems = (rationale, uiLocale) => (rationale ?? []).flatMap((
 const ActiveQueue = ({ jobs }) => {
   const { plan } = useLicense();
   const showIntelligence = !isManagedPlan(plan);
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase" }, /* @__PURE__ */ window.wp.element.createElement(CalendarClock, { className: "h-4 w-4 text-amber-500" }), window.wp.i18n.__("Active Generation Queue", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[10px] font-bold text-gray-400 uppercase" }, window.wp.i18n.sprintf(window.wp.i18n.__("%d Tasks Remaining", "structura"), jobs.length))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "overflow-x-auto" }, /* @__PURE__ */ window.wp.element.createElement("table", { className: "w-full text-left text-sm" }, /* @__PURE__ */ window.wp.element.createElement("thead", { className: "border-b border-gray-100 bg-gray-50 text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Blueprint Topic", "structura")), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Intelligence", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Status", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4 text-right" }, window.wp.i18n.__("Scheduled", "structura")))), /* @__PURE__ */ window.wp.element.createElement("tbody", { className: "divide-y divide-gray-100" }, jobs.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase" }, /* @__PURE__ */ window.wp.element.createElement(CalendarClock, { className: "h-4 w-4 text-amber-500" }), window.wp.i18n.__("Active Generation Queue", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[10px] font-bold text-gray-400 uppercase" }, window.wp.i18n.sprintf(window.wp.i18n.__("%d Tasks Remaining", "structura"), jobs.length))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "overflow-x-auto" }, /* @__PURE__ */ window.wp.element.createElement("table", { className: "w-full text-left text-sm" }, /* @__PURE__ */ window.wp.element.createElement("thead", { className: "border-b border-gray-100 bg-gray-50 text-[10px] font-bold tracking-widest text-gray-400 uppercase" }, /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Blueprint Topic", "structura")), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Intelligence", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4" }, window.wp.i18n.__("Status", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-4 text-right" }, window.wp.i18n.__("Scheduled", "structura")))), /* @__PURE__ */ window.wp.element.createElement("tbody", { className: "divide-y divide-gray-100" }, jobs.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement(
     "td",
     {
       colSpan: showIntelligence ? 4 : 3,
       className: "px-6 py-12 text-center text-xs text-gray-400 italic"
     },
     window.wp.i18n.__("Queue is currently empty.", "structura")
-  )) : jobs.map((item) => /* @__PURE__ */ window.wp.element.createElement("tr", { key: item.id, className: "transition-colors hover:bg-amber-50/30" }, /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 font-bold text-gray-900" }, item.campaign_name), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 font-mono text-[10px] text-gray-500" }, item.model_slug), /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "info" }, jobStatusLabel(item.status))), /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 text-right text-xs font-medium text-gray-500" }, item.formatted_date)))))));
+  )) : jobs.map((item) => /* @__PURE__ */ window.wp.element.createElement("tr", { key: item.id, className: "transition-colors hover:bg-amber-50/30" }, /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 font-bold text-gray-900" }, item.campaign_name), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 font-mono text-[10px] text-gray-500" }, item.model_slug), /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "info" }, jobStatusLabel(item.status))), /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 text-right text-xs font-medium text-gray-500" }, item.formatted_date)))))));
 };
 const useRecentPostsQuery = () => {
   const { hasUsableLicense } = useLicense();
@@ -36457,7 +36723,7 @@ const RecentBlueprints = () => {
   const { data: posts = [], isLoading } = useRecentPostsQuery();
   const { plan } = useLicense();
   const showIntelligence = !isManagedPlan(plan);
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase dark:text-white" }, /* @__PURE__ */ window.wp.element.createElement(PanelsTopLeft, { className: "text-brand-600 dark:text-brand-400 h-4 w-4" }), window.wp.i18n.__("Recently Architected", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "overflow-x-auto" }, /* @__PURE__ */ window.wp.element.createElement("table", { className: "w-full text-left text-sm" }, /* @__PURE__ */ window.wp.element.createElement("thead", { className: "border-b border-gray-100 bg-gray-50 text-[10px] font-bold tracking-widest text-gray-400 uppercase dark:border-neutral-700 dark:bg-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Blueprint / Topic", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Persona", "structura")), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Intelligence", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3 text-right" }, window.wp.i18n.__("Actions", "structura")))), /* @__PURE__ */ window.wp.element.createElement("tbody", { className: "divide-y divide-gray-100 dark:divide-neutral-800" }, posts.length === 0 && !isLoading ? /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase dark:text-white" }, /* @__PURE__ */ window.wp.element.createElement(PanelsTopLeft, { className: "text-brand-600 dark:text-brand-400 h-4 w-4" }), window.wp.i18n.__("Recently Architected", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "overflow-x-auto" }, /* @__PURE__ */ window.wp.element.createElement("table", { className: "w-full text-left text-sm" }, /* @__PURE__ */ window.wp.element.createElement("thead", { className: "border-b border-gray-100 bg-gray-50 text-[10px] font-bold tracking-widest text-gray-400 uppercase dark:border-neutral-700 dark:bg-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Blueprint / Topic", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Persona", "structura")), showIntelligence && /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3" }, window.wp.i18n.__("Intelligence", "structura")), /* @__PURE__ */ window.wp.element.createElement("th", { className: "px-6 py-3 text-right" }, window.wp.i18n.__("Actions", "structura")))), /* @__PURE__ */ window.wp.element.createElement("tbody", { className: "divide-y divide-gray-100 dark:divide-neutral-800" }, posts.length === 0 && !isLoading ? /* @__PURE__ */ window.wp.element.createElement("tr", null, /* @__PURE__ */ window.wp.element.createElement(
     "td",
     {
       colSpan: showIntelligence ? 4 : 3,
@@ -36472,15 +36738,15 @@ const RecentBlueprints = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-gray-200 bg-gray-100 dark:border-neutral-700 dark:bg-neutral-800" }, post.thumbnail ? /* @__PURE__ */ window.wp.element.createElement("img", { src: post.thumbnail, className: "h-full w-full object-cover", alt: "" }) : /* @__PURE__ */ window.wp.element.createElement(FileText, { className: "h-4 w-4 text-gray-400" })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "leading-tight font-bold text-gray-900 dark:text-white" }, post.title, post.status !== "publish" && /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-2 rounded bg-amber-100 px-1 text-[8px] font-black text-amber-700 uppercase" }, postStatusLabel(post.status))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-0.5 font-mono text-[10px] text-gray-400 uppercase" }, post.date)))),
     /* @__PURE__ */ window.wp.element.createElement("td", { className: "min-w-30 px-6 py-4" }, post.author),
-    showIntelligence && /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4" }, post.model && /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "indigo" }, post.model)),
-    /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 text-right" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex justify-end gap-1" }, /* @__PURE__ */ window.wp.element.createElement(ve, { title: window.wp.i18n.__("Edit Post", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
+    showIntelligence && /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4" }, post.model && /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "indigo" }, post.model)),
+    /* @__PURE__ */ window.wp.element.createElement("td", { className: "px-6 py-4 text-right" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex justify-end gap-1" }, /* @__PURE__ */ window.wp.element.createElement(ye, { title: window.wp.i18n.__("Edit Post", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
       "a",
       {
         href: post.edit_link,
         className: "hover:text-brand-600! dark:hover:text-brand-400! p-2 text-gray-400! transition dark:text-neutral-500!"
       },
       /* @__PURE__ */ window.wp.element.createElement(PenLine, { className: "h-4 w-4" })
-    )), post.status === "publish" && /* @__PURE__ */ window.wp.element.createElement(ve, { title: window.wp.i18n.__("View Live", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
+    )), post.status === "publish" && /* @__PURE__ */ window.wp.element.createElement(ye, { title: window.wp.i18n.__("View Live", "structura") }, /* @__PURE__ */ window.wp.element.createElement(
       "a",
       {
         href: post.permalink,
@@ -37615,7 +37881,7 @@ const useRunStatusToasts = () => {
         // translators: %s is a campaign name
         window.wp.i18n.sprintf(window.wp.i18n.__("%s failed", "structura"), campaignName)
       ) : window.wp.i18n.__("Campaign run failed", "structura");
-      gs.error(userMessage, {
+      vs.error(userMessage, {
         title,
         duration: 12e3,
         action: {
@@ -37635,7 +37901,7 @@ const useRunStatusToasts = () => {
         // translators: %s is a campaign name
         window.wp.i18n.sprintf(window.wp.i18n.__("%s — post published", "structura"), campaignName)
       ) : isDraft ? window.wp.i18n.__("Draft saved", "structura") : window.wp.i18n.__("Post published", "structura");
-      gs.success(
+      vs.success(
         isDraft ? window.wp.i18n.__("Your new draft is ready to review.", "structura") : window.wp.i18n.__("Your new post is live.", "structura"),
         {
           title,
@@ -37662,7 +37928,7 @@ const useRunStatusToasts = () => {
         // translators: %s is a campaign name
         window.wp.i18n.sprintf(window.wp.i18n.__("%s — published with warnings", "structura"), campaignName)
       ) : isDraft ? window.wp.i18n.__("Draft saved with warnings", "structura") : window.wp.i18n.__("Post published with warnings", "structura");
-      gs.warning(
+      vs.warning(
         isDraft ? window.wp.i18n.__(
           "The draft was saved, but one or more steps reported a problem.",
           "structura"
@@ -37846,19 +38112,19 @@ const usePersonaMutations = () => {
   const saveMutation = useMutation({
     mutationFn: (persona) => window.wp.apiFetch({ path: "/structura/v1/personas", method: "POST", data: persona }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Persona configuration saved.", "structura"));
+      vs.success(window.wp.i18n.__("Persona configuration saved.", "structura"));
       invalidate();
     }
   });
   const deleteMutation = useMutation({
     mutationFn: (id) => window.wp.apiFetch({ path: "/structura/v1/personas/delete", method: "POST", data: { id } }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Persona removed.", "structura"));
+      vs.success(window.wp.i18n.__("Persona removed.", "structura"));
       invalidate();
     },
     // We can still override the global error handler for specific logic
     onError: () => {
-      gs.error(window.wp.i18n.__("Cannot delete the primary architect.", "structura"));
+      vs.error(window.wp.i18n.__("Cannot delete the primary architect.", "structura"));
     }
   });
   const forkMutation = useMutation({
@@ -37868,7 +38134,7 @@ const usePersonaMutations = () => {
       data: label_suffix ? { label_suffix } : {}
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Persona forked for this site.", "structura"));
+      vs.success(window.wp.i18n.__("Persona forked for this site.", "structura"));
       invalidate();
     }
   });
@@ -37879,7 +38145,7 @@ const usePersonaMutations = () => {
       data: { persona_id: personaId }
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Default persona updated for this site.", "structura"));
+      vs.success(window.wp.i18n.__("Default persona updated for this site.", "structura"));
       invalidate();
     }
   });
@@ -38055,7 +38321,7 @@ const PersonaCard = ({ persona, author, onEdit }) => {
       alt: author.name
     }
   ) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid h-11 w-11 grid-cols-2 gap-0.5 rounded-xl border border-brand-100 bg-brand-50 p-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-lg bg-brand-400" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-lg bg-brand-600" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "col-span-2 rounded-lg bg-brand-200" })), /* @__PURE__ */ window.wp.element.createElement(
-    Be,
+    He,
     {
       variant: "solid",
       className: `${getToneColor(persona.tone).text} ${getToneColor(persona.tone).background} ${getToneColor(persona.tone).border}`
@@ -38085,7 +38351,7 @@ const PersonaCard = ({ persona, author, onEdit }) => {
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Delete", "structura")),
     /* @__PURE__ */ window.wp.element.createElement(Trash2, { size: 14, strokeWidth: 2.5 })
   ))), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: isConfirmOpen,
       loading: isPending,
@@ -38188,10 +38454,10 @@ const PersonaEditor = ({ persona, users, onClose, onSave }) => {
         ...prev,
         ...data
       }));
-      gs.success(window.wp.i18n.__("Persona optimized by AI.", "structura"));
+      vs.success(window.wp.i18n.__("Persona optimized by AI.", "structura"));
     }
   };
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open: true, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, current.id === 0 ? window.wp.i18n.__("Create New Persona", "structura") : window.wp.i18n.__("Edit Persona", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(MagicSuggestProgress, { isLoading: isSuggesting, variant: "inline" }), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open: true, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, current.id === 0 ? window.wp.i18n.__("Create New Persona", "structura") : window.wp.i18n.__("Edit Persona", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(MagicSuggestProgress, { isLoading: isSuggesting, variant: "inline" }), /* @__PURE__ */ window.wp.element.createElement(
     ProviderPill,
     {
       provider: activeProvider,
@@ -38207,8 +38473,8 @@ const PersonaEditor = ({ persona, users, onClose, onSave }) => {
     },
     isSuggesting ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "size-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "size-4" }),
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "ml-2 text-[10px] font-bold tracking-wider uppercase" }, isSuggesting ? window.wp.i18n.__("Architecting…", "structura") : window.wp.i18n.__("Magic Suggest", "structura"))
-  )))), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-6 md:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  )))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-6 md:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       label: window.wp.i18n.__("Identity Name", "structura"),
       value: current.name,
@@ -38226,7 +38492,7 @@ const PersonaEditor = ({ persona, users, onClose, onSave }) => {
     /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select an author...", "structura") }),
     /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, users.map((u2) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: u2.id, value: u2.id }, u2.name)))
   )), /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Intelligence Directive (System Prompt)", "structura"),
       rows: 5,
@@ -38256,7 +38522,7 @@ const PersonaEditor = ({ persona, users, onClose, onSave }) => {
     /* @__PURE__ */ window.wp.element.createElement(Tr.Label, null, window.wp.i18n.__("Reading Level", "structura")),
     /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, { placeholder: window.wp.i18n.__("Select a level...", "structura") }),
     /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, READING_LEVEL_OPTIONS.map((u2) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: u2.value, value: u2.value }, u2.label)))
-  )))), /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, size: "sm" }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  )))), /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, size: "sm" }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       disabled: isSaving || !current.author_id || !current.name.trim() || !current.system_prompt.trim(),
@@ -38271,7 +38537,7 @@ const PersonaEditor = ({ persona, users, onClose, onSave }) => {
   ))));
 };
 const TemplateLibrary = ({ isOpen, onClose, onSelect }) => {
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open: isOpen, onClose, size: "xl" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(de.Header, { className: "flex items-center justify-between border-b border-gray-200 px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, window.wp.i18n.__("Persona Templates", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open: isOpen, onClose, size: "xl" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(ae.Header, { className: "flex items-center justify-between border-b border-gray-200 px-6 py-4" }, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, window.wp.i18n.__("Persona Templates", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     "button",
     {
       onClick: onClose,
@@ -38279,7 +38545,7 @@ const TemplateLibrary = ({ isOpen, onClose, onSelect }) => {
     },
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Close Persona Templates", "structura")),
     /* @__PURE__ */ window.wp.element.createElement(X, { strokeWidth: 2, className: "size-5" })
-  )), /* @__PURE__ */ window.wp.element.createElement(de.Body, { className: "max-h-[70vh] overflow-y-auto" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3" }, PERSONA_TEMPLATES.map((t2, i2) => /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ae.Body, { className: "max-h-[70vh] overflow-y-auto" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3" }, PERSONA_TEMPLATES.map((t2, i2) => /* @__PURE__ */ window.wp.element.createElement(
     "div",
     {
       key: i2,
@@ -38287,7 +38553,7 @@ const TemplateLibrary = ({ isOpen, onClose, onSelect }) => {
       onClick: () => onSelect(t2)
     },
     /* @__PURE__ */ window.wp.element.createElement("div", { className: "p-6 pb-4" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-base! leading-tight font-extrabold text-gray-900" }, t2.name), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2" }, /* @__PURE__ */ window.wp.element.createElement(
-      Be,
+      He,
       {
         variant: "solid",
         className: `text-[9px]! uppercase ${getToneColor(t2.tone).text} ${getToneColor(t2.tone).background} ${getToneColor(t2.tone).border}`
@@ -38337,7 +38603,7 @@ const PersonaManager = ({
   const internalControls = usePersonaLibraryControls();
   const c2 = externalControls ?? internalControls;
   if (loadingPersonas || loadingUsers) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Syncing personas…", "structura"), size: "md", padding: "md" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Syncing personas…", "structura"), size: "md", padding: "md" });
   }
   const perSite = memberIds !== void 0;
   const memberSet = new Set(memberIds ?? []);
@@ -38352,7 +38618,7 @@ const PersonaManager = ({
     c2.setIsEditing(false);
   };
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, !hideActions && !showEmptyState && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-end gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: c2.openTemplates, className: "shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement(BookOpen, { className: "mr-2 size-4" }), " ", window.wp.i18n.__("Templates", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: c2.openNew, className: "shadow-brand-600/20 shadow-lg" }, /* @__PURE__ */ window.wp.element.createElement(Plus, { className: "mr-2 size-4" }), " ", window.wp.i18n.__("New Persona", "structura"))), showEmptyState ? emptyState ?? /* @__PURE__ */ window.wp.element.createElement(
-    jl,
+    Ol,
     {
       icon: /* @__PURE__ */ window.wp.element.createElement(Users, { size: 28 }),
       title: window.wp.i18n.__("No Personas Yet", "structura"),
@@ -38452,7 +38718,7 @@ const RunDetailPage = () => {
     return /* @__PURE__ */ window.wp.element.createElement(NotFoundState$1, null);
   }
   if (isLoading || !data?.run) {
-    return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow" }, /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading run…", "structura"), size: "lg", padding: "lg" }));
+    return /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow" }, /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading run…", "structura"), size: "lg", padding: "lg" }));
   }
   return /* @__PURE__ */ window.wp.element.createElement(RunDetailLoaded, { run: data.run });
 };
@@ -38556,7 +38822,7 @@ const RunStatusBadge = ({ status }) => {
   };
   const variant = variants[status] ?? variants.queued;
   const Icon2 = variant.Icon;
-  return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: variant.intent, variant: "solid" }, /* @__PURE__ */ window.wp.element.createElement(Icon2, { className: N("h-3 w-3", variant.spin && "animate-spin") }), variant.label);
+  return /* @__PURE__ */ window.wp.element.createElement(He, { intent: variant.intent, variant: "solid" }, /* @__PURE__ */ window.wp.element.createElement(Icon2, { className: N("h-3 w-3", variant.spin && "animate-spin") }), variant.label);
 };
 function authorityChipLabel(a3) {
   if (typeof a3.title === "string" && a3.title) return a3.title;
@@ -38844,7 +39110,7 @@ const RecentSinglePostRuns = () => {
   if (isLoading || runs.length === 0) {
     return null;
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase dark:text-white" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "text-brand-600 dark:text-brand-400 h-4 w-4" }), window.wp.i18n.__("Recent Generations", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden p-0! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-gray-100 bg-white px-6 py-4 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-xs font-bold tracking-widest text-gray-900 uppercase dark:text-white" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "text-brand-600 dark:text-brand-400 h-4 w-4" }), window.wp.i18n.__("Recent Generations", "structura")), /* @__PURE__ */ window.wp.element.createElement(
     Link$2,
     {
       to: "/generate",
@@ -38868,7 +39134,7 @@ const RecentSinglePostRuns = () => {
           className: "flex items-center justify-between gap-4 px-6 py-3"
         },
         /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(StatusIcon, { status: run.status })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! truncate text-sm font-medium text-neutral-900 dark:text-neutral-100" }, title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0.5! mb-0! text-[11px] text-neutral-500 dark:text-neutral-400" }, relativeTime(run.startedAt), run.headline && isInFlight ? ` • ${run.headline}` : ""))),
-        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, run.status === "succeeded" || run.status === "succeeded_with_warnings" ? /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "success" }, window.wp.i18n.__("Done", "structura")) : run.status === "failed" ? /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "destructive" }, window.wp.i18n.__("Failed", "structura")) : run.status === "cancelled" ? /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "secondary" }, window.wp.i18n.__("Canceled", "structura")) : /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "info" }, window.wp.i18n.__("Running", "structura")), run.resultPostUrl && (run.status === "succeeded" || run.status === "succeeded_with_warnings") && /* @__PURE__ */ window.wp.element.createElement(
+        /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, run.status === "succeeded" || run.status === "succeeded_with_warnings" ? /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "success" }, window.wp.i18n.__("Done", "structura")) : run.status === "failed" ? /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "destructive" }, window.wp.i18n.__("Failed", "structura")) : run.status === "cancelled" ? /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "secondary" }, window.wp.i18n.__("Canceled", "structura")) : /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "info" }, window.wp.i18n.__("Running", "structura")), run.resultPostUrl && (run.status === "succeeded" || run.status === "succeeded_with_warnings") && /* @__PURE__ */ window.wp.element.createElement(
           "a",
           {
             href: run.resultPostUrl,
@@ -38912,7 +39178,7 @@ const UpgradeCard = () => {
     domain: typeof window !== "undefined" ? window.location.hostname : void 0,
     plan
   });
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "relative flex h-full flex-col overflow-hidden rounded-lg border-l-4 border-l-purple-500 bg-linear-to-br from-purple-50/60 to-white p-6! shadow-sm dark:border-l-purple-500 dark:from-purple-950/20 dark:to-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "relative flex h-full flex-col overflow-hidden rounded-lg border-l-4 border-l-purple-500 bg-linear-to-br from-purple-50/60 to-white p-6! shadow-sm dark:border-l-purple-500 dark:from-purple-950/20 dark:to-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement(
     Sparkles,
     {
       "aria-hidden": "true",
@@ -39099,7 +39365,7 @@ const WizardShell = ({
     });
   };
   return window.wp.element.createPortal(
-    /* @__PURE__ */ window.wp.element.createElement("div", { className: "fixed inset-0 z-[100000] flex flex-col bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "grid shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-4 border-b border-neutral-200 bg-white px-6 py-4 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-self-start" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "contents dark:hidden" }, /* @__PURE__ */ window.wp.element.createElement(Xs, { view: "full", variant: "dark" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "s-hidden dark:contents" }, /* @__PURE__ */ window.wp.element.createElement(Xs, { view: "full", variant: "mono" }))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "justify-self-center text-sm font-semibold text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Setup wizard", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+    /* @__PURE__ */ window.wp.element.createElement("div", { className: "fixed inset-0 z-[100000] flex flex-col bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "grid shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-4 border-b border-neutral-200 bg-white px-6 py-4 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-self-start" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "contents dark:hidden" }, /* @__PURE__ */ window.wp.element.createElement(ed, { view: "full", variant: "dark" })), /* @__PURE__ */ window.wp.element.createElement("span", { className: "s-hidden dark:contents" }, /* @__PURE__ */ window.wp.element.createElement(ed, { view: "full", variant: "mono" }))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "justify-self-center text-sm font-semibold text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Setup wizard", "structura")), /* @__PURE__ */ window.wp.element.createElement(
       Link$2,
       {
         to: "/",
@@ -39230,7 +39496,7 @@ const WizardLicenseGate = ({
         }
       },
       /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex w-full flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-end" }, /* @__PURE__ */ window.wp.element.createElement(
-        Ie,
+        Ne,
         {
           label: window.wp.i18n.__("License Key", "structura"),
           placeholder: "ST-XXXX-XXXX-XXXX",
@@ -39701,7 +39967,7 @@ const WizardStep1Identity = () => {
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Quick site check", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-base text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
     "We pulled these details from WordPress. Confirm they're right — anything read-only here comes straight from your WordPress settings.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-8" }, isLoading || !profile || !draft ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex h-24 items-center justify-center" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Reading site identity…", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement("dl", { className: "grid grid-cols-1 gap-6 sm:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-8" }, isLoading || !profile || !draft ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex h-24 items-center justify-center" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Reading site identity…", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement("dl", { className: "grid grid-cols-1 gap-6 sm:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement(
     Field$1,
     {
       icon: /* @__PURE__ */ window.wp.element.createElement(Globe, { size: 14, className: "text-brand-500" }),
@@ -39730,7 +39996,7 @@ const WizardStep1Identity = () => {
       value: profile.homeUrl || window.wp.i18n.__("Not provided", "structura")
     }
   )), isPaidLicense ? /* @__PURE__ */ window.wp.element.createElement(
-    yi,
+    Ci,
     {
       label: window.wp.i18n.__("Logo", "structura"),
       accept: "image/*",
@@ -39748,7 +40014,7 @@ const WizardStep1Identity = () => {
     "Enable when WordPress isn't the public website (e.g. Next.js front-end pulling content via REST/GraphQL).",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Headless mode", "structura"),
       hiddenLabel: true,
@@ -39756,7 +40022,7 @@ const WizardStep1Identity = () => {
       onChange: (checked) => update({ isHeadless: checked })
     }
   )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Public website URL", "structura"),
       value: draft.publicUrl,
@@ -39769,7 +40035,7 @@ const WizardStep1Identity = () => {
   ) : window.wp.i18n.__(
     "Defaults to your WordPress home URL. Leave blank to use it.",
     "structura"
-  ))))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
+  ))))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
     "Everything saves at the end of setup. Need to change something later? Edit it under Site → Info.",
     "structura"
   ))))));
@@ -39821,7 +40087,7 @@ const WizardStep2AiEngine = () => {
     }
   }, [hasWorkingProvider, defaults, providers, setStepValid, setStep2Draft]);
   if (isLoading || !settings || !catalog || !providers || !defaults) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16" }, /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Syncing AI providers…", "structura"), size: "md" }));
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16" }, /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Syncing AI providers…", "structura"), size: "md" }));
   }
   const openWizard = (id, reconfigure = false) => {
     const meta = catalog[id];
@@ -40148,7 +40414,7 @@ const PositioningPagesRead = ({
 }) => {
   if (pages.length === 0) return null;
   const title = drafted ? window.wp.i18n.__("Drafted from these pages", "structura") : window.wp.i18n.__("Pages we read from your site", "structura");
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs font-semibold text-neutral-700 dark:text-neutral-300" }, title), /* @__PURE__ */ window.wp.element.createElement("ul", { "aria-label": title, className: "m-0! grid grid-cols-[max-content_minmax(0,1fr)] gap-x-2 gap-y-1.5 p-0!" }, pages.map((page) => /* @__PURE__ */ window.wp.element.createElement("li", { key: page.url, className: "m-0! col-span-2 grid grid-cols-subgrid items-center text-[13px]" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default" }, (ROLE_LABELS[page.role] ?? ROLE_LABELS.other)())), /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs font-semibold text-neutral-700 dark:text-neutral-300" }, title), /* @__PURE__ */ window.wp.element.createElement("ul", { "aria-label": title, className: "m-0! grid grid-cols-[max-content_minmax(0,1fr)] gap-x-2 gap-y-1.5 p-0!" }, pages.map((page) => /* @__PURE__ */ window.wp.element.createElement("li", { key: page.url, className: "m-0! col-span-2 grid grid-cols-subgrid items-center text-[13px]" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default" }, (ROLE_LABELS[page.role] ?? ROLE_LABELS.other)())), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: page.url,
@@ -40164,7 +40430,7 @@ const PositioningTextArea = ({
   value,
   ...rest
 }) => /* @__PURE__ */ window.wp.element.createElement(
-  Na,
+  La,
   {
     ...rest,
     value,
@@ -40184,7 +40450,7 @@ const RedraftConfirmDialog = ({
   onClose,
   onConfirm
 }) => /* @__PURE__ */ window.wp.element.createElement(
-  xs,
+  bs,
   {
     isOpen,
     onClose,
@@ -40252,7 +40518,7 @@ const WizardStep3SeoIntelligence = () => {
   const { data: siteAnalysis } = useSiteAnalysisQuery();
   const { data: savedPositioning } = useWizardPositioningQuery();
   const suggestedCompetitors = siteAnalysis?.suggestedCompetitors ?? [];
-  const { successToast, errorToast } = vs();
+  const { successToast, errorToast } = ws();
   const { isPaidLicense } = useLicense();
   const step3 = useWizardStore((s2) => s2.drafts.step3);
   const setStep3Draft = useWizardStore((s2) => s2.setStep3Draft);
@@ -40452,7 +40718,7 @@ const WizardStep3SeoIntelligence = () => {
     )
   });
   if (autoSuggesting) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Tell us about your business", "structura"))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Tell us about your business", "structura"))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
       WizardMagicLoader,
       {
         icon: Search,
@@ -40465,7 +40731,7 @@ const WizardStep3SeoIntelligence = () => {
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Tell us about your business", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-base text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
     "Three quick questions and a couple of competitors. We'll do the heavy lifting from there — each campaign discovers its own keywords and sources.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-5 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-5 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
     SectionHeader,
     {
       number: 1,
@@ -40518,7 +40784,7 @@ const WizardStep3SeoIntelligence = () => {
         "structura"
       )
     }
-  ), /* @__PURE__ */ window.wp.element.createElement(PositioningPagesRead, { pages: pagesRead, drafted: true }), positioningSource === "ai_draft" ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "info" }, window.wp.i18n.__("AI draft", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
+  ), /* @__PURE__ */ window.wp.element.createElement(PositioningPagesRead, { pages: pagesRead, drafted: true }), positioningSource === "ai_draft" ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "info" }, window.wp.i18n.__("AI draft", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
     "Edit anything that doesn't feel right — your changes overwrite the draft.",
     "structura"
   ))) : null, /* @__PURE__ */ window.wp.element.createElement(
@@ -40531,7 +40797,7 @@ const WizardStep3SeoIntelligence = () => {
         void runAiDraft();
       }
     }
-  )), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-5 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-5 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
     SectionHeader,
     {
       number: 2,
@@ -40539,7 +40805,7 @@ const WizardStep3SeoIntelligence = () => {
       label: window.wp.i18n.__("Sites you compete with", "structura")
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Cs,
+    Ts,
     {
       kind: "domain",
       labels: buildChipListLabels(),
@@ -40565,7 +40831,7 @@ const WizardStep3SeoIntelligence = () => {
       }
     }
   )), /* @__PURE__ */ window.wp.element.createElement(
-    Rs,
+    _s,
     {
       binding: "site",
       value: savedReferralLinks,
@@ -40643,7 +40909,7 @@ function PickSentence({
     window.wp.i18n.__("Our pick for %1$s is <b>%2$s</b>, in your colors", "structura"),
     [siteName, signatureName(suggestion.pick)]
   ), palette.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
-    si,
+    pa,
     {
       colors: palette,
       size: 16,
@@ -40793,7 +41059,7 @@ const WizardStep4Visuals = () => {
     });
   }, [videoEligibility, step4, presetsData, defaultTextProvider]);
   if (!passSettled) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Visual signature", "structura"))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Visual signature", "structura"))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
       WizardMagicLoader,
       {
         icon: Image,
@@ -40806,7 +41072,7 @@ const WizardStep4Visuals = () => {
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, window.wp.i18n.__("Visual signature", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-base text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
     "Every image on your blog shares one look. We picked one for your brand; change it now or later on the Visuals page.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-8" }, /* @__PURE__ */ window.wp.element.createElement(
     PickSentence,
     {
       siteName: profile?.name || publicUrl || "",
@@ -40850,8 +41116,8 @@ const WizardStep4Visuals = () => {
       onClick: () => setVideoOpen((open) => !open),
       className: videoOpen ? "flex w-full cursor-pointer items-center gap-3 rounded-xl rounded-b-none border border-b-0 border-neutral-200 bg-neutral-50/70 px-4 py-3 text-left transition-all dark:border-neutral-700 dark:bg-neutral-800/40" : "flex w-full cursor-pointer items-center gap-3 rounded-xl border border-neutral-200 bg-white px-4 py-3 text-left transition-all hover:border-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-neutral-600"
     },
-    /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300" }, /* @__PURE__ */ window.wp.element.createElement(Ms, { className: "h-4.5 w-4.5" })),
-    /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Video styling", "structura")), /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "primary" }, window.wp.i18n.__("Suggested for you", "structura"))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-0.5 block truncate text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.sprintf(
+    /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300" }, /* @__PURE__ */ window.wp.element.createElement(Fs, { className: "h-4.5 w-4.5" })),
+    /* @__PURE__ */ window.wp.element.createElement("span", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Video styling", "structura")), /* @__PURE__ */ window.wp.element.createElement(He, { intent: "primary" }, window.wp.i18n.__("Suggested for you", "structura"))), /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-0.5 block truncate text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.sprintf(
       /* translators: %s: style summary, e.g. "Kinetic · captions bottom · brand-palette accents" */
       window.wp.i18n.__("%s — edit anytime in Visuals.", "structura"),
       [
@@ -40900,7 +41166,7 @@ const WizardStep4Visuals = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, null),
     /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, ASPECT_RATIOS.map((r2) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: r2.value, value: r2.value }, r2.label)))
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("label", { className: "flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Image format", "structura"), !isPaidLicense ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "premium" }, window.wp.i18n.__("Pro", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("label", { className: "flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Image format", "structura"), !isPaidLicense ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "premium" }, window.wp.i18n.__("Pro", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(
     Tr,
     {
       value: draft.format,
@@ -40910,11 +41176,11 @@ const WizardStep4Visuals = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Tr.Trigger, null),
     /* @__PURE__ */ window.wp.element.createElement(Tr.Content, { className: "w-(--button-width)" }, FORMATS.map((f2) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: f2.value, value: f2.value }, f2.label)))
-  ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-4 border-t border-neutral-100 pt-6 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-sm font-medium text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Optimize images on upload", "structura"), !isPaidLicense ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "premium" }, window.wp.i18n.__("Pro", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-4 border-t border-neutral-100 pt-6 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-sm font-medium text-neutral-900 dark:text-neutral-100" }, window.wp.i18n.__("Optimize images on upload", "structura"), !isPaidLicense ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "premium" }, window.wp.i18n.__("Pro", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Re-encode and resize generated images for fast page loads.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Optimize images on upload", "structura"),
       hiddenLabel: true,
@@ -40922,7 +41188,7 @@ const WizardStep4Visuals = () => {
       onChange: (checked) => update({ optimizeOnUpload: checked }),
       disabled: !isPaidLicense
     }
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
+  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
     "Everything saves at the end. Edit later under Settings → Visuals.",
     "structura"
   ))))));
@@ -41023,7 +41289,7 @@ const WizardStep5Persona = () => {
   ) : window.wp.i18n.__(
     "Personas are the voices that write your posts. We've set you up with a House voice to start. Tailor it, pull more from templates, or add your own — campaigns rotate through the voices writing for this site.",
     "structura"
-  ))), showLoader ? /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), showLoader ? /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8" }, /* @__PURE__ */ window.wp.element.createElement(
     WizardMagicLoader,
     {
       icon: Users,
@@ -41038,7 +41304,7 @@ const WizardStep5Persona = () => {
       onUnbind: (id) => void removeMembership(id),
       binding: isBinding
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-neutral-200 bg-neutral-50 px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "info" }, window.wp.i18n.__("Tip", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
     "Two or three distinct voices keep a blog from sounding repetitive. Only voices bound to this site write for it; the rest stay in your workspace library to bind whenever you want.",
     "structura"
   )))));
@@ -41059,7 +41325,7 @@ const WizardStep6Done = ({
     navigate("/onboarding");
   };
   const inputStepCount = 5;
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-10 p-8 sm:p-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col items-center gap-4 text-center" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-brand-400 to-brand-600 text-white shadow-lg shadow-brand-500/30" }, /* @__PURE__ */ window.wp.element.createElement(PartyPopper, { size: 24 })), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50 sm:text-4xl" }, window.wp.i18n.__("You're all set", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-xl text-base text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-10 p-8 sm:p-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col items-center gap-4 text-center" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-brand-400 to-brand-600 text-white shadow-lg shadow-brand-500/30" }, /* @__PURE__ */ window.wp.element.createElement(PartyPopper, { size: 24 })), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50 sm:text-4xl" }, window.wp.i18n.__("You're all set", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-xl text-base text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
     "Your setup is saved and Structura is ready to start writing. Pick where to begin — you can edit any of these choices later.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium uppercase tracking-wider text-emerald-600 dark:text-emerald-400" }, completedSteps.filter((s2) => s2 <= inputStepCount).length, " /", " ", inputStepCount, " ", window.wp.i18n.__("steps configured", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement(
@@ -41130,7 +41396,7 @@ const LockedStepCard = ({
   window.wp.element.useEffect(() => {
     setStepValid(step, true);
   }, [step, setStepValid]);
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, title)), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col items-center gap-6 p-12" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex h-12 w-12 items-center justify-center rounded-full bg-brand-50 text-brand-500 dark:bg-brand-950/30" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 18 })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center gap-2 text-center" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-lg font-medium text-neutral-900 dark:text-neutral-50" }, valueStatement), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-md text-sm text-neutral-600 dark:text-neutral-400" }, detail)), /* @__PURE__ */ window.wp.element.createElement("a", { href: upgradeHref2, target: "_blank", rel: "noreferrer", className: "contents" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", size: "md" }, window.wp.i18n.__("Upgrade to unlock", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-8" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex flex-col gap-3 text-center" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50" }, title)), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col items-center gap-6 p-12" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex h-12 w-12 items-center justify-center rounded-full bg-brand-50 text-brand-500 dark:bg-brand-950/30" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { size: 18 })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center gap-2 text-center" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-lg font-medium text-neutral-900 dark:text-neutral-50" }, valueStatement), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-md text-sm text-neutral-600 dark:text-neutral-400" }, detail)), /* @__PURE__ */ window.wp.element.createElement("a", { href: upgradeHref2, target: "_blank", rel: "noreferrer", className: "contents" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", size: "md" }, window.wp.i18n.__("Upgrade to unlock", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Continue past this step for now — you can come back any time.",
     "structura"
   ))));
@@ -41593,7 +41859,7 @@ const OnboardingResumeTile = () => {
     ),
     cta: window.wp.i18n.__("Refresh setup", "structura")
   };
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex items-center justify-between gap-6 border-brand-200 bg-brand-50 p-5 dark:border-brand-900/40 dark:bg-brand-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-500 text-white" }, copy.icon), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-semibold text-neutral-900 dark:text-neutral-50" }, copy.title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-600 dark:text-neutral-400" }, copy.subtitle))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex items-center justify-between gap-6 border-brand-200 bg-brand-50 p-5 dark:border-brand-900/40 dark:bg-brand-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-500 text-white" }, copy.icon), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-semibold text-neutral-900 dark:text-neutral-50" }, copy.title), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-600 dark:text-neutral-400" }, copy.subtitle))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "primary",
@@ -41627,7 +41893,7 @@ const RestartWizardCard = () => {
     setActiveStep(1);
     navigate("/onboarding");
   };
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(WandSparkles, { size: 14, className: "text-brand-500" }), window.wp.i18n.__("Setup wizard", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(WandSparkles, { size: 14, className: "text-brand-500" }), window.wp.i18n.__("Setup wizard", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Walk through guided setup again — site info, AI engine, SEO, visuals, and personas. Your saved settings are kept; you'll just step through them from the start.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(
@@ -41647,7 +41913,7 @@ const PositioningCard = () => {
   const { data, isLoading } = useWizardPositioningQuery();
   const save = useSaveWizardPositioningMutation();
   const suggest = useSuggestWizardPositioningMutation();
-  const { successToast, errorToast } = vs();
+  const { successToast, errorToast } = ws();
   const [draft, setDraft] = window.wp.element.useState(null);
   const sessionDraftRef = window.wp.element.useRef(null);
   const [pagesRead, setPagesRead] = window.wp.element.useState(null);
@@ -41706,7 +41972,7 @@ const PositioningCard = () => {
   const value = draft ?? EMPTY;
   const dirty = !!data?.positioning && (value.what !== data.positioning.what || value.who !== data.positioning.who || value.problem !== data.positioning.problem);
   const canSave = !!draft && (value.what.trim() || value.who.trim() || value.problem.trim()) && (dirty || !data?.positioning);
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Target, { size: 14, className: "text-brand-500" }), window.wp.i18n.__("Positioning", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! flex! items-center gap-2 text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Target, { size: 14, className: "text-brand-500" }), window.wp.i18n.__("Positioning", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "What you do, who you serve, and the problem you solve. Steers every campaign Structura writes.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex shrink-0 items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
@@ -41777,7 +42043,7 @@ const PositioningCard = () => {
     }
   ));
 };
-const PositioningFieldSkeleton = () => /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-3 w-44" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-[60px] w-full" }));
+const PositioningFieldSkeleton = () => /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-3 w-44" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-[60px] w-full" }));
 const DashboardPage = () => {
   const navigate = useNavigate();
   const { data: stats, isLoading: loadingStats } = useStatsQuery();
@@ -41791,7 +42057,7 @@ const DashboardPage = () => {
   const isEngineReady = hasPersona && (isManagedAiPlan || hasApiKey);
   const isGlobalLoading = loadingStats || isLicensed && loadingJobs;
   if (isGlobalLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading dashboard…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading dashboard…", "structura"), size: "lg", padding: "lg" });
   }
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Overview", "structura")), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Your content at a glance.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
@@ -47218,163 +47484,163 @@ function requireCronstrueI18n() {
             905(__unused_webpack_module, exports$12) {
               Object.defineProperty(exports$12, "__esModule", { value: true });
               exports$12.pl = void 0;
-              var pl = (function() {
-                function pl2() {
+              var pl2 = (function() {
+                function pl3() {
                 }
-                pl2.prototype.atX0SecondsPastTheMinuteGt20 = function() {
+                pl3.prototype.atX0SecondsPastTheMinuteGt20 = function() {
                   return null;
                 };
-                pl2.prototype.atX0MinutesPastTheHourGt20 = function() {
+                pl3.prototype.atX0MinutesPastTheHourGt20 = function() {
                   return null;
                 };
-                pl2.prototype.commaMonthX0ThroughMonthX1 = function() {
+                pl3.prototype.commaMonthX0ThroughMonthX1 = function() {
                   return null;
                 };
-                pl2.prototype.commaYearX0ThroughYearX1 = function() {
+                pl3.prototype.commaYearX0ThroughYearX1 = function() {
                   return null;
                 };
-                pl2.prototype.use24HourTimeFormatByDefault = function() {
+                pl3.prototype.use24HourTimeFormatByDefault = function() {
                   return true;
                 };
-                pl2.prototype.anErrorOccuredWhenGeneratingTheExpressionD = function() {
+                pl3.prototype.anErrorOccuredWhenGeneratingTheExpressionD = function() {
                   return "Wystąpił błąd podczas generowania opisu wyrażenia cron. Sprawdź składnię wyrażenia cron.";
                 };
-                pl2.prototype.at = function() {
+                pl3.prototype.at = function() {
                   return "O";
                 };
-                pl2.prototype.atSpace = function() {
+                pl3.prototype.atSpace = function() {
                   return "O ";
                 };
-                pl2.prototype.atX0 = function() {
+                pl3.prototype.atX0 = function() {
                   return "o %s";
                 };
-                pl2.prototype.atX0MinutesPastTheHour = function() {
+                pl3.prototype.atX0MinutesPastTheHour = function() {
                   return "w %s minucie";
                 };
-                pl2.prototype.atX0SecondsPastTheMinute = function() {
+                pl3.prototype.atX0SecondsPastTheMinute = function() {
                   return "w %s sekundzie";
                 };
-                pl2.prototype.betweenX0AndX1 = function() {
+                pl3.prototype.betweenX0AndX1 = function() {
                   return "od %s do %s";
                 };
-                pl2.prototype.commaBetweenDayX0AndX1OfTheMonth = function() {
+                pl3.prototype.commaBetweenDayX0AndX1OfTheMonth = function() {
                   return ", od %s-ego do %s-ego dnia miesiąca";
                 };
-                pl2.prototype.commaEveryDay = function() {
+                pl3.prototype.commaEveryDay = function() {
                   return ", co dzień";
                 };
-                pl2.prototype.commaEveryX0Days = function() {
+                pl3.prototype.commaEveryX0Days = function() {
                   return ", co %s dni";
                 };
-                pl2.prototype.commaEveryX0DaysOfTheWeek = function() {
+                pl3.prototype.commaEveryX0DaysOfTheWeek = function() {
                   return ", co %s dni tygodnia";
                 };
-                pl2.prototype.commaEveryX0Months = function() {
+                pl3.prototype.commaEveryX0Months = function() {
                   return ", co %s miesięcy";
                 };
-                pl2.prototype.commaEveryX0Years = function() {
+                pl3.prototype.commaEveryX0Years = function() {
                   return ", co %s lat";
                 };
-                pl2.prototype.commaOnDayX0OfTheMonth = function() {
+                pl3.prototype.commaOnDayX0OfTheMonth = function() {
                   return ", %s-ego dnia miesiąca";
                 };
-                pl2.prototype.commaOnlyInX0 = function() {
+                pl3.prototype.commaOnlyInX0 = function() {
                   return ", tylko %s";
                 };
-                pl2.prototype.commaOnlyOnX0 = function() {
+                pl3.prototype.commaOnlyOnX0 = function() {
                   return ", tylko %s";
                 };
-                pl2.prototype.commaAndOnX0 = function() {
+                pl3.prototype.commaAndOnX0 = function() {
                   return ", i %s";
                 };
-                pl2.prototype.commaOnThe = function() {
+                pl3.prototype.commaOnThe = function() {
                   return ", ";
                 };
-                pl2.prototype.commaOnTheLastDayOfTheMonth = function() {
+                pl3.prototype.commaOnTheLastDayOfTheMonth = function() {
                   return ", ostatni dzień miesiąca";
                 };
-                pl2.prototype.commaOnTheLastWeekdayOfTheMonth = function() {
+                pl3.prototype.commaOnTheLastWeekdayOfTheMonth = function() {
                   return ", ostatni dzień roboczy miesiąca";
                 };
-                pl2.prototype.commaDaysBeforeTheLastDayOfTheMonth = function() {
+                pl3.prototype.commaDaysBeforeTheLastDayOfTheMonth = function() {
                   return ", %s dni przed ostatnim dniem miesiąca";
                 };
-                pl2.prototype.commaOnTheLastX0OfTheMonth = function() {
+                pl3.prototype.commaOnTheLastX0OfTheMonth = function() {
                   return ", ostatni %s miesiąca";
                 };
-                pl2.prototype.commaOnTheX0OfTheMonth = function() {
+                pl3.prototype.commaOnTheX0OfTheMonth = function() {
                   return ", %s miesiąca";
                 };
-                pl2.prototype.commaX0ThroughX1 = function() {
+                pl3.prototype.commaX0ThroughX1 = function() {
                   return ", od %s do %s";
                 };
-                pl2.prototype.commaAndX0ThroughX1 = function() {
+                pl3.prototype.commaAndX0ThroughX1 = function() {
                   return ", i od %s do %s";
                 };
-                pl2.prototype.everyHour = function() {
+                pl3.prototype.everyHour = function() {
                   return "co godzinę";
                 };
-                pl2.prototype.everyMinute = function() {
+                pl3.prototype.everyMinute = function() {
                   return "co minutę";
                 };
-                pl2.prototype.everyMinuteBetweenX0AndX1 = function() {
+                pl3.prototype.everyMinuteBetweenX0AndX1 = function() {
                   return "Co minutę od %s do %s";
                 };
-                pl2.prototype.everySecond = function() {
+                pl3.prototype.everySecond = function() {
                   return "co sekundę";
                 };
-                pl2.prototype.everyX0Hours = function() {
+                pl3.prototype.everyX0Hours = function() {
                   return "co %s godzin";
                 };
-                pl2.prototype.everyX0Minutes = function() {
+                pl3.prototype.everyX0Minutes = function() {
                   return "co %s minut";
                 };
-                pl2.prototype.everyX0Seconds = function() {
+                pl3.prototype.everyX0Seconds = function() {
                   return "co %s sekund";
                 };
-                pl2.prototype.fifth = function() {
+                pl3.prototype.fifth = function() {
                   return "piąty";
                 };
-                pl2.prototype.first = function() {
+                pl3.prototype.first = function() {
                   return "pierwszy";
                 };
-                pl2.prototype.firstWeekday = function() {
+                pl3.prototype.firstWeekday = function() {
                   return "pierwszy dzień roboczy";
                 };
-                pl2.prototype.fourth = function() {
+                pl3.prototype.fourth = function() {
                   return "czwarty";
                 };
-                pl2.prototype.minutesX0ThroughX1PastTheHour = function() {
+                pl3.prototype.minutesX0ThroughX1PastTheHour = function() {
                   return "minuty od %s do %s";
                 };
-                pl2.prototype.second = function() {
+                pl3.prototype.second = function() {
                   return "drugi";
                 };
-                pl2.prototype.secondsX0ThroughX1PastTheMinute = function() {
+                pl3.prototype.secondsX0ThroughX1PastTheMinute = function() {
                   return "sekundy od %s do %s";
                 };
-                pl2.prototype.spaceAnd = function() {
+                pl3.prototype.spaceAnd = function() {
                   return " i";
                 };
-                pl2.prototype.spaceX0OfTheMonth = function() {
+                pl3.prototype.spaceX0OfTheMonth = function() {
                   return " %s miesiąca";
                 };
-                pl2.prototype.lastDay = function() {
+                pl3.prototype.lastDay = function() {
                   return "ostatni dzień";
                 };
-                pl2.prototype.third = function() {
+                pl3.prototype.third = function() {
                   return "trzeci";
                 };
-                pl2.prototype.weekdayNearestDayX0 = function() {
+                pl3.prototype.weekdayNearestDayX0 = function() {
                   return "dzień roboczy najbliższy %s-ego dnia";
                 };
-                pl2.prototype.commaStartingX0 = function() {
+                pl3.prototype.commaStartingX0 = function() {
                   return ", startowy %s";
                 };
-                pl2.prototype.daysOfTheWeek = function() {
+                pl3.prototype.daysOfTheWeek = function() {
                   return ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
                 };
-                pl2.prototype.monthsOfTheYear = function() {
+                pl3.prototype.monthsOfTheYear = function() {
                   return [
                     "styczeń",
                     "luty",
@@ -47390,12 +47656,12 @@ function requireCronstrueI18n() {
                     "grudzień"
                   ];
                 };
-                pl2.prototype.onTheHour = function() {
+                pl3.prototype.onTheHour = function() {
                   return "o pełnej godzinie";
                 };
-                return pl2;
+                return pl3;
               })();
-              exports$12.pl = pl;
+              exports$12.pl = pl2;
             },
             /***/
             556(__unused_webpack_module, exports$12) {
@@ -50463,7 +50729,7 @@ const CampaignsPage = () => {
   const completedCount = campaigns.filter((c2) => c2.status === "completed").length;
   const visibleCampaigns = hideCompleted ? sorted.filter((c2) => c2.status !== "completed") : sorted;
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading campaigns…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading campaigns…", "structura"), size: "lg", padding: "lg" });
   }
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mx-auto max-w-4xl space-y-8" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Campaigns", "structura")), isFetching && !isLoading && /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "animate-spin text-neutral-400" })), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Create and manage your content campaigns.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, isLicensed && campaignCap !== null && /* @__PURE__ */ window.wp.element.createElement(
     "span",
@@ -50620,7 +50886,7 @@ const CampaignCard = ({
         }
       )
     ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1 space-y-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2.5" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! truncate text-base font-bold text-neutral-900 dark:text-white" }, identity2.name), /* @__PURE__ */ window.wp.element.createElement(
-      Be,
+      He,
       {
         variant: "solid",
         intent: getBadgeIntentByCampaignStatus(campaign.status),
@@ -50742,7 +51008,7 @@ const EmptyState$1 = ({
   engineBlockedReason,
   onNew
 }) => /* @__PURE__ */ window.wp.element.createElement(
-  jl,
+  Ol,
   {
     icon: /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 24 }),
     title: window.wp.i18n.__("No campaigns yet", "structura"),
@@ -50809,7 +51075,7 @@ function getAddonCatalogEntry(id) {
   }
 }
 const AddonCard = ({ state, catalog, domain }) => {
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-6! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-6! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
     "div",
     {
       className: N(
@@ -50824,11 +51090,11 @@ const AddonCard = ({ state, catalog, domain }) => {
 function renderStatusBadge(state) {
   switch (state.kind) {
     case "bundled_included":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success", variant: "solid" }, window.wp.i18n.__("Included", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success", variant: "solid" }, window.wp.i18n.__("Included", "structura"));
     case "grace_orphan":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Action required", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning", variant: "solid" }, window.wp.i18n.__("Action required", "structura"));
     case "not_entitled":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "secondary", variant: "solid" }, window.wp.i18n.__("Not included", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { intent: "secondary", variant: "solid" }, window.wp.i18n.__("Not included", "structura"));
   }
 }
 function renderUsageLine(state) {
@@ -50908,7 +51174,7 @@ function renderGraceBanner(state) {
     ),
     dateLabel
   );
-  return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning", className: "mt-4" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, reasonTitle), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, reasonBody));
+  return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning", className: "mt-4" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, reasonTitle), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, reasonBody));
 }
 const ADDON_IDS = ["channels"];
 const AddonsSection = ({
@@ -50917,7 +51183,7 @@ const AddonsSection = ({
   domain,
   returnTo
 }) => {
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Package, { className: "h-5 w-5 text-gray-400 dark:text-gray-600" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Add-ons for This Site", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, ADDON_IDS.map((addonId) => {
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Package, { className: "h-5 w-5 text-gray-400 dark:text-gray-600" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Add-ons for This Site", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, ADDON_IDS.map((addonId) => {
     const state = computeAddonCardState(
       addonId,
       entitlements[addonId],
@@ -50940,7 +51206,7 @@ const WorkspaceMembershipCard = () => {
   if (!workspace) return null;
   if (workspace.activationsCount <= 1) return null;
   const siblings = Math.max(0, workspace.activationsCount - 1);
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-6! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl bg-violet-50 p-2 ring-1 ring-violet-100 dark:bg-violet-950/30 dark:ring-violet-900/50" }, /* @__PURE__ */ window.wp.element.createElement(Layers, { className: "h-5 w-5 text-violet-600 dark:text-violet-400" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-[11px] font-bold tracking-widest text-gray-500 uppercase dark:text-gray-400" }, window.wp.i18n.__("Workspace", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! truncate text-base font-semibold text-gray-900 dark:text-white" }, workspace.name), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-6! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl bg-violet-50 p-2 ring-1 ring-violet-100 dark:bg-violet-950/30 dark:ring-violet-900/50" }, /* @__PURE__ */ window.wp.element.createElement(Layers, { className: "h-5 w-5 text-violet-600 dark:text-violet-400" })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-[11px] font-bold tracking-widest text-gray-500 uppercase dark:text-gray-400" }, window.wp.i18n.__("Workspace", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! truncate text-base font-semibold text-gray-900 dark:text-white" }, workspace.name), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.sprintf(
     /* translators: 1: workspace name (interpolated above), 2: number of OTHER sites in the workspace (excludes the current site). */
     window.wp.i18n._n(
       "This site is part of the workspace alongside %d other site.",
@@ -50997,7 +51263,7 @@ const ResetLine = ({ at: at2 }) => /* @__PURE__ */ window.wp.element.createEleme
 ));
 const SiteUsage = ({ usage }) => {
   if (usage.isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Loading this month's usage…", "structura")), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-8" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-8" }));
+    return /* @__PURE__ */ window.wp.element.createElement("div", { role: "status", className: "mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "sr-only" }, window.wp.i18n.__("Loading this month's usage…", "structura")), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-8" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-8" }));
   }
   const cycle = usage.data?.cycleUsage ?? null;
   if (cycle?.kind === "managed") {
@@ -51099,10 +51365,10 @@ const Account = () => {
     "Connect a free account to unlock Headings, Featured Images, and Scheduled tasks.",
     "structura"
   );
-  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white" }, window.wp.i18n.__("Account & License", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Your plan and usage for this site.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, paymentAttention && /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning", role: "status" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Your payment needs attention", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(PageContainer, { variant: "narrow", className: "space-y-10" }, /* @__PURE__ */ window.wp.element.createElement("header", { className: "mb-10" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white" }, window.wp.i18n.__("Account & License", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Your plan and usage for this site.", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, paymentAttention && /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning", role: "status" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Your payment needs attention", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "We could not collect your latest payment. Update your payment method, then check the outstanding invoice.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       className: "w-full sm:w-auto",
@@ -51110,7 +51376,7 @@ const Account = () => {
     },
     window.wp.i18n.__("Fix payment in customer portal", "structura"),
     /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "ml-2 size-4" })
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-x-3 gap-y-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-2xl leading-tight font-bold tracking-tight text-gray-900! dark:text-white!" }, heroTitle), paidPlan && (paymentAttention ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning" }, window.wp.i18n.__("Payment overdue", "structura")) : status === "active" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success" }, window.wp.i18n.__("Active", "structura")) : null)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! max-w-xl text-sm leading-relaxed text-gray-500 dark:text-gray-400" }, heroDescription), paidPlan && /* @__PURE__ */ window.wp.element.createElement(SiteUsage, { usage }), !isLicensed && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-6 flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-x-3 gap-y-2" }, /* @__PURE__ */ window.wp.element.createElement("h2", { className: "m-0! text-2xl leading-tight font-bold tracking-tight text-gray-900! dark:text-white!" }, heroTitle), paidPlan && (paymentAttention ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning" }, window.wp.i18n.__("Payment overdue", "structura")) : status === "active" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success" }, window.wp.i18n.__("Active", "structura")) : null)), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! max-w-xl text-sm leading-relaxed text-gray-500 dark:text-gray-400" }, heroDescription), paidPlan && /* @__PURE__ */ window.wp.element.createElement(SiteUsage, { usage }), !isLicensed && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-6 flex flex-wrap items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       href: buildPortalSignupUrl({
@@ -51159,8 +51425,8 @@ const Account = () => {
   )), paidPlan && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-4! mb-0! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
     "Billing changes are made in the customer portal. You may need to sign in as the payer.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(WorkspaceMembershipCard, null), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Key, { className: "h-5 w-5 text-gray-400 dark:text-gray-600" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("License Activation", "structura"))), !license.masked_key ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-end gap-3 md:flex-row" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  ))), /* @__PURE__ */ window.wp.element.createElement(WorkspaceMembershipCard, null), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8! shadow-sm" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Key, { className: "h-5 w-5 text-gray-400 dark:text-gray-600" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("License Activation", "structura"))), !license.masked_key ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-end gap-3 md:flex-row" }, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       label: window.wp.i18n.__("License Key", "structura"),
       placeholder: !isLicensed ? "ST-XXXX-XXXX-XXXX" : "ST-PRO-XXXX-XXXX",
@@ -51210,7 +51476,7 @@ const Account = () => {
       className: "text-brand-600 dark:text-brand-400 font-bold hover:underline"
     },
     window.wp.i18n.__("View Pricing", "structura")
-  ))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-between gap-6 rounded-xl border border-gray-100 bg-gray-50 p-6 md:flex-row dark:border-neutral-800 dark:bg-neutral-950/50" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "success" }, formatPlanName(plan, cloudPosts)), cloudStatus?.valid && /* @__PURE__ */ window.wp.element.createElement(ve, { title: window.wp.i18n.__("Cloud Connection Verified", "structura") }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "h-4 w-4 text-emerald-500" }))), /* @__PURE__ */ window.wp.element.createElement("code", { className: "font-mono text-sm tracking-tighter text-gray-600 dark:text-gray-400" }, license?.masked_key), license.plan === "none" && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+  ))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-between gap-6 rounded-xl border border-gray-100 bg-gray-50 p-6 md:flex-row dark:border-neutral-800 dark:bg-neutral-950/50" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "success" }, formatPlanName(plan, cloudPosts)), cloudStatus?.valid && /* @__PURE__ */ window.wp.element.createElement(ye, { title: window.wp.i18n.__("Cloud Connection Verified", "structura") }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "h-4 w-4 text-emerald-500" }))), /* @__PURE__ */ window.wp.element.createElement("code", { className: "font-mono text-sm tracking-tighter text-gray-600 dark:text-gray-400" }, license?.masked_key), license.plan === "none" && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
     "Your license is currently inactive. Please contact support if you believe this is an error.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(
@@ -51237,7 +51503,7 @@ const Account = () => {
       rel: "noreferrer",
       className: "group block no-underline"
     },
-    /* @__PURE__ */ window.wp.element.createElement(yt, { className: "duration-normal hover:border-brand-300 dark:hover:border-brand-800 shadow-sm transition-all" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "bg-brand-50 text-brand-600 duration-normal dark:bg-brand-950/30 dark:text-brand-400 rounded-xl p-3 transition-transform group-hover:scale-110" }, /* @__PURE__ */ window.wp.element.createElement(BookOpen, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Documentation", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+    /* @__PURE__ */ window.wp.element.createElement(wt, { className: "duration-normal hover:border-brand-300 dark:hover:border-brand-800 shadow-sm transition-all" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "bg-brand-50 text-brand-600 duration-normal dark:bg-brand-950/30 dark:text-brand-400 rounded-xl p-3 transition-transform group-hover:scale-110" }, /* @__PURE__ */ window.wp.element.createElement(BookOpen, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Documentation", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
       "Learn how to master the Architect and configure custom personas.",
       "structura"
     )))))
@@ -51249,7 +51515,7 @@ const Account = () => {
       rel: "noreferrer",
       className: "group block no-underline"
     },
-    /* @__PURE__ */ window.wp.element.createElement(yt, { className: "duration-normal shadow-sm transition-all hover:border-purple-300 dark:hover:border-purple-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "duration-normal rounded-xl bg-purple-50 p-3 text-purple-600 transition-transform group-hover:scale-110 dark:bg-purple-950/30 dark:text-purple-400" }, /* @__PURE__ */ window.wp.element.createElement(MessageSquare, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Support Portal", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
+    /* @__PURE__ */ window.wp.element.createElement(wt, { className: "duration-normal shadow-sm transition-all hover:border-purple-300 dark:hover:border-purple-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "duration-normal rounded-xl bg-purple-50 p-3 text-purple-600 transition-transform group-hover:scale-110 dark:bg-purple-950/30 dark:text-purple-400" }, /* @__PURE__ */ window.wp.element.createElement(MessageSquare, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Support Portal", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__(
       "Get help from our architects if you run into any issues.",
       "structura"
     )))))
@@ -51261,9 +51527,9 @@ const Account = () => {
       rel: "noreferrer",
       className: "group block no-underline"
     },
-    /* @__PURE__ */ window.wp.element.createElement(yt, { className: "duration-normal shadow-sm transition-all hover:border-blue-300 dark:hover:border-blue-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "duration-normal rounded-xl bg-blue-50 p-3 text-blue-600 transition-transform group-hover:scale-110 dark:bg-blue-950/30 dark:text-blue-400" }, /* @__PURE__ */ window.wp.element.createElement(Users, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Community Forum", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Ask the community and browse existing support topics.", "structura")))))
+    /* @__PURE__ */ window.wp.element.createElement(wt, { className: "duration-normal shadow-sm transition-all hover:border-blue-300 dark:hover:border-blue-800" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "duration-normal rounded-xl bg-blue-50 p-3 text-blue-600 transition-transform group-hover:scale-110 dark:bg-blue-950/30 dark:text-blue-400" }, /* @__PURE__ */ window.wp.element.createElement(Users, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! text-sm font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Community Forum", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mt-1! text-xs leading-relaxed text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Ask the community and browse existing support topics.", "structura")))))
   )))), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: confirmDialogOpen,
       onClose: () => {
@@ -51290,7 +51556,7 @@ const Account = () => {
       }
     },
     /* @__PURE__ */ window.wp.element.createElement(
-      xi,
+      bi,
       {
         className: "mt-4",
         label: window.wp.i18n.__("Permanently delete all data for this site", "structura"),
@@ -51372,7 +51638,7 @@ const LockedPanel = ({
           "dark:from-neutral-900/20 dark:to-neutral-900/80"
         )
       },
-      /* @__PURE__ */ window.wp.element.createElement(yt, { className: "max-w-md p-6 text-center shadow-lg" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 inline-flex items-center justify-center rounded-full bg-brand-50 p-3 dark:bg-brand-900/30" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { className: "h-5 w-5 text-brand-600 dark:text-brand-400", "aria-hidden": "true" })), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! mb-2! text-base font-semibold text-neutral-900 dark:text-neutral-100" }, valueStatement), detail ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-4! text-sm text-neutral-600 dark:text-neutral-400" }, detail) : null, /* @__PURE__ */ window.wp.element.createElement(
+      /* @__PURE__ */ window.wp.element.createElement(wt, { className: "max-w-md p-6 text-center shadow-lg" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 inline-flex items-center justify-center rounded-full bg-brand-50 p-3 dark:bg-brand-900/30" }, /* @__PURE__ */ window.wp.element.createElement(Lock, { className: "h-5 w-5 text-brand-600 dark:text-brand-400", "aria-hidden": "true" })), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! mb-2! text-base font-semibold text-neutral-900 dark:text-neutral-100" }, valueStatement), detail ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-4! text-sm text-neutral-600 dark:text-neutral-400" }, detail) : null, /* @__PURE__ */ window.wp.element.createElement(
         "a",
         {
           href: upgradeHref2,
@@ -51434,7 +51700,7 @@ const KeyPagesEditor = ({
       className: "grid grid-cols-1 gap-2 rounded-xl border border-gray-200 p-3 sm:grid-cols-[2fr_1fr_auto_auto] dark:border-gray-800"
     },
     /* @__PURE__ */ window.wp.element.createElement(
-      Ie,
+      Ne,
       {
         type: "url",
         label: window.wp.i18n.__("URL", "structura"),
@@ -51446,7 +51712,7 @@ const KeyPagesEditor = ({
       }
     ),
     /* @__PURE__ */ window.wp.element.createElement(
-      Ie,
+      Ne,
       {
         label: window.wp.i18n.__("Label", "structura"),
         hiddenLabel: true,
@@ -51503,10 +51769,10 @@ const QuickSetupConfirmModal = ({
   const handleApply = () => {
     if (proposal) onApply(proposal);
   };
-  return /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement(de.Title, null, window.wp.i18n.__("Quick setup proposals", "structura"))), /* @__PURE__ */ window.wp.element.createElement(de.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose, size: "lg" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, window.wp.i18n.__("Quick setup proposals", "structura"))), /* @__PURE__ */ window.wp.element.createElement(ae.Description, null, window.wp.i18n.__(
     "Structura scraped your public website. Review what it found before applying — these values will be saved into the form, you can still edit them before clicking Save.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, loading && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center py-8" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Scraping your public site…", "structura"))), !loading && proposal && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, willOverwrite && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-lg border border-amber-200 bg-amber-50 p-3 dark:border-amber-900/50 dark:bg-amber-900/20" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-800 dark:text-amber-200" }, window.wp.i18n.__(
+  ))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, loading && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center py-8" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Scraping your public site…", "structura"))), !loading && proposal && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, willOverwrite && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-lg border border-amber-200 bg-amber-50 p-3 dark:border-amber-900/50 dark:bg-amber-900/20" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { className: "mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-800 dark:text-amber-200" }, window.wp.i18n.__(
     "Applying these proposals will replace your current description and key pages.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h4", { className: "m-0! mb-2 text-xs font-semibold tracking-wider text-gray-700 uppercase dark:text-gray-300" }, window.wp.i18n.__("Description", "structura")), proposal.description ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! rounded-lg border border-gray-200 bg-gray-50 p-3 text-sm text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-300" }, proposal.description) : /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-gray-500 italic dark:text-gray-400" }, window.wp.i18n.__(
@@ -51523,7 +51789,7 @@ const QuickSetupConfirmModal = ({
   ))) : /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-gray-500 italic dark:text-gray-400" }, window.wp.i18n.__(
     "No nav links matched a known page type — you can add key pages manually.",
     "structura"
-  ))))), /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, disabled: loading }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleApply, disabled: loading || !proposal }, window.wp.i18n.__("Apply proposals", "structura")))));
+  ))))), /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, disabled: loading }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleApply, disabled: loading || !proposal }, window.wp.i18n.__("Apply proposals", "structura")))));
 };
 const EMPTY_DRAFT = {
   publicUrl: "",
@@ -51617,7 +51883,7 @@ const PublicSiteCard = () => {
       setProposal(result.proposed);
     } catch (err) {
       const message = err?.message ?? window.wp.i18n.__("Quick setup failed. Try again or fill the fields manually.", "structura");
-      gs.error(message);
+      vs.error(message);
       setQuickSetupOpen(false);
     }
   };
@@ -51631,13 +51897,13 @@ const PublicSiteCard = () => {
       permalinkStrategy: prev.permalinkStrategy === "inherit" ? "prefixSwap" : prev.permalinkStrategy
     }));
     setQuickSetupOpen(false);
-    gs.success(window.wp.i18n.__("Proposals applied. Review and click Save.", "structura"));
+    vs.success(window.wp.i18n.__("Proposals applied. Review and click Save.", "structura"));
   };
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Loading public website settings…", "structura"))));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm text-gray-500 dark:text-gray-400" }, window.wp.i18n.__("Loading public website settings…", "structura"))));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Globe, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Public website", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleSave, disabled: saveMutation.isPending, size: "sm" }, saveMutation.isPending ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "mr-2 h-4 w-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Save, { className: "mr-2 h-4 w-4" }), window.wp.i18n.__("Save", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Globe, { className: "text-brand-500 h-5 w-5" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-bold tracking-wider text-gray-900 uppercase dark:text-white" }, window.wp.i18n.__("Public website", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: handleSave, disabled: saveMutation.isPending, size: "sm" }, saveMutation.isPending ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "mr-2 h-4 w-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Save, { className: "mr-2 h-4 w-4" }), window.wp.i18n.__("Save", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(
+    ki,
     {
       label: window.wp.i18n.__("My public website lives elsewhere (headless mode)", "structura"),
       description: window.wp.i18n.__(
@@ -51651,7 +51917,7 @@ const PublicSiteCard = () => {
     "Inherits everything from this WordPress install — site title, tagline, logo, and post URLs.",
     "structura"
   )), draft.isHeadless && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6 border-t border-gray-200 pt-6 dark:border-gray-800" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Public website URL", "structura"),
       type: "url",
@@ -51687,7 +51953,7 @@ const PublicSiteCard = () => {
     quickSetup.isPending ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "mr-1.5 h-4 w-4 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Sparkles, { className: "mr-1.5 h-4 w-4" }),
     window.wp.i18n.__("Auto-fill from this URL", "structura")
   ))), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Description", "structura"),
       placeholder: window.wp.i18n.__("A short paragraph describing what your site is for…", "structura"),
@@ -51722,7 +51988,7 @@ const PublicSiteCard = () => {
       /* @__PURE__ */ window.wp.element.createElement(Tr.Content, null, visibleOptions.map((opt) => /* @__PURE__ */ window.wp.element.createElement(Tr.Item, { key: opt.value, value: opt.value }, opt.label)))
     );
   })()), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Default language for URLs", "structura"),
       placeholder: "en",
@@ -51733,7 +51999,7 @@ const PublicSiteCard = () => {
     "Used when {lang} is in the URL pattern. Defaults to the WP site language.",
     "structura"
   )))), draft.permalinkStrategy === "template" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Custom template", "structura"),
       placeholder: "/{lang}/blog/{slug}",
@@ -51773,7 +52039,7 @@ const SiteIntelligencePanel = () => {
   const ranAnalysis = capturedAt !== null;
   const hasNamedCategory = !!domain?.categories.some((c2) => !/^\d+$/.test(c2));
   const hasNicheData = !!domain && (hasNamedCategory || domain.niche.length > 0 || domain.rankingKeywordCount !== void 0 || domain.topRankingCount !== void 0 || domain.estimatedTrafficValue !== void 0 || domain.authorityScore !== void 0);
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
     SitePanelHeader,
     {
       title: window.wp.i18n.__("Site intelligence", "structura"),
@@ -51799,7 +52065,7 @@ const SiteIntelligencePanel = () => {
   ), ranAnalysis && domain && hasNicheData ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-4 md:grid-cols-2" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("dt", { className: "m-0! text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Detected niche", "structura")), /* @__PURE__ */ window.wp.element.createElement("dd", { className: "m-0! mt-1! flex items-center gap-2 text-sm font-medium text-neutral-900 dark:text-neutral-100" }, /* @__PURE__ */ window.wp.element.createElement(Tag, { size: 14, className: "text-brand-500" }), domain.niche || window.wp.i18n.__("Unclassified", "structura")), (() => {
     const named = domain.categories.filter((c2) => !/^\d+$/.test(c2));
     if (named.length === 0) return null;
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex flex-wrap gap-1.5" }, named.slice(0, 3).map((cat) => /* @__PURE__ */ window.wp.element.createElement(Be, { key: cat, intent: "info" }, cat)), named.length > 3 ? /* @__PURE__ */ window.wp.element.createElement(ve, { title: named.slice(3).join(", ") }, /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "default" }, "+", named.length - 3)) : null);
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex flex-wrap gap-1.5" }, named.slice(0, 3).map((cat) => /* @__PURE__ */ window.wp.element.createElement(He, { key: cat, intent: "info" }, cat)), named.length > 3 ? /* @__PURE__ */ window.wp.element.createElement(ye, { title: named.slice(3).join(", ") }, /* @__PURE__ */ window.wp.element.createElement(He, { intent: "default" }, "+", named.length - 3)) : null);
   })()), domain.authorityScore !== void 0 ? /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("dt", { className: "m-0! text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Authority score", "structura")), /* @__PURE__ */ window.wp.element.createElement("dd", { className: "m-0! mt-1! flex items-center gap-2 text-2xl font-semibold text-neutral-900 dark:text-neutral-100" }, /* @__PURE__ */ window.wp.element.createElement(Award, { size: 16, className: "text-brand-500" }), domain.authorityScore)) : domain.rankingKeywordCount !== void 0 ? /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("dt", { className: "m-0! text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Ranking keywords", "structura")), /* @__PURE__ */ window.wp.element.createElement("dd", { className: "m-0! mt-1! flex items-center gap-2 text-2xl font-semibold text-neutral-900 dark:text-neutral-100" }, /* @__PURE__ */ window.wp.element.createElement(Award, { size: 16, className: "text-brand-500" }), domain.rankingKeywordCount.toLocaleString())) : null) : null, ranAnalysis && !hasNicheData ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-md border border-amber-200 bg-amber-50 px-4 py-3 dark:border-amber-900/40 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-700 dark:text-amber-300" }, window.wp.i18n.__(
     "Analysis ran, but no public search data is available for this domain yet. Common for new sites, low-traffic domains, or sites Google hasn't indexed recently.",
     "structura"
@@ -51894,7 +52160,7 @@ function suggestionToConfirmedUrl(domain) {
     return `https://${domain}/`;
   }
 }
-const CompetitorsPreview = () => /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Competitor map", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+const CompetitorsPreview = () => /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Competitor map", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
   "Tell us who you compete with and we'll surface the keywords they rank for that you don't — straight into your next campaign's keyword bank.",
   "structura"
 )), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "space-y-2 text-sm text-neutral-700 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement("li", { className: "flex items-center justify-between gap-4 border-b border-neutral-100 pb-2 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("competitor-a.example", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-400" }, window.wp.i18n.__("Example", "structura"))), /* @__PURE__ */ window.wp.element.createElement("li", { className: "flex items-center justify-between gap-4 pb-2" }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("competitor-b.example", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-400" }, window.wp.i18n.__("Example", "structura")))));
@@ -51995,9 +52261,9 @@ const CompetitorsEditor = () => {
     "structura"
   )) : void 0;
   if (query.isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading competitors…", "structura"), size: "md" }));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading competitors…", "structura"), size: "md" }));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-6 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
     SitePanelHeader,
     {
       title: window.wp.i18n.__("Your competitors", "structura"),
@@ -52018,7 +52284,7 @@ const CompetitorsEditor = () => {
       )
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Cs,
+    Ts,
     {
       kind: "domain",
       ariaLabel: window.wp.i18n.__("Competitor URLs", "structura"),
@@ -52088,8 +52354,8 @@ const ReferralLinksEditorSection = () => {
     setValue(query.data?.seoIntelSettings?.referralLinks ?? []);
   }, [savedKey]);
   const dirty = JSON.stringify(value) !== savedKey;
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
-    Rs,
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
+    _s,
     {
       binding: "site",
       value,
@@ -52108,7 +52374,7 @@ const ReferralLinksEditorSection = () => {
     window.wp.i18n.__("Save", "structura")
   )));
 };
-const ReferralsPreview = () => /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Referral links", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+const ReferralsPreview = () => /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Referral links", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
   "Your tracking links, woven into topically-relevant posts with AI-written anchor text.",
   "structura"
 )), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "space-y-2 text-sm text-neutral-700 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement("li", { className: "flex items-center justify-between gap-4 border-b border-neutral-100 pb-2 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("TrailPass Pro", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-400" }, "trailpass.example/ref")), /* @__PURE__ */ window.wp.element.createElement("li", { className: "flex items-center justify-between gap-4 pb-2" }, /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__("Summit Gear", "structura")), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs text-neutral-400" }, "summitgear.example/aff"))));
@@ -52132,10 +52398,10 @@ const SiteReferralsTab = () => {
   }
   return /* @__PURE__ */ window.wp.element.createElement(SitePageLayout, null, /* @__PURE__ */ window.wp.element.createElement(ReferralLinksEditorSection, null));
 };
-const SettingsPreview = () => /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Monthly digest", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+const SettingsPreview = () => /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Monthly digest", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
   "Get a once-a-month summary of new keyword opportunities Structura found for your site. Off by default — opt in below.",
   "structura"
-))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Budget remaining", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Budget remaining", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
   "Live data and refreshes consume your workspace's monthly SEO budget. We'll surface usage here once your first refresh runs.",
   "structura"
 ))));
@@ -52146,8 +52412,8 @@ const SettingsLive = () => {
   const settings = query.data?.seoIntelSettings;
   const capturedAt = query.data?.capturedAt ?? null;
   const digestOn = settings?.emailDigestOptIn ?? false;
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement(
+    ki,
     {
       label: window.wp.i18n.__("Monthly digest email", "structura"),
       description: window.wp.i18n.__(
@@ -52160,7 +52426,7 @@ const SettingsLive = () => {
       },
       disabled: update.isPending
     }
-  )), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Last refresh", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, capturedAt ? window.wp.i18n.__("Most recent SEO intelligence run for this site.", "structura") : window.wp.i18n.__("This site hasn't been analyzed yet.", "structura")), capturedAt ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-neutral-900 dark:text-neutral-100" }, new Date(capturedAt).toLocaleString()) : null), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-4 p-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start justify-between gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-2" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Last refresh", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, capturedAt ? window.wp.i18n.__("Most recent SEO intelligence run for this site.", "structura") : window.wp.i18n.__("This site hasn't been analyzed yet.", "structura")), capturedAt ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-medium text-neutral-900 dark:text-neutral-100" }, new Date(capturedAt).toLocaleString()) : null), /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "transparent",
@@ -52170,7 +52436,7 @@ const SettingsLive = () => {
     },
     analyze.isPending ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 14, className: "mr-1.5 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: "mr-1.5" }),
     capturedAt ? window.wp.i18n.__("Refresh now", "structura") : window.wp.i18n.__("Run now", "structura")
-  ))), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Budget remaining", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+  ))), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "flex flex-col gap-3 p-6" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold uppercase tracking-wider text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("Budget remaining", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Live data and refreshes consume your workspace's monthly SEO budget. Per-workspace usage tracking lands in the next release.",
     "structura"
   ))));
@@ -52241,7 +52507,7 @@ const LicenseStatusBanner = () => {
     }
   };
   const current = config[status] || config.expired;
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: current.variant }, current.icon, /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, current.title), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, current.description), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", asChild: true }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: current.variant }, current.icon, /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, current.title), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, current.description), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", asChild: true }, /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: buildPortalSignupUrl({
@@ -52278,21 +52544,21 @@ const SiteNotConnectedBanner = () => {
       if (typeof window !== "undefined" && window.structuraConfig) {
         window.structuraConfig.had_prior_activation = false;
       }
-      gs.success(window.wp.i18n.__("Site removed from your activations.", "structura"));
+      vs.success(window.wp.i18n.__("Site removed from your activations.", "structura"));
       setForgetOpen(false);
       setForgetKey("");
       queryClient2.invalidateQueries();
     } catch (err) {
       const message = err instanceof Error ? err.message : window.wp.i18n.__("Could not remove this site. Please try again.", "structura");
-      gs.error(message);
+      vs.error(message);
     } finally {
       setForgetting(false);
     }
   };
-  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(Link, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("This site isn't connected", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(Link, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("This site isn't connected", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "Structura needs an active license to fetch campaigns, runs, personas, and integrations. Connect this site from the Account page to bring everything back.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", asChild: true }, /* @__PURE__ */ window.wp.element.createElement(Link$2, { to: "/account" }, window.wp.i18n.__("Connect this site", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", asChild: true }, /* @__PURE__ */ window.wp.element.createElement(Link$2, { to: "/account" }, window.wp.i18n.__("Connect this site", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       size: "sm",
@@ -52300,11 +52566,11 @@ const SiteNotConnectedBanner = () => {
       onClick: () => setForgetOpen(true)
     },
     window.wp.i18n.__("Forget this site", "structura")
-  )))), /* @__PURE__ */ window.wp.element.createElement(de.Root, { open: forgetOpen, onClose: () => forgetting ? void 0 : setForgetOpen(false) }, /* @__PURE__ */ window.wp.element.createElement(de.Content, null, /* @__PURE__ */ window.wp.element.createElement("form", { onSubmit: handleForgetSite }, /* @__PURE__ */ window.wp.element.createElement(de.Header, null, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, window.wp.i18n.__("Forget this site?", "structura")), /* @__PURE__ */ window.wp.element.createElement(de.Description, null, window.wp.i18n.__(
+  )))), /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open: forgetOpen, onClose: () => forgetting ? void 0 : setForgetOpen(false) }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, null, /* @__PURE__ */ window.wp.element.createElement("form", { onSubmit: handleForgetSite }, /* @__PURE__ */ window.wp.element.createElement(ae.Header, null, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, window.wp.i18n.__("Forget this site?", "structura")), /* @__PURE__ */ window.wp.element.createElement(ae.Description, null, window.wp.i18n.__(
     "This permanently removes this site's activation from your Structura account, including its campaigns, runs, and connection secrets. Re-enter your license key to confirm.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(de.Body, null, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  ))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, null, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       label: window.wp.i18n.__("License key", "structura"),
       value: forgetKey,
@@ -52314,7 +52580,7 @@ const SiteNotConnectedBanner = () => {
       required: true,
       disabled: forgetting
     }
-  )), /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       type: "button",
@@ -52342,18 +52608,18 @@ const DisconnectedProvidersBanner = () => {
   const activeCampaigns = (campaigns ?? []).filter((c2) => c2.status === "active");
   const hasActiveCampaigns = activeCampaigns.length > 0;
   if (hasActiveCampaigns) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(CircleX, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Campaign Generation Blocked", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.sprintf(
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(CircleX, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Campaign Generation Blocked", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.sprintf(
       window.wp.i18n.__(
         "You have %d active campaign(s) but no AI providers connected. Scheduled posts cannot be generated until you reconnect at least one provider.",
         "structura"
       ),
       activeCampaigns.length
-    )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/ai-engine") }, window.wp.i18n.__("Reconnect Now", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 })))));
+    )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/ai-engine") }, window.wp.i18n.__("Reconnect Now", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 })))));
   }
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Connect Your AI Engine", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Connect Your AI Engine", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "Add an AI provider to start generating content. Without one, post generation and image creation are disabled.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/ai-engine") }, window.wp.i18n.__("Connect Provider", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/ai-engine") }, window.wp.i18n.__("Connect Provider", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
 };
 const CycleQuotaBanner = () => {
   const navigate = useNavigate();
@@ -52370,7 +52636,7 @@ const CycleQuotaBanner = () => {
   const isApproaching = !isOverQuota && usage.utilizationPercent >= 80;
   if (!isOverQuota && !isApproaching) return null;
   if (isOverQuota) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TrendingUp, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Cycle quota reached", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, posts ? window.wp.i18n.sprintf(
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TrendingUp, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Cycle quota reached", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, posts ? window.wp.i18n.sprintf(
       /* translators: 1: posts used this month, 2: posts included per month. */
       window.wp.i18n.__(
         "This site has used %1$d of its %2$d posts for this month. New posts resume when the month resets. Upgrade to keep posting.",
@@ -52386,9 +52652,9 @@ const CycleQuotaBanner = () => {
       ),
       formatTokens(usage.tokensUsed),
       formatTokens(usage.tokensIncluded)
-    )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/") }, window.wp.i18n.__("View usage", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
+    )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/") }, window.wp.i18n.__("View usage", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
   }
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "info" }, /* @__PURE__ */ window.wp.element.createElement(Gauge, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Approaching cycle quota", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, posts ? window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "info" }, /* @__PURE__ */ window.wp.element.createElement(Gauge, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Approaching cycle quota", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, posts ? window.wp.i18n.sprintf(
     /* translators: 1: posts used this month, 2: posts included per month. */
     window.wp.i18n.__(
       "This site has used %1$d of its %2$d posts for this month. New posts pause once all of them are used.",
@@ -52405,7 +52671,7 @@ const CycleQuotaBanner = () => {
     Math.round(usage.utilizationPercent),
     formatTokens(usage.tokensUsed),
     formatTokens(usage.tokensIncluded)
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/") }, window.wp.i18n.__("View usage", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/") }, window.wp.i18n.__("View usage", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
 };
 function formatTokens(n2) {
   if (n2 >= 1e6) {
@@ -52423,10 +52689,10 @@ const DomainMismatchAdvisory = ({ hostname }) => {
   const { isActivationValid } = useLicense();
   if (isActivationValid !== false) return null;
   const host = hostname ?? currentHostname();
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6", "data-testid": "domain-mismatch-advisory" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("This site isn't registered to your license", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0!" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6", "data-testid": "domain-mismatch-advisory" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("This site isn't registered to your license", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0!" }, window.wp.i18n.__(
     "You're viewing Structura on a host that isn't one of your license's activations, so we can't verify cloud requests from here. The rest of the plugin still works — but channel connections, the Store, and cloud-backed automations can't load until you reconnect this host.",
     "structura"
-  )), host && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! font-mono text-xs break-all opacity-80" }, host)), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { asChild: true, variant: "secondary", size: "sm" }, /* @__PURE__ */ window.wp.element.createElement(Link$2, { to: "/account" }, window.wp.i18n.__("Reconnect from Account", "structura"), /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "ml-1.5 size-3.5", strokeWidth: 2.5 }))))));
+  )), host && /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-2! mb-0! font-mono text-xs break-all opacity-80" }, host)), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { asChild: true, variant: "secondary", size: "sm" }, /* @__PURE__ */ window.wp.element.createElement(Link$2, { to: "/account" }, window.wp.i18n.__("Reconnect from Account", "structura"), /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { className: "ml-1.5 size-3.5", strokeWidth: 2.5 }))))));
 };
 function selectUnhealthy(connections) {
   return connections.filter((c2) => c2.status !== "connected");
@@ -52476,18 +52742,18 @@ const ExpiredConnectionsBanner = () => {
     ),
     reasons.join(", ")
   );
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6", "data-testid": "expired-connections-banner" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant }, /* @__PURE__ */ window.wp.element.createElement(Icon2, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, title), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, body), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/channels/connections") }, window.wp.i18n.__("View Connections", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6", "data-testid": "expired-connections-banner" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant }, /* @__PURE__ */ window.wp.element.createElement(Icon2, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, title), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, body), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/channels/connections") }, window.wp.i18n.__("View Connections", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14 })))));
 };
 const WpCronDisabledBanner = () => {
   const triggered = typeof window !== "undefined" ? !!window.structuraConfig?.wp_cron_disabled : false;
   if (!triggered) return null;
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(OctagonAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("WordPress cron is disabled on this site", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(OctagonAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("WordPress cron is disabled on this site", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, window.wp.i18n.__(
     "Your wp-config.php sets DISABLE_WP_CRON to true. Every Structura task — scheduled campaigns, image generation, channel dispatches — runs through Action Scheduler, which only fires when WP-Cron runs OR a system cron is hitting wp-cron.php. Without one of those, queued work stalls silently and your posts never get generated.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0!" }, window.wp.i18n.__(
     "If you already have a system cron configured, nothing is broken — the condition just cannot be verified from PHP. If you don't, set one up before relying on scheduled campaigns.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: docsUrl("troubleshooting/wp-cron-disabled"),
@@ -52502,13 +52768,13 @@ const WpCronDisabledBanner = () => {
 const CloudUnreachableBanner = () => {
   const triggered = typeof window !== "undefined" ? !!window.structuraConfig?.cloud_unreachable : false;
   if (!triggered) return null;
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(OctagonAlert, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Structura Cloud can't reach this site", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6" }, /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(OctagonAlert, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Structura Cloud can't reach this site", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, window.wp.i18n.__(
     "Every Structura post is generated in the cloud and delivered back to your site over a secure webhook. The last connection check couldn't reach this site, so generated posts have nowhere to land — campaigns will run but no post will ever appear.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0!" }, window.wp.i18n.__(
     "This usually means the site is on a local or staging URL (localhost, *.local, *.test), a private network address, or behind HTTP password protection or a firewall that blocks incoming requests. Run a connection check from Settings once the site is publicly reachable.",
     "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(
+  ))), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: docsUrl("troubleshooting/cloud-unreachable"),
@@ -52543,14 +52809,14 @@ const DefaultPersonaAdvisory = () => {
   const count2 = personas?.length ?? 0;
   if (count2 !== 1) return null;
   const personaName = personas?.[0]?.name ?? "";
-  return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "info", onDismiss: dismiss, dismissLabel: window.wp.i18n.__("Dismiss", "structura") }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, personaName ? window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "info", onDismiss: dismiss, dismissLabel: window.wp.i18n.__("Dismiss", "structura") }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, personaName ? window.wp.i18n.sprintf(
     /* translators: %s is the persona name. */
     window.wp.i18n.__("Writing as %s", "structura"),
     personaName
-  ) : window.wp.i18n.__("Writing with your only persona", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  ) : window.wp.i18n.__("Writing with your only persona", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "Every post uses your only persona. Add more if you want to vary the tone.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/personas") }, window.wp.i18n.__("Add Persona", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 }))));
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/personas") }, window.wp.i18n.__("Add Persona", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 }))));
 };
 const NoPersonasBlocker = () => {
   const navigate = useNavigate();
@@ -52558,10 +52824,10 @@ const NoPersonasBlocker = () => {
   if (isLoading) return null;
   const count2 = personas?.length ?? 0;
   if (count2 > 0) return null;
-  return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(Users, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Add a persona to continue", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "warning" }, /* @__PURE__ */ window.wp.element.createElement(Users, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Add a persona to continue", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "Every post is written in the voice of a persona. This workspace doesn't have any yet — create one (or start from a template) before generating content.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/personas") }, window.wp.i18n.__("Create a persona", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 }))));
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/personas") }, window.wp.i18n.__("Create a persona", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 }))));
 };
 const EMPTY_RESPONSE = {
   detected: [],
@@ -52666,15 +52932,15 @@ function PageBuilderCompatCard() {
     setDismissal(next);
   };
   return /* @__PURE__ */ window.wp.element.createElement(
-    ul,
+    ml,
     {
       variant,
       onDismiss: handleDismiss,
       dismissLabel: window.wp.i18n.__("Dismiss", "structura")
     },
     /* @__PURE__ */ window.wp.element.createElement(Info, null),
-    /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, headline),
-    /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, body), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "m-0! list-none p-0! flex flex-wrap gap-3" }, primary.map((b2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: b2.slug, className: "m-0!" }, /* @__PURE__ */ window.wp.element.createElement(
+    /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, headline),
+    /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! mb-2!" }, body), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "m-0! list-none p-0! flex flex-wrap gap-3" }, primary.map((b2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: b2.slug, className: "m-0!" }, /* @__PURE__ */ window.wp.element.createElement(
       "a",
       {
         href: b2.docs_url,
@@ -52718,10 +52984,10 @@ const VisualStyleFallbackNotice = ({
   const { data, isLoading } = useVisualPresetsQuery();
   if (!imagesEnabled || isLoading) return null;
   if (data?.boundPresetId != null) return null;
-  return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "info" }, /* @__PURE__ */ window.wp.element.createElement(Palette, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Images will use a generic style", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "info" }, /* @__PURE__ */ window.wp.element.createElement(Palette, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Images will use a generic style", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "No visual style is set for this site, so generated images use a neutral default look. Set your brand's art direction in Visuals for on-brand images.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, null, /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, null, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       size: "sm",
@@ -52831,7 +53097,7 @@ const CampaignLanguageField = ({
   const resolved = value === "default" ? siteLanguage ?? "en" : toCampaignLanguageCode(value) ?? value;
   const isSiteLanguage = !!siteLanguage && resolved === siteLanguage;
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: N("space-y-1.5", className) }, label !== null && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-x-2 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-1.5 text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, /* @__PURE__ */ window.wp.element.createElement(Languages, { size: 12, className: "text-brand-500" }), label), showSitePill && isSiteLanguage && /* @__PURE__ */ window.wp.element.createElement("span", { className: "inline-flex items-center gap-1 rounded-full bg-neutral-100 px-2 py-0.5 text-[10px] font-bold text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement(Globe, { size: 12, "aria-hidden": "true" }), window.wp.i18n.__("From your site", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
-    Hs,
+    Zs,
     {
       id,
       value: resolved,
@@ -52851,7 +53117,7 @@ const AiLabelReminder = ({
   const { data } = useVisualPresetsQuery();
   const siteLanguage = useSiteContentLanguage();
   const bound = data?.presets?.find((p2) => p2.presetId === data.boundPresetId) ?? null;
-  const show = Ds({
+  const show = Bs({
     imagesEnabled,
     presetsLoaded: !!data,
     // A library or custom signature carries its own medium (2026-11-09).
@@ -52860,10 +53126,10 @@ const AiLabelReminder = ({
     siteLanguage
   });
   if (!show) return null;
-  return /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "info", className: "mt-4!" }, /* @__PURE__ */ window.wp.element.createElement(Camera, null), /* @__PURE__ */ window.wp.element.createElement(ul.Title, null, window.wp.i18n.__("Photo-style images may need an AI label", "structura")), /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "info", className: "mt-4!" }, /* @__PURE__ */ window.wp.element.createElement(Camera, null), /* @__PURE__ */ window.wp.element.createElement(ml.Title, null, window.wp.i18n.__("Photo-style images may need an AI label", "structura")), /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, window.wp.i18n.__(
     "EU rules ask publishers to mark realistic AI-generated images. The AI label is off for this site.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(ul.Action, { className: "mt-3 flex flex-wrap items-center gap-x-4 gap-y-2" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/visuals") }, window.wp.i18n.__("Turn it on in Visuals", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 })), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(ml.Action, { className: "mt-3 flex flex-wrap items-center gap-x-4 gap-y-2" }, /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", variant: "secondary", onClick: () => navigate("/visuals") }, window.wp.i18n.__("Turn it on in Visuals", "structura"), /* @__PURE__ */ window.wp.element.createElement(ArrowRight, { size: 14, className: "ml-2", strokeWidth: 2 })), /* @__PURE__ */ window.wp.element.createElement(
     "a",
     {
       href: docsUrl("using/generated-posts/visuals#ai-label"),
@@ -53098,7 +53364,7 @@ const showCadenceLimitToast = (error) => {
     ),
     maxPerWeek
   );
-  gs.error(detail, {
+  vs.error(detail, {
     title: window.wp.i18n.__("Publishing limit reached", "structura"),
     // 0 = sticky; the Go Pro CTA is the point of the toast.
     duration: 0,
@@ -53236,7 +53502,7 @@ const useCampaignMutations = () => {
       data: flattenCampaign(data)
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("New campaign deployed to the engine.", "structura"));
+      vs.success(window.wp.i18n.__("New campaign deployed to the engine.", "structura"));
       capture("campaign_created");
       invalidate();
     },
@@ -53250,7 +53516,7 @@ const useCampaignMutations = () => {
           current,
           limit
         ) : window.wp.i18n.__("You've reached your plan's campaign limit.", "structura");
-        gs.error(detail, {
+        vs.error(detail, {
           title: window.wp.i18n.__("Campaign limit reached", "structura"),
           // 0 = sticky; the user has to dismiss or click Contact Us.
           // The cap is rare to hit and the CTA is the whole point of
@@ -53271,7 +53537,7 @@ const useCampaignMutations = () => {
         return;
       }
       const message = error instanceof Error ? error.message : typeof error === "object" && error !== null && "message" in error ? String(error.message) : window.wp.i18n.__("Unknown error", "structura");
-      gs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
+      vs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
     }
   });
   const updateMutation = useMutation({
@@ -53285,7 +53551,7 @@ const useCampaignMutations = () => {
       data: flattenCampaign(data)
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Campaign architecture updated.", "structura"));
+      vs.success(window.wp.i18n.__("Campaign architecture updated.", "structura"));
       invalidate();
     },
     onError: (error) => {
@@ -53294,7 +53560,7 @@ const useCampaignMutations = () => {
         return;
       }
       const message = error instanceof Error ? error.message : typeof error === "object" && error !== null && "message" in error ? String(error.message) : window.wp.i18n.__("Unknown error", "structura");
-      gs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
+      vs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${message}`);
     }
   });
   const duplicateMutation = useMutation({
@@ -53303,14 +53569,14 @@ const useCampaignMutations = () => {
       method: "POST"
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Campaign duplicated.", "structura"));
+      vs.success(window.wp.i18n.__("Campaign duplicated.", "structura"));
       invalidate();
     }
   });
   const deleteMutation = useMutation({
     mutationFn: (id) => window.wp.apiFetch({ path: `/structura/v1/scheduler/campaign/${id}`, method: "DELETE" }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Campaign deleted.", "structura"));
+      vs.success(window.wp.i18n.__("Campaign deleted.", "structura"));
       invalidate();
     }
   });
@@ -53358,7 +53624,7 @@ const useCampaignMutations = () => {
       data: { keywords, ...discoveryMeta ? { discoveryMeta } : {} }
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Keyword bank saved.", "structura"));
+      vs.success(window.wp.i18n.__("Keyword bank saved.", "structura"));
       invalidate();
     }
   });
@@ -53372,7 +53638,7 @@ const useCampaignMutations = () => {
       data: { domains }
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Authority domains saved.", "structura"));
+      vs.success(window.wp.i18n.__("Authority domains saved.", "structura"));
       invalidate();
     }
   });
@@ -53814,7 +54080,7 @@ const StepKeywords = window.wp.element.forwardRef(
         if (k2.intent === "informational" || k2.intent === "commercial") metrics.intent = k2.intent;
         return {
           keyword: k2.keyword,
-          source: Ls(k2.source),
+          source: Rs(k2.source),
           metrics,
           ...typeof k2.variantCount === "number" ? { variantCount: k2.variantCount } : {}
         };
@@ -53878,14 +54144,14 @@ const StepKeywords = window.wp.element.forwardRef(
         className: "shrink-0 cursor-pointer rounded p-1 text-amber-400 hover:text-amber-600"
       },
       /* @__PURE__ */ window.wp.element.createElement(X, { size: 12 })
-    )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 flex items-center justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold text-neutral-800 dark:text-white" }, keywords.length > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d Keyword(s)", "structura"), keywords.length) : window.wp.i18n.__("Keyword Bank", "structura")), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: runDiscovery, loading: isRunning }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: N("mr-2", isRunning && "animate-spin") }), keywords.length > 0 ? window.wp.i18n.__("Re-discover", "structura") : window.wp.i18n.__("Discover", "structura"))), keywords.length > 0 ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-4! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+    )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 flex items-center justify-between gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "m-0! text-sm font-semibold text-neutral-800 dark:text-white" }, keywords.length > 0 ? window.wp.i18n.sprintf(window.wp.i18n.__("%d Keyword(s)", "structura"), keywords.length) : window.wp.i18n.__("Keyword Bank", "structura")), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: runDiscovery, loading: isRunning }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 14, className: N("mr-2", isRunning && "animate-spin") }), keywords.length > 0 ? window.wp.i18n.__("Re-discover", "structura") : window.wp.i18n.__("Discover", "structura"))), keywords.length > 0 ? /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-4! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
       "Prefilled from your site's target keywords by default. Add, remove, or re-discover to tailor them for this campaign.",
       "structura"
     )) : null, dataPath === "legacy" && keywords.length > 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4 rounded-md border border-amber-200 bg-amber-50 px-4 py-3 dark:border-amber-900/40 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-700 dark:text-amber-300" }, window.wp.i18n.__(
       "These keywords were generated by AI based on your campaign objective. Real search-volume data wasn't available for this run — typically because your tier or workspace budget caps the SEO data provider, or this language isn't supported yet. Numbers are estimates.",
       "structura"
     ))) : null, keywords.length > 0 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-4" }, /* @__PURE__ */ window.wp.element.createElement(
-      Ts,
+      zs,
       {
         key: listKey,
         items: bankItems,
@@ -54202,7 +54468,7 @@ const AuthorityDiscovery = window.wp.element.forwardRef(
   }
 );
 AuthorityDiscovery.displayName = "AuthorityDiscovery";
-const DomainFavicon = ({ domain, category }) => /* @__PURE__ */ window.wp.element.createElement(wt, { domain, fallback: CATEGORY_ICONS[category] ?? Globe });
+const DomainFavicon = ({ domain, category }) => /* @__PURE__ */ window.wp.element.createElement(yt, { domain, fallback: CATEGORY_ICONS[category] ?? Globe });
 const DomainPill = ({
   domain,
   onRemove
@@ -54499,7 +54765,7 @@ const ScheduleBuilder = () => {
     },
     d2.label
   )))), frequency === "monthly" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "animate-in fade-in slide-in-from-top-1 space-y-3 duration-300" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Specific Day of Month", "structura"),
       type: "number",
@@ -54626,7 +54892,7 @@ const SimpleStepRhythm = () => {
     },
     opt.label
   ))), endType === "quota" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "animate-in fade-in slide-in-from-top-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Total posts to publish", "structura"),
       type: "number",
@@ -54639,7 +54905,7 @@ const SimpleStepRhythm = () => {
       rightAdornment: /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[9px] font-black text-neutral-400 uppercase" }, window.wp.i18n.__("posts", "structura"))
     }
   )), endType === "date" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "animate-in fade-in slide-in-from-top-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("End date", "structura"),
       type: "date",
@@ -54746,7 +55012,7 @@ const ProviderButton = ({
   );
   if (incomplete) {
     return /* @__PURE__ */ window.wp.element.createElement(
-      ve,
+      ye,
       {
         title: window.wp.i18n.__("Complete model setup in AI Engine settings", "structura"),
         position: "top"
@@ -54950,7 +55216,7 @@ const ProviderAdvice = ({
   ) : null;
   if (confirmed) {
     return /* @__PURE__ */ window.wp.element.createElement("div", { className }, /* @__PURE__ */ window.wp.element.createElement(
-      Ki,
+      Wi,
       {
         ref: adviceRef,
         state: "confirmed",
@@ -54983,7 +55249,7 @@ const ProviderAdvice = ({
     showLabel: window.wp.i18n._x("Show advice", "ai advice", "structura")
   } : {};
   return /* @__PURE__ */ window.wp.element.createElement("div", { className }, /* @__PURE__ */ window.wp.element.createElement(
-    Ki,
+    Wi,
     {
       ref: adviceRef,
       state: hidden ? "collapsed" : "open",
@@ -55019,7 +55285,7 @@ const PregenerationStrip = ({
     ))));
   }
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3 rounded-xl border border-neutral-200 bg-white px-3 py-2.5 dark:border-neutral-800 dark:bg-neutral-900" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "bg-brand-50 dark:bg-brand-950/40 mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg" }, /* @__PURE__ */ window.wp.element.createElement(Zap, { size: 13, className: "text-brand-600 dark:text-brand-400" })), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       className: "flex-1",
       label: window.wp.i18n.__("Pre-generate posts ahead of schedule", "structura"),
@@ -55106,7 +55372,7 @@ const CapabilityRow = ({
       o4.label
     )))
   )), advice, showFallback && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-[150px] flex-1 items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[9px] font-bold tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Fallback", "structura")), fallbackLocked ? /* @__PURE__ */ window.wp.element.createElement(
-    ve,
+    ye,
     {
       title: fallbackLockedReason ?? window.wp.i18n.__("Upgrade to Pro to unlock provider fallback.", "structura"),
       position: "top"
@@ -55303,7 +55569,7 @@ const CoreContentSettings = ({ showLanguage = true } = {}) => {
       className: "max-w-md"
     }
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-1.5 text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, /* @__PURE__ */ window.wp.element.createElement(FileStack, { size: 12, className: "text-brand-500" }), window.wp.i18n.__("Post Length", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Words", "structura"),
       hiddenLabel: true,
@@ -55352,7 +55618,7 @@ const CoreContentSettings = ({ showLanguage = true } = {}) => {
     const needsAuthority = !isProLocked && !isFreeLocked && isSeoRuleUnavailable(ruleName, intelligence.seoRules);
     const isDisabled = isProLocked || isFreeLocked || needsAuthority;
     return /* @__PURE__ */ window.wp.element.createElement("div", { key: name, className: "space-y-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between gap-3 rounded-lg border border-neutral-200 px-3 py-2.5 dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: N("min-w-0 space-y-0.5", isDisabled && "opacity-50") }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-1.5 text-xs font-medium text-neutral-800 dark:text-neutral-200" }, /* @__PURE__ */ window.wp.element.createElement(BookOpen, { size: 12, className: "shrink-0 text-brand-500" }), rule.label, isProLocked && /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0 rounded-full bg-brand-50 px-1.5 py-0.5 text-[8px] font-black text-brand-600 uppercase dark:bg-brand-950/30 dark:text-brand-400" }, window.wp.i18n.__("Pro", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-snug text-neutral-500 dark:text-neutral-400" }, rule.description)), /* @__PURE__ */ window.wp.element.createElement(
-      fi,
+      ki,
       {
         label: rule.label,
         hiddenLabel: true,
@@ -55762,9 +56028,9 @@ const CompactToggle$1 = ({
       )
     },
     label
-  ), description && /* @__PURE__ */ window.wp.element.createElement(ve, { title: description, position: "top" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0 cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))), badge),
+  ), description && /* @__PURE__ */ window.wp.element.createElement(ye, { title: description, position: "top" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0 cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))), badge),
   /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label,
       hiddenLabel: true,
@@ -56074,14 +56340,14 @@ const AdvancedSettings = () => {
       }
     ))
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between rounded-lg px-3 py-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Scale, { size: 13, className: "text-emerald-500" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("AI Transparency Signal", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    ve,
+    ye,
     {
       title: window.wp.i18n.__("Append a disclosure notice to AI-generated content for transparency.", "structura"),
       position: "top"
     },
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))
   )), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Disclosure", "structura"),
       hiddenLabel: true,
@@ -56089,7 +56355,7 @@ const AdvancedSettings = () => {
       onChange: (checked) => updateForm("structure", { disclosure: { ...structure.disclosure, enabled: checked } })
     }
   )), structure.disclosure.enabled && /* @__PURE__ */ window.wp.element.createElement("div", { className: "px-3" }, /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Disclosure Notice", "structura"),
       value: structure.disclosure.text,
@@ -56177,7 +56443,7 @@ const SetupSection = ({
     },
     /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14 }),
     window.wp.i18n.__("Magic suggest", "structura")
-  )), error && /* @__PURE__ */ window.wp.element.createElement(ul, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(ul.Description, null, error), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2" }, /* @__PURE__ */ window.wp.element.createElement(
+  )), error && /* @__PURE__ */ window.wp.element.createElement(ml, { variant: "error" }, /* @__PURE__ */ window.wp.element.createElement(ml.Description, null, error), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       size: "sm",
@@ -56199,16 +56465,16 @@ const SetupSection = ({
         "structura"
       )
     }
-  ), sibling && !overlapDismissed && /* @__PURE__ */ window.wp.element.createElement(OverlapNotice, { sibling, onDismiss: () => setOverlapDismissed(true) }), isSuggesting ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5", "data-testid": "setup-name-skeleton" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "block text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, window.wp.i18n.__("Campaign Name", "structura")), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-10 w-full rounded-xl" })) : /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+  ), sibling && !overlapDismissed && /* @__PURE__ */ window.wp.element.createElement(OverlapNotice, { sibling, onDismiss: () => setOverlapDismissed(true) }), isSuggesting ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5", "data-testid": "setup-name-skeleton" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "block text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, window.wp.i18n.__("Campaign Name", "structura")), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-10 w-full rounded-xl" })) : /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
     {
       label: window.wp.i18n.__("Campaign Name", "structura"),
       value: name,
       onChange: (e2) => updateForm("identity", { name: e2.target.value }),
       placeholder: window.wp.i18n.__("e.g. Winter 2026 SEO Push", "structura")
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center justify-between gap-x-2 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, window.wp.i18n.__("Campaign Objective", "structura")), draft && /* @__PURE__ */ window.wp.element.createElement(DraftedPill, { stage: draft.stage })), isSuggesting ? /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-28 w-full rounded-xl", "data-testid": "setup-objective-skeleton" }) : /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center justify-between gap-x-2 gap-y-1" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[10px] font-black tracking-widest text-neutral-400 uppercase" }, window.wp.i18n.__("Campaign Objective", "structura")), draft && /* @__PURE__ */ window.wp.element.createElement(DraftedPill, { stage: draft.stage })), isSuggesting ? /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-28 w-full rounded-xl", "data-testid": "setup-objective-skeleton" }) : /* @__PURE__ */ window.wp.element.createElement(
+    La,
     {
       label: window.wp.i18n.__("Campaign Objective", "structura"),
       hiddenLabel: true,
@@ -56218,7 +56484,7 @@ const SetupSection = ({
       maxLength: CAMPAIGN_OBJECTIVE_MAX_LENGTH,
       placeholder: window.wp.i18n.__("What should this campaign achieve, and for whom?", "structura")
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-snug text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Two or three sentences. Structura writes every post against this.", "structura"))), !isFullyConfigured && availableProviders.length > 0 && /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200 p-0!" }, /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[11px] leading-snug text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Two or three sentences. Structura writes every post against this.", "structura"))), !isFullyConfigured && availableProviders.length > 0 && /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200 p-0!" }, /* @__PURE__ */ window.wp.element.createElement(
     ProviderToggle,
     {
       textProvider: formData.intelligence.textProvider,
@@ -56269,7 +56535,7 @@ const SetupSection = ({
       }
     }
   ), /* @__PURE__ */ window.wp.element.createElement(CoreContentSettings, { showLanguage: false }), (isSuggesting || rationaleItems.length > 0) && /* @__PURE__ */ window.wp.element.createElement(
-    Vs,
+    Gs,
     {
       title: window.wp.i18n.__("Why these settings", "structura"),
       items: rationaleItems,
@@ -56287,7 +56553,7 @@ const SetupSection = ({
     },
     window.wp.i18n.__("Continue to Keywords", "structura")
   )), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: pendingLanguage !== null,
       onClose: () => setPendingLanguage(null),
@@ -56312,7 +56578,7 @@ const SetupSection = ({
       cancelButtonProps: { label: window.wp.i18n.__("Keep what I wrote", "structura") }
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: confirmRefine,
       onClose: () => setConfirmRefine(false),
@@ -56349,7 +56615,7 @@ const SummarySection = ({
     adminUiLocale()
   );
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "mb-1 text-lg font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Campaign Summary", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Review your campaign details before launching", "structura"))), rationaleItems.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
-    Vs,
+    Gs,
     {
       title: window.wp.i18n.__("Why these settings", "structura"),
       items: rationaleItems
@@ -56370,7 +56636,7 @@ const EditCampaignPage = () => {
   const { id: campaignId } = useParams();
   const { data: campaign, isLoading, dataUpdatedAt } = useCampaignQuery(campaignId);
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading campaign…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading campaign…", "structura"), size: "lg", padding: "lg" });
   }
   if (!campaign) {
     return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center gap-4 py-20 text-center" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Campaign not found.", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { asChild: true, variant: "secondary" }, /* @__PURE__ */ window.wp.element.createElement("a", { href: "#/campaigns" }, window.wp.i18n.__("Back to Campaigns", "structura"))));
@@ -56477,7 +56743,7 @@ const EditCampaignInner = ({ campaign }) => {
       className: "flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-400 transition-colors hover:border-neutral-300 hover:text-neutral-600 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-500 dark:hover:border-neutral-600 dark:hover:text-neutral-300"
     },
     /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { size: 16 })
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-3" }, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, campaign.identity.name), /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: getBadgeIntentByCampaignStatus(campaign.status) }, campaignStatusLabel(campaign.status))), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Edit campaign configuration", "structura")))), /* @__PURE__ */ window.wp.element.createElement(PageBuilderCompatCard, null), /* @__PURE__ */ window.wp.element.createElement(TabBar$1, { steps, activeStep, onStepClick: goToStep }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-2xl border border-neutral-200/60 bg-white p-6 shadow-sm sm:p-8 dark:border-neutral-800 dark:bg-neutral-900" }, activeStep === "strategy" && /* @__PURE__ */ window.wp.element.createElement(StrategyEditSection, null), activeStep === "keywords" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-baseline gap-3" }, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, campaign.identity.name), /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: getBadgeIntentByCampaignStatus(campaign.status) }, campaignStatusLabel(campaign.status))), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, window.wp.i18n.__("Edit campaign configuration", "structura")))), /* @__PURE__ */ window.wp.element.createElement(PageBuilderCompatCard, null), /* @__PURE__ */ window.wp.element.createElement(TabBar$1, { steps, activeStep, onStepClick: goToStep }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-2xl border border-neutral-200/60 bg-white p-6 shadow-sm sm:p-8 dark:border-neutral-800 dark:bg-neutral-900" }, activeStep === "strategy" && /* @__PURE__ */ window.wp.element.createElement(StrategyEditSection, null), activeStep === "keywords" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-6" }, /* @__PURE__ */ window.wp.element.createElement(
     StepKeywords,
     {
       ref: keywordsRef,
@@ -56518,7 +56784,7 @@ const EditCampaignInner = ({ campaign }) => {
 const StrategyEditSection = () => {
   const { formData, updateForm } = useCampaignForm();
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-5" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Campaign Name", "structura"),
       value: formData.identity.name,
@@ -56526,7 +56792,7 @@ const StrategyEditSection = () => {
       placeholder: window.wp.i18n.__("e.g. Winter 2026 SEO Push", "structura")
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Campaign Objective", "structura"),
       value: formData.identity.objective,
@@ -56561,9 +56827,9 @@ const CompactToggle = ({
       )
     },
     label
-  ), description && /* @__PURE__ */ window.wp.element.createElement(ve, { title: description, position: "top" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0 cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))), badge),
+  ), description && /* @__PURE__ */ window.wp.element.createElement(ye, { title: description, position: "top" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "shrink-0 cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))), badge),
   /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label,
       hiddenLabel: true,
@@ -56888,7 +57154,7 @@ const EditAdvancedSettings = () => {
       }
     ))
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between rounded-lg px-3 py-2" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Scale, { size: 13, className: "text-emerald-500" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__("AI Transparency Signal", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    ve,
+    ye,
     {
       title: window.wp.i18n.__(
         "Append a disclosure notice to AI-generated content for transparency.",
@@ -56898,7 +57164,7 @@ const EditAdvancedSettings = () => {
     },
     /* @__PURE__ */ window.wp.element.createElement("span", { className: "cursor-help text-neutral-300 dark:text-neutral-600" }, /* @__PURE__ */ window.wp.element.createElement(CircleQuestionMark, { size: 12 }))
   )), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Disclosure", "structura"),
       hiddenLabel: true,
@@ -56911,7 +57177,7 @@ const EditAdvancedSettings = () => {
       })
     }
   )), structure.disclosure.enabled && /* @__PURE__ */ window.wp.element.createElement("div", { className: "px-3" }, /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Disclosure Notice", "structura"),
       value: structure.disclosure.text,
@@ -56927,7 +57193,7 @@ const EditAdvancedSettings = () => {
 };
 const useJobMutations = () => {
   const queryClient2 = useQueryClient();
-  const { successToast, errorToast } = vs();
+  const { successToast, errorToast } = ws();
   const { setActiveRun } = useRuns();
   const invalidate = () => {
     queryClient2.invalidateQueries({ queryKey: jobKeys.lists() });
@@ -57028,7 +57294,7 @@ const ChannelsTab = ({ campaignId: _campaignId }) => {
     return map;
   }, [catalog]);
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-16 w-full rounded-xl" }), /* @__PURE__ */ window.wp.element.createElement(He, { className: "h-16 w-full rounded-xl" }));
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-16 w-full rounded-xl" }), /* @__PURE__ */ window.wp.element.createElement(ge, { className: "h-16 w-full rounded-xl" }));
   }
   if (isError) {
     return /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl border border-red-200 bg-red-50 p-5 text-sm text-red-800 dark:border-red-900/40 dark:bg-red-950/30 dark:text-red-200" }, window.wp.i18n.__(
@@ -57066,7 +57332,7 @@ const ChannelsTab = ({ campaignId: _campaignId }) => {
         ),
         /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "truncate text-sm font-semibold text-neutral-900 dark:text-neutral-100" }, entry?.name ?? connection.integrationId), /* @__PURE__ */ window.wp.element.createElement("div", { className: "truncate text-xs text-neutral-500 dark:text-neutral-400" }, connection.displayName || connection.integrationId)),
         /* @__PURE__ */ window.wp.element.createElement(
-          Be,
+          He,
           {
             variant: "solid",
             intent: statusBadgeIntent(connection.status)
@@ -57078,7 +57344,7 @@ const ChannelsTab = ({ campaignId: _campaignId }) => {
   ));
 };
 const EmptyState = () => /* @__PURE__ */ window.wp.element.createElement(
-  jl,
+  Ol,
   {
     icon: /* @__PURE__ */ window.wp.element.createElement(Plug, { size: 22 }),
     title: window.wp.i18n.__("Connect your first channel", "structura"),
@@ -57092,7 +57358,7 @@ const EmptyState = () => /* @__PURE__ */ window.wp.element.createElement(
 const CampaignRunsTab = ({ campaignId }) => {
   const { data, isLoading, isError, refetch, isFetching } = useCampaignRunsQuery(campaignId);
   if (isError) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-8 text-center" }, /* @__PURE__ */ window.wp.element.createElement(
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-8 text-center" }, /* @__PURE__ */ window.wp.element.createElement(
       CircleAlert,
       {
         className: "mx-auto mb-3 h-8 w-8 text-neutral-400 dark:text-neutral-500",
@@ -57115,10 +57381,10 @@ const CampaignRunsTab = ({ campaignId }) => {
     ));
   }
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading runs…", "structura"), size: "lg", padding: "lg" }));
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading runs…", "structura"), size: "lg", padding: "lg" }));
   }
   const runs = data ?? [];
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, runs.length > 0 ? (
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, runs.length > 0 ? (
     /* translators: %s is a count of runs (e.g. "12"). */
     window.wp.i18n.sprintf(window.wp.i18n.__("%s runs", "structura"), runs.length.toString())
   ) : window.wp.i18n.__("Runs", "structura"))), runs.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16 text-center" }, /* @__PURE__ */ window.wp.element.createElement(
@@ -57167,20 +57433,20 @@ const RunRow = ({ run }) => {
 const RunStatusChip = ({ status }) => {
   switch (status) {
     case "succeeded":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "success", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Check, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Succeeded", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "success", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Check, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Succeeded", "structura"));
     case "succeeded_with_warnings":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "warning", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Warnings", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "warning", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Warnings", "structura"));
     case "failed":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "destructive", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(X, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Stopped", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "destructive", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(X, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Stopped", "structura"));
     case "cancelled":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "default", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Minus, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Canceled", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "default", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(Minus, { size: 11, className: "mr-1", "aria-hidden": true }), window.wp.i18n.__("Canceled", "structura"));
     case "running":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "info", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 11, className: "mr-1 animate-spin", "aria-hidden": true }), window.wp.i18n.__("Running", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "info", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 11, className: "mr-1 animate-spin", "aria-hidden": true }), window.wp.i18n.__("Running", "structura"));
     case "awaiting_pull":
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "info", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 11, className: "mr-1 animate-spin", "aria-hidden": true }), window.wp.i18n.__("Delivering", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "info", className: "shrink-0" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 11, className: "mr-1 animate-spin", "aria-hidden": true }), window.wp.i18n.__("Delivering", "structura"));
     case "queued":
     default:
-      return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "default", className: "shrink-0" }, window.wp.i18n.__("Queued", "structura"));
+      return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "default", className: "shrink-0" }, window.wp.i18n.__("Queued", "structura"));
   }
 };
 function formatAbsoluteTime(d2) {
@@ -57256,7 +57522,7 @@ const useStockMutations = (campaignId) => {
       method: "DELETE"
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("Prepared post discarded.", "structura"));
+      vs.success(window.wp.i18n.__("Prepared post discarded.", "structura"));
       invalidate();
     }
   });
@@ -57266,7 +57532,7 @@ const useStockMutations = (campaignId) => {
       method: "POST"
     }),
     onSuccess: () => {
-      gs.success(window.wp.i18n.__("All prepared posts discarded.", "structura"));
+      vs.success(window.wp.i18n.__("All prepared posts discarded.", "structura"));
       invalidate();
     }
   });
@@ -57277,16 +57543,16 @@ const useStockMutations = (campaignId) => {
     }),
     onSuccess: (result) => {
       if (result?.refillOk) {
-        gs.success(window.wp.i18n.__("Replacing all prepared posts. New ones are on the way.", "structura"));
+        vs.success(window.wp.i18n.__("Replacing all prepared posts. New ones are on the way.", "structura"));
       } else if (result?.refill === "daily_cap_hit") {
-        gs.error(
+        vs.error(
           window.wp.i18n.__(
             "Preparing ahead is paused for today. This campaign reached its daily limit.",
             "structura"
           )
         );
       } else {
-        gs.error(window.wp.i18n.__("Could not start preparing new posts. Please try again later.", "structura"));
+        vs.error(window.wp.i18n.__("Could not start preparing new posts. Please try again later.", "structura"));
       }
       invalidate();
     }
@@ -57342,12 +57608,12 @@ const StockBanner = ({ campaign }) => {
     await updateCampaign({ id: campaign.id, data });
   };
   if (!pregenEnabled && !isCloud) {
-    return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "border-amber-200/60 bg-amber-50/40 p-5 dark:border-amber-900/30 dark:bg-amber-950/10" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Zap, { size: 18, className: "mt-0.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("Preparing ahead is off for this campaign", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
+    return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "border-amber-200/60 bg-amber-50/40 p-5 dark:border-amber-900/30 dark:bg-amber-950/10" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Zap, { size: 18, className: "mt-0.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("Preparing ahead is off for this campaign", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
       "Preparing ahead writes posts before their scheduled run, on your AI provider's discounted batch tier. With it on, scheduled posts cost up to 50% less and publish in under a second. Without it, every run writes a fresh post at full price. We highly recommend turning it on.",
       "structura"
     )), /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", className: "mt-3", onClick: enablePregeneration, disabled: isUpdating }, isUpdating ? /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 14, className: "mr-1.5 animate-spin" }) : /* @__PURE__ */ window.wp.element.createElement(Zap, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Turn on preparing ahead", "structura")))));
   }
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "border-neutral-200/60 p-5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 18, className: "text-brand-500 mt-0.5 shrink-0" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("What are prepared posts?", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "border-neutral-200/60 p-5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 18, className: "text-brand-500 mt-0.5 shrink-0" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("What are prepared posts?", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.__(
     "Prepared posts are written ahead of your schedule on the AI provider's discounted batch tier. The campaign keeps a few ready. When a scheduled run starts, it publishes one instantly and a replacement is prepared in the background. Prepared posts are drafts held in the cloud and only become real posts on your site when their scheduled run uses them. You can read and edit them in the customer portal before then. Editing the campaign discards outdated prepared posts automatically but keeps edited ones, unless you change the language.",
     "structura"
   ), isCloud ? " " + window.wp.i18n.__("Preparing ahead is always on for managed plans.", "structura") : ""))));
@@ -57362,7 +57628,7 @@ const GeneratingStrip = ({ entries, onRestock, isRestocking }) => {
   const age = batchAge(oldest);
   const looksStuck = !!oldest && Date.now() - new Date(oldest).getTime() > 60 * 6e4;
   return /* @__PURE__ */ window.wp.element.createElement(
-    yt,
+    wt,
     {
       className: N(
         "p-4",
@@ -57409,7 +57675,7 @@ const StockEntryRow = ({ entry, onDelete, onRetry, isRestocking, hideModel, prev
   window.wp.i18n.__("Preview in customer portal", "structura"),
   /* @__PURE__ */ window.wp.element.createElement(ExternalLink, { size: 11, "aria-hidden": true })
 )))), /* @__PURE__ */ window.wp.element.createElement(
-  Be,
+  He,
   {
     variant: "solid",
     intent: ENTRY_STATUS_INTENT[entry.entryStatus] ?? "default",
@@ -57460,7 +57726,7 @@ const StockTab = ({ campaign }) => {
     }
     setConfirm(null);
   };
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement(StockBanner, { campaign }), pregen?.paused && /* @__PURE__ */ window.wp.element.createElement(yt, { className: "border-amber-200/60 bg-amber-50/40 p-5 dark:border-amber-900/30 dark:bg-amber-950/10" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { size: 18, className: "mt-0.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("Preparing ahead is paused", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-4" }, /* @__PURE__ */ window.wp.element.createElement(StockBanner, { campaign }), pregen?.paused && /* @__PURE__ */ window.wp.element.createElement(wt, { className: "border-amber-200/60 bg-amber-50/40 p-5 dark:border-amber-900/30 dark:bg-amber-950/10" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3" }, /* @__PURE__ */ window.wp.element.createElement(TriangleAlert, { size: 18, className: "mt-0.5 shrink-0 text-amber-500" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm font-bold text-neutral-800 dark:text-neutral-200" }, window.wp.i18n.__("Preparing ahead is paused", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-1! mb-0! text-xs leading-relaxed text-neutral-600 dark:text-neutral-400" }, window.wp.i18n.sprintf(
     /* translators: %d: number of failed generation attempts today. */
     window.wp.i18n.__(
       "%d attempts failed today, so we stopped preparing posts ahead to save your credits. Scheduled posts still go out: they're written when the run starts.",
@@ -57481,7 +57747,7 @@ const StockTab = ({ campaign }) => {
       onRestock: () => void restock(),
       isRestocking
     }
-  ), /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.sprintf(
+  ), /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.sprintf(
     /* translators: %d: number of prepared posts ready to publish. */
     window.wp.i18n.__("%d prepared", "structura"),
     readyCount
@@ -57506,7 +57772,7 @@ const StockTab = ({ campaign }) => {
     },
     /* @__PURE__ */ window.wp.element.createElement(Trash2, { size: 13, className: "mr-1.5" }),
     window.wp.i18n.__("Discard all", "structura")
-  ))), isLoading ? /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading prepared posts…", "structura"), size: "lg", padding: "lg" }) : entries.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16 text-center" }, /* @__PURE__ */ window.wp.element.createElement(
+  ))), isLoading ? /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading prepared posts…", "structura"), size: "lg", padding: "lg" }) : entries.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16 text-center" }, /* @__PURE__ */ window.wp.element.createElement(
     PackageOpen,
     {
       size: 32,
@@ -57538,7 +57804,7 @@ const StockTab = ({ campaign }) => {
       previewHref: activationId ? buildPortalStockPreviewUrl(activationId, String(campaign.id), entry.stockId) : null
     }
   ))))), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: !!confirm,
       onClose: () => setConfirm(null),
@@ -57581,7 +57847,7 @@ const CampaignViewPage = () => {
   const { id: campaignId } = useParams();
   const { data: campaign, isLoading } = useCampaignQuery(campaignId);
   if (isLoading) {
-    return /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading campaign…", "structura"), size: "lg", padding: "lg" });
+    return /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading campaign…", "structura"), size: "lg", padding: "lg" });
   }
   if (!campaign) {
     return /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-20 text-center text-neutral-500" }, window.wp.i18n.__("Campaign not found.", "structura"));
@@ -57717,7 +57983,7 @@ const CampaignViewInner = ({ campaign }) => {
       className: "mt-1.5 flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-400 transition-colors hover:border-neutral-300 hover:text-neutral-600 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-500 dark:hover:border-neutral-600 dark:hover:text-neutral-300"
     },
     /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { size: 16 })
-  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-xl font-bold tracking-tight text-neutral-900 sm:text-2xl dark:text-white" }, campaign.identity.name), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, campaign.identity.objective.length > 120 ? campaign.identity.objective.slice(0, 120) + "…" : campaign.identity.objective))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: getBadgeIntentByCampaignStatus(campaign.status) }, campaignStatusLabel(campaign.status)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, campaign.status === "active" && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, hasLiveRun ? /* @__PURE__ */ window.wp.element.createElement(
+  ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-xl font-bold tracking-tight text-neutral-900 sm:text-2xl dark:text-white" }, campaign.identity.name), /* @__PURE__ */ window.wp.element.createElement(PageDescription, null, campaign.identity.objective.length > 120 ? campaign.identity.objective.slice(0, 120) + "…" : campaign.identity.objective))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: getBadgeIntentByCampaignStatus(campaign.status) }, campaignStatusLabel(campaign.status)), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, campaign.status === "active" && /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, hasLiveRun ? /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "secondary",
@@ -57765,7 +58031,7 @@ const CampaignViewInner = ({ campaign }) => {
     },
     campaign.status === "active" ? /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(Pause, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Pause", "structura")) : /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(Play, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Resume", "structura"))
   ), /* @__PURE__ */ window.wp.element.createElement(Rr, { size: "sm", onClick: () => navigate(`/campaigns/${campaign.id}/edit`) }, /* @__PURE__ */ window.wp.element.createElement(Pencil, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Edit", "structura"))))), /* @__PURE__ */ window.wp.element.createElement(TabBar, { tabs, activeTab, onTabClick: setActiveTab }), activeTab === "overview" && /* @__PURE__ */ window.wp.element.createElement(OverviewTab, { campaign }), activeTab === "posts" && /* @__PURE__ */ window.wp.element.createElement(PostsTab, { campaignId: campaign.id }), activeTab === "stock" && /* @__PURE__ */ window.wp.element.createElement(StockTab, { campaign }), activeTab === "channels" && channelsVisible && /* @__PURE__ */ window.wp.element.createElement(ChannelsTab, { campaignId: campaign.id }), activeTab === "runs" && /* @__PURE__ */ window.wp.element.createElement(CampaignRunsTab, { campaignId: campaign.id }), /* @__PURE__ */ window.wp.element.createElement(
-    xs,
+    bs,
     {
       isOpen: !!confirmAction,
       onClose: () => setConfirmAction(null),
@@ -58018,7 +58284,7 @@ const NeedsApprovalWidget = ({ campaignId }) => {
   const drafts = (data?.data ?? []).filter((p2) => p2.status === "draft" || p2.status === "pending");
   if (isLoading) return null;
   if (drafts.length === 0) return null;
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-amber-200/60 p-0! dark:border-amber-900/30" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-amber-100 bg-amber-50/50 px-5 py-3 sm:px-6 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, { size: 14, className: "text-amber-500 dark:text-amber-400" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-xs font-black tracking-widest text-amber-600 uppercase dark:text-amber-400" }, window.wp.i18n.__("Needs Approval", "structura"))), /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "warning" }, drafts.length.toString())), /* @__PURE__ */ window.wp.element.createElement("div", { className: "divide-y divide-amber-100/50 dark:divide-amber-900/20" }, drafts.slice(0, 5).map((post) => /* @__PURE__ */ window.wp.element.createElement(PostRow, { key: post.id, post, compact: true })), drafts.length > 5 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "px-5 py-2.5 text-center text-[11px] font-semibold text-amber-600 sm:px-6 dark:text-amber-400" }, window.wp.i18n.sprintf(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-amber-200/60 p-0! dark:border-amber-900/30" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-amber-100 bg-amber-50/50 px-5 py-3 sm:px-6 dark:border-amber-900/30 dark:bg-amber-950/20" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(CircleAlert, { size: 14, className: "text-amber-500 dark:text-amber-400" }), /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-xs font-black tracking-widest text-amber-600 uppercase dark:text-amber-400" }, window.wp.i18n.__("Needs Approval", "structura"))), /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "warning" }, drafts.length.toString())), /* @__PURE__ */ window.wp.element.createElement("div", { className: "divide-y divide-amber-100/50 dark:divide-amber-900/20" }, drafts.slice(0, 5).map((post) => /* @__PURE__ */ window.wp.element.createElement(PostRow, { key: post.id, post, compact: true })), drafts.length > 5 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "px-5 py-2.5 text-center text-[11px] font-semibold text-amber-600 sm:px-6 dark:text-amber-400" }, window.wp.i18n.sprintf(
     window.wp.i18n.__("+ %s more drafts awaiting review", "structura"),
     (drafts.length - 5).toString()
   ))));
@@ -58029,7 +58295,7 @@ const RecentPostsWidget = ({
 }) => {
   const { data, isLoading } = useCampaignPostsQuery(campaignId, 1, 5);
   const posts = data?.data ?? [];
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 px-5 py-3 sm:px-6 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Recent Posts", "structura")), posts.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 px-5 py-3 sm:px-6 dark:border-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("h3", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, window.wp.i18n.__("Recent Posts", "structura")), posts.length > 0 && /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "transparent",
@@ -58058,7 +58324,7 @@ const PostRow = ({ post, compact }) => /* @__PURE__ */ window.wp.element.createE
   post.thumbnail ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "size-10 shrink-0 overflow-hidden rounded-lg border border-neutral-200 shadow-sm dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement("img", { src: post.thumbnail, alt: "", className: "h-full w-full object-cover" })) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex size-10 shrink-0 items-center justify-center rounded-lg border border-neutral-200 bg-neutral-50 dark:border-neutral-700 dark:bg-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement(FileText, { size: 16, className: "text-neutral-300 dark:text-neutral-600" })),
   /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0 flex-1" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! truncate text-sm font-semibold text-neutral-800 dark:text-neutral-200" }, post.title || window.wp.i18n.__("Untitled", "structura")), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0.5! mb-0! text-[11px] text-neutral-400 dark:text-neutral-500" }, post.date, !compact && post.author && /* @__PURE__ */ window.wp.element.createElement("span", null, " · ", post.author))),
   /* @__PURE__ */ window.wp.element.createElement(
-    Be,
+    He,
     {
       variant: "solid",
       intent: POST_STATUS_INTENT[post.status] ?? "default",
@@ -58104,7 +58370,7 @@ const PostsTab = ({ campaignId }) => {
   const posts = data?.data ?? [];
   const pagination = data?.pagination;
   const isRefreshing = isFetching && !isLoading;
-  return /* @__PURE__ */ window.wp.element.createElement(yt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, pagination ? window.wp.i18n.sprintf(window.wp.i18n.__("%s posts", "structura"), pagination.total_items.toString()) : window.wp.i18n.__("Posts", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", onClick: () => refetch(), disabled: isFetching }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 13, className: isRefreshing ? "animate-spin" : "" }))), isLoading ? /* @__PURE__ */ window.wp.element.createElement(ys, { label: window.wp.i18n.__("Loading posts…", "structura"), size: "lg", padding: "lg" }) : posts.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16 text-center" }, /* @__PURE__ */ window.wp.element.createElement(FileText, { size: 32, className: "mx-auto mb-3 text-neutral-200 dark:text-neutral-700" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__("No posts generated yet.", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "divide-y divide-neutral-100 dark:divide-neutral-800" }, posts.map((post) => /* @__PURE__ */ window.wp.element.createElement(PostRow, { key: post.id, post }))), pagination && pagination.total_pages > 1 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-t border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium text-neutral-500" }, window.wp.i18n.__("Page", "structura"), " ", pagination.current_page, " ", window.wp.i18n.__("of", "structura"), " ", pagination.total_pages), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(wt, { className: "overflow-hidden border-neutral-200/60 p-0!" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-b border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-black tracking-widest text-neutral-400 uppercase dark:text-neutral-500" }, pagination ? window.wp.i18n.sprintf(window.wp.i18n.__("%s posts", "structura"), pagination.total_items.toString()) : window.wp.i18n.__("Posts", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", onClick: () => refetch(), disabled: isFetching }, /* @__PURE__ */ window.wp.element.createElement(RefreshCw, { size: 13, className: isRefreshing ? "animate-spin" : "" }))), isLoading ? /* @__PURE__ */ window.wp.element.createElement(Cs, { label: window.wp.i18n.__("Loading posts…", "structura"), size: "lg", padding: "lg" }) : posts.length === 0 ? /* @__PURE__ */ window.wp.element.createElement("div", { className: "py-16 text-center" }, /* @__PURE__ */ window.wp.element.createElement(FileText, { size: 32, className: "mx-auto mb-3 text-neutral-200 dark:text-neutral-700" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-400 dark:text-neutral-500" }, window.wp.i18n.__("No posts generated yet.", "structura"))) : /* @__PURE__ */ window.wp.element.createElement("div", { className: "divide-y divide-neutral-100 dark:divide-neutral-800" }, posts.map((post) => /* @__PURE__ */ window.wp.element.createElement(PostRow, { key: post.id, post }))), pagination && pagination.total_pages > 1 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between border-t border-neutral-100 bg-neutral-50/50 px-5 py-3 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950/30" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium text-neutral-500" }, window.wp.i18n.__("Page", "structura"), " ", pagination.current_page, " ", window.wp.i18n.__("of", "structura"), " ", pagination.total_pages), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "secondary",
@@ -58178,7 +58444,7 @@ const messageForKey = (key, file) => {
     case "attachments.unsupportedType":
       return researchRejectTypeMessage(file.name);
     case "attachments.tooLarge":
-      return researchRejectSizeMessage(file.name, ge(file.size));
+      return researchRejectSizeMessage(file.name, ke(file.size));
     case "attachments.unreadable":
       return window.wp.i18n.__(
         "We couldn't read this file — it may be corrupt or image-only.",
@@ -58365,7 +58631,7 @@ const SeoTargetingSection = ({
   )), phase === "idle" && !selected && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center gap-3 rounded-xl border border-dashed border-neutral-200 px-5 py-7 text-center dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: "max-w-sm text-xs leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
     "Pick one focus keyphrase and every heading, section, and meta field is optimized around it. Suggest pulls ranked candidates with real monthly search volume.",
     "structura"
-  )), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: () => runSuggest(objective), disabled: !objective }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Suggest keyphrases", "structura")), !objective && /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-[11px] text-neutral-400" }, window.wp.i18n.__("Describe the post topic above first.", "structura"))), phase === "loading" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center gap-3 py-8" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 24, className: "text-brand-500 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Finding your best keyphrase…", "structura"))), phase === "results" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-xs font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("Pick one — it becomes your focus keyphrase.", "structura"), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(Be, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(
+  )), /* @__PURE__ */ window.wp.element.createElement(Rr, { onClick: () => runSuggest(objective), disabled: !objective }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14, className: "mr-1.5" }), window.wp.i18n.__("Suggest keyphrases", "structura")), !objective && /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-[11px] text-neutral-400" }, window.wp.i18n.__("Describe the post topic above first.", "structura"))), phase === "loading" && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col items-center justify-center gap-3 py-8" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { size: 24, className: "text-brand-500 animate-spin" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "text-sm text-neutral-500" }, window.wp.i18n.__("Finding your best keyphrase…", "structura"))), phase === "results" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-3 flex items-center justify-between gap-3" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "flex items-center gap-2 text-xs font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("Pick one — it becomes your focus keyphrase.", "structura"), dataPath === "provider" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "success" }, window.wp.i18n.__("Live data", "structura")) : dataPath === "legacy" ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "warning" }, window.wp.i18n.__("AI estimate", "structura")) : null), /* @__PURE__ */ window.wp.element.createElement(
     Rr,
     {
       variant: "secondary",
@@ -58416,7 +58682,7 @@ const SeoTargetingSection = ({
     "Reputable domains the post can cite as outbound links for E-E-A-T. Discover them automatically or add your own — leave empty to let the writer choose.",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement(
-    Cs,
+    Ts,
     {
       kind: "domain",
       added: authorityDomains.map((d2) => ({ value: d2.domain, label: d2.domain })),
@@ -58459,7 +58725,7 @@ const OwnKeyphrase = ({
   onChange,
   onUse
 }) => /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-3" }, /* @__PURE__ */ window.wp.element.createElement(
-  Ie,
+  Ne,
   {
     label: window.wp.i18n.__("…or type your own keyphrase", "structura"),
     hiddenLabel: true,
@@ -58865,7 +59131,7 @@ const GeneratePostPage = () => {
       className: "mb-4"
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Describe your post topic or objective", "structura"),
       hiddenLabel: true,
@@ -58880,7 +59146,7 @@ const GeneratePostPage = () => {
       maxLength: SINGLE_POST_TOPIC_MAX_LENGTH
     }
   ), formData.identity.objective.length > 0 && !isValid && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-amber-500" }, window.wp.i18n.__("Please describe your topic in at least 20 characters.", "structura"))), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement(
-    _i,
+    Ii,
     {
       files: researchFiles,
       onFilesChange: setResearchFiles,
@@ -58982,7 +59248,7 @@ const GeneratePostPage = () => {
       onChange: (code) => update("intelligence", { language: code })
     }
   ), /* @__PURE__ */ window.wp.element.createElement(
-    Ie,
+    Ne,
     {
       label: window.wp.i18n.__("Post Length", "structura"),
       type: "number",
@@ -59020,7 +59286,7 @@ const GeneratePostPage = () => {
     "Free and anonymous installs are capped at 500 words per post. Paid plans have no word limit.",
     "structura"
   ))), /* @__PURE__ */ window.wp.element.createElement(Section, { title: window.wp.i18n.__("Content Options", "structura") }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, isLicensed && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Image, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-medium text-neutral-700 dark:text-neutral-300" }, window.wp.i18n.__("Featured image", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Featured image", "structura"),
       hiddenLabel: true,
@@ -59029,7 +59295,7 @@ const GeneratePostPage = () => {
       onChange: (checked) => update("structure", { featuredImage: checked })
     }
   )), isPaidLicense && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Image, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-medium text-neutral-700 dark:text-neutral-300" }, window.wp.i18n.__("Body images", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("Body images", "structura"),
       hiddenLabel: true,
@@ -59056,7 +59322,7 @@ const GeneratePostPage = () => {
       language: formData.intelligence.language
     }
   ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-medium text-neutral-700 dark:text-neutral-300" }, window.wp.i18n.__("AI disclosure", "structura"))), /* @__PURE__ */ window.wp.element.createElement(
-    fi,
+    ki,
     {
       label: window.wp.i18n.__("AI disclosure", "structura"),
       hiddenLabel: true,
@@ -59066,7 +59332,7 @@ const GeneratePostPage = () => {
       })
     }
   )), formData.structure.disclosure.enabled && /* @__PURE__ */ window.wp.element.createElement("div", { className: "pl-6" }, /* @__PURE__ */ window.wp.element.createElement(
-    Na,
+    La,
     {
       label: window.wp.i18n.__("Disclosure Notice", "structura"),
       value: formData.structure.disclosure.text,
@@ -59085,13 +59351,13 @@ const GeneratePostPage = () => {
           className: "flex items-center justify-between rounded-lg bg-neutral-50 px-3 py-2 dark:bg-neutral-800/50"
         },
         /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(PanelsTopLeft, { size: 12, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-xs font-medium text-neutral-700 dark:text-neutral-300" }, block.label)),
-        /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "outline", className: "text-[9px]" }, window.wp.i18n.__("Required", "structura"))
+        /* @__PURE__ */ window.wp.element.createElement(He, { variant: "outline", className: "text-[9px]" }, window.wp.i18n.__("Required", "structura"))
       );
     }
     if (isBlockLocked(block)) return null;
     const isEnabled = formData.structure.enabledBlocks.includes(blockName);
     return /* @__PURE__ */ window.wp.element.createElement("div", { key: block.name, className: "flex items-center justify-between" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(PanelsTopLeft, { size: 14, className: "text-neutral-400" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-medium text-neutral-700 dark:text-neutral-300" }, block.label)), /* @__PURE__ */ window.wp.element.createElement(
-      fi,
+      ki,
       {
         label: block.label,
         hiddenLabel: true,
@@ -59202,7 +59468,7 @@ const SeoToggle = ({
     )
   },
   label
-), /* @__PURE__ */ window.wp.element.createElement(fi, { label, hiddenLabel: true, checked, onChange, disabled }));
+), /* @__PURE__ */ window.wp.element.createElement(ki, { label, hiddenLabel: true, checked, onChange, disabled }));
 const OVERLINE = "text-[10px] font-black uppercase tracking-widest text-neutral-400 dark:text-neutral-500";
 const RunAgainConfirmDialog = ({
   open,
@@ -59260,8 +59526,8 @@ const RunAgainConfirmDialog = ({
   return (
     // Esc / overlay click close — suppressed while submitting so a kickoff
     // can't be interrupted mid-request.
-    /* @__PURE__ */ window.wp.element.createElement(de.Root, { open, onClose: submitting ? () => {
-    } : onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(de.Content, { className: "overflow-visible!" }, submitting && /* @__PURE__ */ window.wp.element.createElement("div", { className: "absolute inset-x-0 top-0 h-0.5 overflow-hidden rounded-t-2xl" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "bg-brand-500 h-full w-1/3 animate-pulse motion-reduce:animate-none" })), /* @__PURE__ */ window.wp.element.createElement(
+    /* @__PURE__ */ window.wp.element.createElement(ae.Root, { open, onClose: submitting ? () => {
+    } : onClose, size: "md" }, /* @__PURE__ */ window.wp.element.createElement(ae.Content, { className: "overflow-visible!" }, submitting && /* @__PURE__ */ window.wp.element.createElement("div", { className: "absolute inset-x-0 top-0 h-0.5 overflow-hidden rounded-t-2xl" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "bg-brand-500 h-full w-1/3 animate-pulse motion-reduce:animate-none" })), /* @__PURE__ */ window.wp.element.createElement(
       "button",
       {
         type: "button",
@@ -59271,10 +59537,10 @@ const RunAgainConfirmDialog = ({
         className: "absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-lg text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 disabled:pointer-events-none disabled:opacity-40 dark:hover:bg-white/10 dark:hover:text-neutral-200"
       },
       /* @__PURE__ */ window.wp.element.createElement(X, { size: 18 })
-    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3.5 pr-8" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300 flex h-11 w-11 shrink-0 items-center justify-center rounded-full" }, /* @__PURE__ */ window.wp.element.createElement(RotateCcw, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(de.Title, null, window.wp.i18n.__("Run again?", "structura")), /* @__PURE__ */ window.wp.element.createElement(de.Description, { className: "mt-1.5! text-[13px] leading-relaxed" }, window.wp.i18n.__("This creates a ", "structura"), /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("new post", "structura")), window.wp.i18n.__(
+    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex items-start gap-3.5 pr-8" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300 flex h-11 w-11 shrink-0 items-center justify-center rounded-full" }, /* @__PURE__ */ window.wp.element.createElement(RotateCcw, { size: 20 })), /* @__PURE__ */ window.wp.element.createElement("div", { className: "min-w-0" }, /* @__PURE__ */ window.wp.element.createElement(ae.Title, null, window.wp.i18n.__("Run again?", "structura")), /* @__PURE__ */ window.wp.element.createElement(ae.Description, { className: "mt-1.5! text-[13px] leading-relaxed" }, window.wp.i18n.__("This creates a ", "structura"), /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-semibold text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__("new post", "structura")), window.wp.i18n.__(
       " using the same settings below. It uses one generation from your plan.",
       "structura"
-    )))), /* @__PURE__ */ window.wp.element.createElement(de.Body, { className: "mt-5! space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl bg-neutral-50 p-3.5 ring-1 ring-neutral-200/70 ring-inset dark:bg-white/[.03] dark:ring-white/[.06]" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: `mt-0! mb-1.5! ${OVERLINE}` }, window.wp.i18n.__("Topic", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+    )))), /* @__PURE__ */ window.wp.element.createElement(ae.Body, { className: "mt-5! space-y-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "rounded-xl bg-neutral-50 p-3.5 ring-1 ring-neutral-200/70 ring-inset dark:bg-white/[.03] dark:ring-white/[.06]" }, /* @__PURE__ */ window.wp.element.createElement("p", { className: `mt-0! mb-1.5! ${OVERLINE}` }, window.wp.i18n.__("Topic", "structura")), /* @__PURE__ */ window.wp.element.createElement(
       "p",
       {
         className: "m-0! text-sm leading-relaxed font-medium text-neutral-800 dark:text-neutral-100",
@@ -59308,9 +59574,9 @@ const RunAgainConfirmDialog = ({
         isPublish ? window.wp.i18n.__("Publish", "structura") : window.wp.i18n.__("Draft", "structura")
       )
     )), rows.length > 0 && /* @__PURE__ */ window.wp.element.createElement("dl", { className: "m-0! divide-y divide-neutral-100 rounded-xl border border-neutral-200 px-3.5 dark:divide-neutral-800 dark:border-neutral-800" }, rows.map(({ key, icon: Icon2, label, value, providerId }) => {
-      const Logo = providerId ? Js(providerId) : null;
+      const Logo = providerId ? ad(providerId) : null;
       return /* @__PURE__ */ window.wp.element.createElement("div", { key, className: "flex items-center justify-between gap-4 py-2.5" }, /* @__PURE__ */ window.wp.element.createElement("dt", { className: "m-0! flex items-center gap-2 text-xs text-neutral-500 dark:text-neutral-400" }, /* @__PURE__ */ window.wp.element.createElement(Icon2, { size: 14, className: "text-neutral-400 dark:text-neutral-500" }), label), /* @__PURE__ */ window.wp.element.createElement("dd", { className: "m-0! flex min-w-0 items-center justify-end gap-1.5 text-[13px] font-semibold text-neutral-800 dark:text-neutral-100" }, Logo && /* @__PURE__ */ window.wp.element.createElement(Logo, { size: 15, className: "shrink-0" }), /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate" }, value)));
-    }))), /* @__PURE__ */ window.wp.element.createElement(de.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, disabled: submitting, autoFocus: true }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", onClick: onConfirm, loading: submitting }, !submitting && /* @__PURE__ */ window.wp.element.createElement(RotateCcw, { size: 16, className: "mr-2" }), submitting ? window.wp.i18n.__("Starting…", "structura") : window.wp.i18n.__("Run again", "structura")))))
+    }))), /* @__PURE__ */ window.wp.element.createElement(ae.Footer, null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", onClick: onClose, disabled: submitting, autoFocus: true }, window.wp.i18n.__("Cancel", "structura")), /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "primary", onClick: onConfirm, loading: submitting }, !submitting && /* @__PURE__ */ window.wp.element.createElement(RotateCcw, { size: 16, className: "mr-2" }), submitting ? window.wp.i18n.__("Starting…", "structura") : window.wp.i18n.__("Run again", "structura")))))
   );
 };
 const PROVIDER_LABELS = {
@@ -59361,7 +59627,7 @@ const renderQueueingState = (slow) => /* @__PURE__ */ window.wp.element.createEl
     "aria-label": window.wp.i18n.__("Back to Generate", "structura")
   },
   /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { size: 16 })
-), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Single-post generation", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent: "info" }, window.wp.i18n.__("queueing", "structura"))))), /* @__PURE__ */ window.wp.element.createElement("section", { className: "flex items-center gap-3 rounded-2xl border border-blue-200/60 bg-blue-50/40 p-6 shadow-sm dark:border-blue-900/40 dark:bg-blue-950/20" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin text-blue-600 dark:text-blue-400" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-blue-900 dark:text-blue-100" }, slow ? window.wp.i18n.__(
+), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(PageTitle, null, window.wp.i18n.__("Single-post generation", "structura")), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-2 flex items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent: "info" }, window.wp.i18n.__("queueing", "structura"))))), /* @__PURE__ */ window.wp.element.createElement("section", { className: "flex items-center gap-3 rounded-2xl border border-blue-200/60 bg-blue-50/40 p-6 shadow-sm dark:border-blue-900/40 dark:bg-blue-950/20" }, /* @__PURE__ */ window.wp.element.createElement(LoaderCircle, { className: "h-5 w-5 animate-spin text-blue-600 dark:text-blue-400" }), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-sm text-blue-900 dark:text-blue-100" }, slow ? window.wp.i18n.__(
   "Still waiting for your site's background runner to pick this up. On quiet sites this can take a minute — the run starts as soon as WordPress cron fires.",
   "structura"
 ) : window.wp.i18n.__("Setting up your run — this only takes a few seconds.", "structura"))));
@@ -59565,7 +59831,7 @@ const buildEditPostUrl = (postId) => {
 };
 const StatusPill = ({ status }) => {
   const intent = status === "succeeded" || status === "succeeded_with_warnings" ? "success" : status === "failed" || status === "cancelled" ? "destructive" : "info";
-  return /* @__PURE__ */ window.wp.element.createElement(Be, { variant: "solid", intent }, status.replace(/_/g, " "));
+  return /* @__PURE__ */ window.wp.element.createElement(He, { variant: "solid", intent }, status.replace(/_/g, " "));
 };
 const Field = ({ label, value }) => /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement("dt", { className: "text-xs uppercase tracking-wide text-neutral-500 dark:text-neutral-400" }, label), /* @__PURE__ */ window.wp.element.createElement("dd", { className: N("mt-1 text-sm text-neutral-900 dark:text-neutral-100 m-0!") }, value));
 const readString = (obj, ...keys) => {
@@ -59596,7 +59862,7 @@ const App = () => {
     if (!privacyConsent) return;
     void setConsented(privacyConsent.telemetryEnabled);
   }, [privacyConsent?.telemetryEnabled, privacyConsent?.choseAt]);
-  return /* @__PURE__ */ window.wp.element.createElement(HashRouter, null, /* @__PURE__ */ window.wp.element.createElement(RunsProvider, null, /* @__PURE__ */ window.wp.element.createElement(OnboardingAutoRedirectBridge, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "structura-app-wrapper -ml-2.5 bg-[#f0f0f1] sm:-ml-5" }, /* @__PURE__ */ window.wp.element.createElement(Header, null), /* @__PURE__ */ window.wp.element.createElement("main", { className: "mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement(AppErrorBoundary, { resetOnNavigation: true }, /* @__PURE__ */ window.wp.element.createElement(WpCronDisabledBanner, null), /* @__PURE__ */ window.wp.element.createElement(CloudUnreachableBanner, null), /* @__PURE__ */ window.wp.element.createElement(SiteNotConnectedBanner, null), /* @__PURE__ */ window.wp.element.createElement(LicenseStatusBanner, null), /* @__PURE__ */ window.wp.element.createElement(DomainMismatchAdvisory, null), /* @__PURE__ */ window.wp.element.createElement(DisconnectedProvidersBanner, null), /* @__PURE__ */ window.wp.element.createElement(CycleQuotaBanner, null), channelsVisible && /* @__PURE__ */ window.wp.element.createElement(ExpiredConnectionsBanner, null), /* @__PURE__ */ window.wp.element.createElement(Routes, null, /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/", element: /* @__PURE__ */ window.wp.element.createElement(DashboardPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/generate", element: /* @__PURE__ */ window.wp.element.createElement(GeneratePostPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/generate/runs/:runId", element: /* @__PURE__ */ window.wp.element.createElement(SinglePostRunDetailPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns", element: /* @__PURE__ */ window.wp.element.createElement(CampaignsPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/new", element: /* @__PURE__ */ window.wp.element.createElement(CreateCampaignPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/:id", element: /* @__PURE__ */ window.wp.element.createElement(CampaignViewPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/:id/edit", element: /* @__PURE__ */ window.wp.element.createElement(EditCampaignPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/personas", element: /* @__PURE__ */ window.wp.element.createElement(PersonasPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/ai-engine", element: /* @__PURE__ */ window.wp.element.createElement(AiEngine, null) }), channelsRouteState === "pending" ? null : channelsRouteState === "mounted" ? /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
+  return /* @__PURE__ */ window.wp.element.createElement(HashRouter, null, /* @__PURE__ */ window.wp.element.createElement(RunsProvider, null, /* @__PURE__ */ window.wp.element.createElement(OnboardingAutoRedirectBridge, null), /* @__PURE__ */ window.wp.element.createElement("div", { className: "structura-app-wrapper -ml-2.5 sm:-ml-5" }, /* @__PURE__ */ window.wp.element.createElement(Header, null), /* @__PURE__ */ window.wp.element.createElement("main", { className: "mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement(AppErrorBoundary, { resetOnNavigation: true }, /* @__PURE__ */ window.wp.element.createElement(WpCronDisabledBanner, null), /* @__PURE__ */ window.wp.element.createElement(CloudUnreachableBanner, null), /* @__PURE__ */ window.wp.element.createElement(SiteNotConnectedBanner, null), /* @__PURE__ */ window.wp.element.createElement(LicenseStatusBanner, null), /* @__PURE__ */ window.wp.element.createElement(DomainMismatchAdvisory, null), /* @__PURE__ */ window.wp.element.createElement(DisconnectedProvidersBanner, null), /* @__PURE__ */ window.wp.element.createElement(CycleQuotaBanner, null), channelsVisible && /* @__PURE__ */ window.wp.element.createElement(ExpiredConnectionsBanner, null), /* @__PURE__ */ window.wp.element.createElement(Routes, null, /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/", element: /* @__PURE__ */ window.wp.element.createElement(DashboardPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/generate", element: /* @__PURE__ */ window.wp.element.createElement(GeneratePostPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/generate/runs/:runId", element: /* @__PURE__ */ window.wp.element.createElement(SinglePostRunDetailPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns", element: /* @__PURE__ */ window.wp.element.createElement(CampaignsPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/new", element: /* @__PURE__ */ window.wp.element.createElement(CreateCampaignPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/:id", element: /* @__PURE__ */ window.wp.element.createElement(CampaignViewPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/campaigns/:id/edit", element: /* @__PURE__ */ window.wp.element.createElement(EditCampaignPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/personas", element: /* @__PURE__ */ window.wp.element.createElement(PersonasPage, null) }), /* @__PURE__ */ window.wp.element.createElement(Route, { path: "/ai-engine", element: /* @__PURE__ */ window.wp.element.createElement(AiEngine, null) }), channelsRouteState === "pending" ? null : channelsRouteState === "mounted" ? /* @__PURE__ */ window.wp.element.createElement(window.wp.element.Fragment, null, /* @__PURE__ */ window.wp.element.createElement(
     Route,
     {
       path: "/channels",
@@ -59636,7 +59902,7 @@ const CloudConsentGate = ({ onGranted }) => {
       "structura"
     )
   ];
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "structura-app-wrapper -ml-2.5 min-h-screen bg-[#f0f0f1] sm:-ml-5 dark:bg-gray-950" }, /* @__PURE__ */ window.wp.element.createElement("main", { className: "mx-auto max-w-2xl px-4 py-16 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement(yt, { className: "p-8!", "data-testid": "cloud-consent-gate" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "text-brand-500 h-6 w-6", "aria-hidden": "true" }), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-xl font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Connect this site to Structura Cloud", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-4! text-sm! leading-relaxed text-gray-700 dark:text-gray-300" }, window.wp.i18n.__(
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "structura-app-wrapper -ml-2.5 min-h-screen bg-[#f0f0f1] sm:-ml-5 dark:bg-gray-950" }, /* @__PURE__ */ window.wp.element.createElement("main", { className: "mx-auto max-w-2xl px-4 py-16 sm:px-6 lg:px-8" }, /* @__PURE__ */ window.wp.element.createElement(wt, { className: "p-8!", "data-testid": "cloud-consent-gate" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "mb-6 flex items-center gap-3" }, /* @__PURE__ */ window.wp.element.createElement(ShieldCheck, { className: "text-brand-500 h-6 w-6", "aria-hidden": "true" }), /* @__PURE__ */ window.wp.element.createElement("h1", { className: "m-0! text-xl font-bold text-gray-900 dark:text-white" }, window.wp.i18n.__("Connect this site to Structura Cloud", "structura"))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-4! text-sm! leading-relaxed text-gray-700 dark:text-gray-300" }, window.wp.i18n.__(
     "Structura writes and formats your posts on Structura Cloud, a service run by the plugin author. Nothing has been sent yet. When you continue, the plugin creates an anonymous workspace for this site and shares:",
     "structura"
   )), /* @__PURE__ */ window.wp.element.createElement("ul", { className: "mt-0! mb-4! list-disc! pl-5! text-sm text-gray-700 dark:text-gray-300" }, shared.map((item) => /* @__PURE__ */ window.wp.element.createElement("li", { key: item, className: "mt-0! mb-1! leading-relaxed" }, item))), /* @__PURE__ */ window.wp.element.createElement("p", { className: "mt-0! mb-6! text-sm! leading-relaxed text-gray-600 dark:text-gray-400" }, window.wp.i18n.__(
@@ -59699,7 +59965,7 @@ const queryClient = new QueryClient({
     // forgets to set it still surfaces to the user by default.
     onError: (error, query) => {
       if (query.meta?.silentError) return;
-      gs.error(`${window.wp.i18n.__("Data Fetch Error:", "structura")} ${error.message}`);
+      vs.error(`${window.wp.i18n.__("Data Fetch Error:", "structura")} ${error.message}`);
     }
   }),
   mutationCache: new MutationCache({
@@ -59712,7 +59978,7 @@ const queryClient = new QueryClient({
     // still surfaces to the user.
     onError: (error, _vars, _ctx, mutation) => {
       if (mutation.meta?.silentError) return;
-      gs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${error.message}`);
+      vs.error(`${window.wp.i18n.__("Action Failed:", "structura")} ${error.message}`);
     }
   }),
   defaultOptions: {
@@ -59727,7 +59993,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const rootElement = document.getElementById("structura-root");
   if (rootElement) {
     window.wp.element.createRoot(rootElement).render(
-      /* @__PURE__ */ window.wp.element.createElement(window.wp.element.StrictMode, null, /* @__PURE__ */ window.wp.element.createElement(AppErrorBoundary, null, /* @__PURE__ */ window.wp.element.createElement(QueryClientProvider, { client: queryClient }, /* @__PURE__ */ window.wp.element.createElement(ks, null, needsCloudConsent(window.structuraConfig) ? /* @__PURE__ */ window.wp.element.createElement(CloudConsentGate, null) : /* @__PURE__ */ window.wp.element.createElement(App, null)))))
+      /* @__PURE__ */ window.wp.element.createElement(window.wp.element.StrictMode, null, /* @__PURE__ */ window.wp.element.createElement(AppErrorBoundary, null, /* @__PURE__ */ window.wp.element.createElement(QueryClientProvider, { client: queryClient }, /* @__PURE__ */ window.wp.element.createElement(ys, null, needsCloudConsent(window.structuraConfig) ? /* @__PURE__ */ window.wp.element.createElement(CloudConsentGate, null) : /* @__PURE__ */ window.wp.element.createElement(App, null)))))
     );
   }
 });
