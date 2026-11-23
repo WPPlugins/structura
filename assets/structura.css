@@ -2156,6 +2156,10 @@
     max-width: 448px;
   }
 
+  .max-w-\[480px\] {
+    max-width: 480px;
+  }
+
   .max-w-\[560px\] {
     max-width: 560px;
   }

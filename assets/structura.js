@@ -8600,18 +8600,18 @@ const createLucideIcon$1 = (iconName, iconNode) => {
   Component.displayName = toPascalCase$1(iconName);
   return Component;
 };
-const __iconNode$2O = [
+const __iconNode$2P = [
   ["path", { d: "M7 7h10v10", key: "1tivn9" }],
   ["path", { d: "M7 17 17 7", key: "1vkiza" }]
 ];
-const ArrowUpRight$1 = createLucideIcon$1("arrow-up-right", __iconNode$2O);
-const __iconNode$2N = [
+const ArrowUpRight$1 = createLucideIcon$1("arrow-up-right", __iconNode$2P);
+const __iconNode$2O = [
   ["path", { d: "M5 3h14", key: "7usisc" }],
   ["path", { d: "m18 13-6-6-6 6", key: "1kf1n9" }],
   ["path", { d: "M12 7v14", key: "1akyts" }]
 ];
-const ArrowUpToLine = createLucideIcon$1("arrow-up-to-line", __iconNode$2N);
-const __iconNode$2M = [
+const ArrowUpToLine = createLucideIcon$1("arrow-up-to-line", __iconNode$2O);
+const __iconNode$2N = [
   [
     "path",
     {
@@ -8621,8 +8621,8 @@ const __iconNode$2M = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const BadgeCheck$1 = createLucideIcon$1("badge-check", __iconNode$2M);
-const __iconNode$2L = [
+const BadgeCheck$1 = createLucideIcon$1("badge-check", __iconNode$2N);
+const __iconNode$2M = [
   ["path", { d: "M16 14v2.2l1.6 1", key: "fo4ql5" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5", key: "1osxxc" }],
@@ -8630,70 +8630,70 @@ const __iconNode$2L = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["circle", { cx: "16", cy: "16", r: "6", key: "qoo3c4" }]
 ];
-const CalendarClock$1 = createLucideIcon$1("calendar-clock", __iconNode$2L);
-const __iconNode$2K = [
+const CalendarClock$1 = createLucideIcon$1("calendar-clock", __iconNode$2M);
+const __iconNode$2L = [
   ["path", { d: "M18 6 7 17l-5-5", key: "116fxf" }],
   ["path", { d: "m22 10-7.5 7.5L13 16", key: "ke71qq" }]
 ];
-const CheckCheck = createLucideIcon$1("check-check", __iconNode$2K);
-const __iconNode$2J = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check$1 = createLucideIcon$1("check", __iconNode$2J);
-const __iconNode$2I = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown$1 = createLucideIcon$1("chevron-down", __iconNode$2I);
-const __iconNode$2H = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
-const ChevronRight$1 = createLucideIcon$1("chevron-right", __iconNode$2H);
-const __iconNode$2G = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp$1 = createLucideIcon$1("chevron-up", __iconNode$2G);
-const __iconNode$2F = [
+const CheckCheck = createLucideIcon$1("check-check", __iconNode$2L);
+const __iconNode$2K = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check$1 = createLucideIcon$1("check", __iconNode$2K);
+const __iconNode$2J = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown$1 = createLucideIcon$1("chevron-down", __iconNode$2J);
+const __iconNode$2I = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
+const ChevronRight$1 = createLucideIcon$1("chevron-right", __iconNode$2I);
+const __iconNode$2H = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp$1 = createLucideIcon$1("chevron-up", __iconNode$2H);
+const __iconNode$2G = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert$1 = createLucideIcon$1("circle-alert", __iconNode$2F);
-const __iconNode$2E = [
+const CircleAlert$1 = createLucideIcon$1("circle-alert", __iconNode$2G);
+const __iconNode$2F = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck$1 = createLucideIcon$1("circle-check", __iconNode$2E);
-const __iconNode$2D = [
+const CircleCheck$1 = createLucideIcon$1("circle-check", __iconNode$2F);
+const __iconNode$2E = [
   ["path", { d: "M12 13v8", key: "1l5pq0" }],
   ["path", { d: "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242", key: "1pljnt" }],
   ["path", { d: "m8 17 4-4 4 4", key: "1quai1" }]
 ];
-const CloudUpload = createLucideIcon$1("cloud-upload", __iconNode$2D);
-const __iconNode$2C = [
+const CloudUpload = createLucideIcon$1("cloud-upload", __iconNode$2E);
+const __iconNode$2D = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy$1 = createLucideIcon$1("copy", __iconNode$2C);
-const __iconNode$2B = [
+const Copy$1 = createLucideIcon$1("copy", __iconNode$2D);
+const __iconNode$2C = [
   ["path", { d: "M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z", key: "1rqfz7" }],
   ["path", { d: "M14 2v4a2 2 0 0 0 2 2h4", key: "tnqrlb" }],
   ["path", { d: "M12 18v-6", key: "17g6i2" }],
   ["path", { d: "m9 15 3 3 3-3", key: "1npd3o" }]
 ];
-const FileDown = createLucideIcon$1("file-down", __iconNode$2B);
-const __iconNode$2A = [
+const FileDown = createLucideIcon$1("file-down", __iconNode$2C);
+const __iconNode$2B = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", key: "13o1zl" }],
   ["path", { d: "M2 12h20", key: "9i4pu4" }]
 ];
-const Globe$1 = createLucideIcon$1("globe", __iconNode$2A);
-const __iconNode$2z = [
+const Globe$1 = createLucideIcon$1("globe", __iconNode$2B);
+const __iconNode$2A = [
   ["path", { d: "M16 5h6", key: "1vod17" }],
   ["path", { d: "M19 2v6", key: "4bpg5p" }],
   ["path", { d: "M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5", key: "1ue2ih" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }]
 ];
-const ImagePlus$1 = createLucideIcon$1("image-plus", __iconNode$2z);
-const __iconNode$2y = [
+const ImagePlus$1 = createLucideIcon$1("image-plus", __iconNode$2A);
+const __iconNode$2z = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 16v-4", key: "1dtifu" }],
   ["path", { d: "M12 8h.01", key: "e9boi3" }]
 ];
-const Info$1 = createLucideIcon$1("info", __iconNode$2y);
-const __iconNode$2x = [
+const Info$1 = createLucideIcon$1("info", __iconNode$2z);
+const __iconNode$2y = [
   [
     "path",
     {
@@ -8716,36 +8716,36 @@ const __iconNode$2x = [
     }
   ]
 ];
-const Layers$1 = createLucideIcon$1("layers", __iconNode$2x);
-const __iconNode$2w = [
+const Layers$1 = createLucideIcon$1("layers", __iconNode$2y);
+const __iconNode$2x = [
   ["path", { d: "M9 17H7A5 5 0 0 1 7 7h2", key: "8i5ue5" }],
   ["path", { d: "M15 7h2a5 5 0 1 1 0 10h-2", key: "1b9ql8" }],
   ["line", { x1: "8", x2: "16", y1: "12", y2: "12", key: "1jonct" }]
 ];
-const Link2$1 = createLucideIcon$1("link-2", __iconNode$2w);
-const __iconNode$2v = [
+const Link2$1 = createLucideIcon$1("link-2", __iconNode$2x);
+const __iconNode$2w = [
   ["path", { d: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71", key: "1cjeqo" }],
   ["path", { d: "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71", key: "19qd67" }]
 ];
-const Link$1 = createLucideIcon$1("link", __iconNode$2v);
-const __iconNode$2u = [
+const Link$1 = createLucideIcon$1("link", __iconNode$2w);
+const __iconNode$2v = [
   ["path", { d: "M21 12h-8", key: "1bmf0i" }],
   ["path", { d: "M21 6H8", key: "1pqkrb" }],
   ["path", { d: "M21 18h-8", key: "1tm79t" }],
   ["path", { d: "M3 6v4c0 1.1.9 2 2 2h3", key: "1ywdgy" }],
   ["path", { d: "M3 10v6c0 1.1.9 2 2 2h3", key: "2wc746" }]
 ];
-const ListTree = createLucideIcon$1("list-tree", __iconNode$2u);
-const __iconNode$2t = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
-const LoaderCircle$1 = createLucideIcon$1("loader-circle", __iconNode$2t);
-const __iconNode$2s = [
+const ListTree = createLucideIcon$1("list-tree", __iconNode$2v);
+const __iconNode$2u = [["path", { d: "M21 12a9 9 0 1 1-6.219-8.56", key: "13zald" }]];
+const LoaderCircle$1 = createLucideIcon$1("loader-circle", __iconNode$2u);
+const __iconNode$2t = [
   ["rect", { width: "18", height: "11", x: "3", y: "11", rx: "2", ry: "2", key: "1w4ew1" }],
   ["path", { d: "M7 11V7a5 5 0 0 1 10 0v4", key: "fwvmzm" }]
 ];
-const Lock$1 = createLucideIcon$1("lock", __iconNode$2s);
-const __iconNode$2r = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
-const Mountain = createLucideIcon$1("mountain", __iconNode$2r);
-const __iconNode$2q = [
+const Lock$1 = createLucideIcon$1("lock", __iconNode$2t);
+const __iconNode$2s = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
+const Mountain = createLucideIcon$1("mountain", __iconNode$2s);
+const __iconNode$2r = [
   [
     "path",
     {
@@ -8754,8 +8754,8 @@ const __iconNode$2q = [
     }
   ]
 ];
-const Paperclip$1 = createLucideIcon$1("paperclip", __iconNode$2q);
-const __iconNode$2p = [
+const Paperclip$1 = createLucideIcon$1("paperclip", __iconNode$2r);
+const __iconNode$2q = [
   ["path", { d: "M13 21h8", key: "1jsn5i" }],
   [
     "path",
@@ -8765,37 +8765,37 @@ const __iconNode$2p = [
     }
   ]
 ];
-const PenLine$1 = createLucideIcon$1("pen-line", __iconNode$2p);
-const __iconNode$2o = [
+const PenLine$1 = createLucideIcon$1("pen-line", __iconNode$2q);
+const __iconNode$2p = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "M12 5v14", key: "s699le" }]
 ];
-const Plus$1 = createLucideIcon$1("plus", __iconNode$2o);
-const __iconNode$2n = [
+const Plus$1 = createLucideIcon$1("plus", __iconNode$2p);
+const __iconNode$2o = [
   ["path", { d: "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8", key: "v9h5vc" }],
   ["path", { d: "M21 3v5h-5", key: "1q7to0" }],
   ["path", { d: "M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16", key: "3uifl3" }],
   ["path", { d: "M8 16H3v5", key: "1cv678" }]
 ];
-const RefreshCw$1 = createLucideIcon$1("refresh-cw", __iconNode$2n);
-const __iconNode$2m = [
+const RefreshCw$1 = createLucideIcon$1("refresh-cw", __iconNode$2o);
+const __iconNode$2n = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
 ];
-const RotateCcw$1 = createLucideIcon$1("rotate-ccw", __iconNode$2m);
-const __iconNode$2l = [
+const RotateCcw$1 = createLucideIcon$1("rotate-ccw", __iconNode$2n);
+const __iconNode$2m = [
   ["path", { d: "m13.5 8.5-5 5", key: "1cs55j" }],
   ["path", { d: "m8.5 8.5 5 5", key: "a8mexj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }],
   ["path", { d: "m21 21-4.3-4.3", key: "1qie3q" }]
 ];
-const SearchX$1 = createLucideIcon$1("search-x", __iconNode$2l);
-const __iconNode$2k = [
+const SearchX$1 = createLucideIcon$1("search-x", __iconNode$2m);
+const __iconNode$2l = [
   ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
 ];
-const Search$1 = createLucideIcon$1("search", __iconNode$2k);
-const __iconNode$2j = [
+const Search$1 = createLucideIcon$1("search", __iconNode$2l);
+const __iconNode$2k = [
   [
     "path",
     {
@@ -8806,8 +8806,8 @@ const __iconNode$2j = [
   ["rect", { x: "3", y: "14", width: "7", height: "7", rx: "1", key: "1bkyp8" }],
   ["circle", { cx: "17.5", cy: "17.5", r: "3.5", key: "w3z12y" }]
 ];
-const Shapes = createLucideIcon$1("shapes", __iconNode$2j);
-const __iconNode$2i = [
+const Shapes = createLucideIcon$1("shapes", __iconNode$2k);
+const __iconNode$2j = [
   [
     "path",
     {
@@ -8817,8 +8817,8 @@ const __iconNode$2i = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const ShieldCheck$1 = createLucideIcon$1("shield-check", __iconNode$2i);
-const __iconNode$2h = [
+const ShieldCheck$1 = createLucideIcon$1("shield-check", __iconNode$2j);
+const __iconNode$2i = [
   [
     "path",
     {
@@ -8830,8 +8830,8 @@ const __iconNode$2h = [
   ["path", { d: "M22 4h-4", key: "gwowj6" }],
   ["circle", { cx: "4", cy: "20", r: "2", key: "6kqj1y" }]
 ];
-const Sparkles$1 = createLucideIcon$1("sparkles", __iconNode$2h);
-const __iconNode$2g = [
+const Sparkles$1 = createLucideIcon$1("sparkles", __iconNode$2i);
+const __iconNode$2h = [
   ["polyline", { points: "14.5 17.5 3 6 3 3 6 3 17.5 14.5", key: "1hfsw2" }],
   ["line", { x1: "13", x2: "19", y1: "19", y2: "13", key: "1vrmhu" }],
   ["line", { x1: "16", x2: "20", y1: "16", y2: "20", key: "1bron3" }],
@@ -8841,27 +8841,27 @@ const __iconNode$2g = [
   ["line", { x1: "7", x2: "4", y1: "17", y2: "20", key: "pidxm4" }],
   ["line", { x1: "3", x2: "5", y1: "19", y2: "21", key: "1pehsh" }]
 ];
-const Swords = createLucideIcon$1("swords", __iconNode$2g);
-const __iconNode$2f = [
+const Swords = createLucideIcon$1("swords", __iconNode$2h);
+const __iconNode$2g = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["circle", { cx: "12", cy: "12", r: "6", key: "1vlfrh" }],
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }]
 ];
-const Target$1 = createLucideIcon$1("target", __iconNode$2f);
-const __iconNode$2e = [
+const Target$1 = createLucideIcon$1("target", __iconNode$2g);
+const __iconNode$2f = [
   ["path", { d: "M10 11v6", key: "nco0om" }],
   ["path", { d: "M14 11v6", key: "outv1u" }],
   ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6", key: "miytrc" }],
   ["path", { d: "M3 6h18", key: "d0wm0j" }],
   ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", key: "e791ji" }]
 ];
-const Trash2$1 = createLucideIcon$1("trash-2", __iconNode$2e);
-const __iconNode$2d = [
+const Trash2$1 = createLucideIcon$1("trash-2", __iconNode$2f);
+const __iconNode$2e = [
   ["path", { d: "M16 7h6v6", key: "box55l" }],
   ["path", { d: "m22 7-8.5 8.5-5-5L2 17", key: "1t1m79" }]
 ];
-const TrendingUp$1 = createLucideIcon$1("trending-up", __iconNode$2d);
-const __iconNode$2c = [
+const TrendingUp$1 = createLucideIcon$1("trending-up", __iconNode$2e);
+const __iconNode$2d = [
   [
     "path",
     {
@@ -8872,23 +8872,23 @@ const __iconNode$2c = [
   ["path", { d: "M12 9v4", key: "juzpu7" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const TriangleAlert$1 = createLucideIcon$1("triangle-alert", __iconNode$2c);
-const __iconNode$2b = [
+const TriangleAlert$1 = createLucideIcon$1("triangle-alert", __iconNode$2d);
+const __iconNode$2c = [
   ["path", { d: "M12 4v16", key: "1654pz" }],
   ["path", { d: "M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2", key: "e0r10z" }],
   ["path", { d: "M9 20h6", key: "s66wpe" }]
 ];
-const Type$1 = createLucideIcon$1("type", __iconNode$2b);
-const __iconNode$2a = [
+const Type$1 = createLucideIcon$1("type", __iconNode$2c);
+const __iconNode$2b = [
   ["path", { d: "M9 14 4 9l5-5", key: "102s5s" }],
   ["path", { d: "M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", key: "f3b9sd" }]
 ];
-const Undo2 = createLucideIcon$1("undo-2", __iconNode$2a);
-const __iconNode$29 = [
+const Undo2 = createLucideIcon$1("undo-2", __iconNode$2b);
+const __iconNode$2a = [
   ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
   ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
 ];
-const X$1 = createLucideIcon$1("x", __iconNode$29);
+const X$1 = createLucideIcon$1("x", __iconNode$2a);
 function _e$1(e2) {
   var r2, t2, o4 = "";
   if (typeof e2 == "string" || typeof e2 == "number") o4 += e2;
@@ -19036,7 +19036,7 @@ const createLucideIcon = (iconName, iconNode) => {
   Component.displayName = toPascalCase(iconName);
   return Component;
 };
-const __iconNode$28 = [
+const __iconNode$29 = [
   [
     "path",
     {
@@ -19045,40 +19045,40 @@ const __iconNode$28 = [
     }
   ]
 ];
-const Activity = createLucideIcon("activity", __iconNode$28);
-const __iconNode$27 = [
+const Activity = createLucideIcon("activity", __iconNode$29);
+const __iconNode$28 = [
   ["path", { d: "M12 5v14", key: "s699le" }],
   ["path", { d: "m19 12-7 7-7-7", key: "1idqje" }]
 ];
-const ArrowDown = createLucideIcon("arrow-down", __iconNode$27);
-const __iconNode$26 = [
+const ArrowDown = createLucideIcon("arrow-down", __iconNode$28);
+const __iconNode$27 = [
   ["path", { d: "M8 3 4 7l4 4", key: "9rb6wj" }],
   ["path", { d: "M4 7h16", key: "6tx8e3" }],
   ["path", { d: "m16 21 4-4-4-4", key: "siv7j2" }],
   ["path", { d: "M20 17H4", key: "h6l3hr" }]
 ];
-const ArrowLeftRight = createLucideIcon("arrow-left-right", __iconNode$26);
-const __iconNode$25 = [
+const ArrowLeftRight = createLucideIcon("arrow-left-right", __iconNode$27);
+const __iconNode$26 = [
   ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
   ["path", { d: "M19 12H5", key: "x3x0zl" }]
 ];
-const ArrowLeft = createLucideIcon("arrow-left", __iconNode$25);
-const __iconNode$24 = [
+const ArrowLeft = createLucideIcon("arrow-left", __iconNode$26);
+const __iconNode$25 = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
 ];
-const ArrowRight = createLucideIcon("arrow-right", __iconNode$24);
-const __iconNode$23 = [
+const ArrowRight = createLucideIcon("arrow-right", __iconNode$25);
+const __iconNode$24 = [
   ["path", { d: "M7 7h10v10", key: "1tivn9" }],
   ["path", { d: "M7 17 17 7", key: "1vkiza" }]
 ];
-const ArrowUpRight = createLucideIcon("arrow-up-right", __iconNode$23);
-const __iconNode$22 = [
+const ArrowUpRight = createLucideIcon("arrow-up-right", __iconNode$24);
+const __iconNode$23 = [
   ["path", { d: "m5 12 7-7 7 7", key: "hav0vg" }],
   ["path", { d: "M12 19V5", key: "x0mq9r" }]
 ];
-const ArrowUp = createLucideIcon("arrow-up", __iconNode$22);
-const __iconNode$21 = [
+const ArrowUp = createLucideIcon("arrow-up", __iconNode$23);
+const __iconNode$22 = [
   [
     "path",
     {
@@ -19088,8 +19088,8 @@ const __iconNode$21 = [
   ],
   ["circle", { cx: "12", cy: "8", r: "6", key: "1vp47v" }]
 ];
-const Award = createLucideIcon("award", __iconNode$21);
-const __iconNode$20 = [
+const Award = createLucideIcon("award", __iconNode$22);
+const __iconNode$21 = [
   [
     "path",
     {
@@ -19099,8 +19099,8 @@ const __iconNode$20 = [
   ],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const BadgeCheck = createLucideIcon("badge-check", __iconNode$20);
-const __iconNode$1$ = [
+const BadgeCheck = createLucideIcon("badge-check", __iconNode$21);
+const __iconNode$20 = [
   ["path", { d: "M10.268 21a2 2 0 0 0 3.464 0", key: "vwvbt9" }],
   ["path", { d: "M22 8c0-2.3-.8-4.3-2-6", key: "5bb3ad" }],
   [
@@ -19112,8 +19112,8 @@ const __iconNode$1$ = [
   ],
   ["path", { d: "M4 2C2.8 3.7 2 5.7 2 8", key: "tap9e0" }]
 ];
-const BellRing = createLucideIcon("bell-ring", __iconNode$1$);
-const __iconNode$1_ = [
+const BellRing = createLucideIcon("bell-ring", __iconNode$20);
+const __iconNode$1$ = [
   ["path", { d: "M10.268 21a2 2 0 0 0 3.464 0", key: "vwvbt9" }],
   [
     "path",
@@ -19123,8 +19123,8 @@ const __iconNode$1_ = [
     }
   ]
 ];
-const Bell = createLucideIcon("bell", __iconNode$1_);
-const __iconNode$1Z = [
+const Bell = createLucideIcon("bell", __iconNode$1$);
+const __iconNode$1_ = [
   ["path", { d: "M12 21V7", key: "gj6g52" }],
   ["path", { d: "m16 12 2 2 4-4", key: "mdajum" }],
   [
@@ -19135,8 +19135,8 @@ const __iconNode$1Z = [
     }
   ]
 ];
-const BookOpenCheck = createLucideIcon("book-open-check", __iconNode$1Z);
-const __iconNode$1Y = [
+const BookOpenCheck = createLucideIcon("book-open-check", __iconNode$1_);
+const __iconNode$1Z = [
   ["path", { d: "M12 7v14", key: "1akyts" }],
   [
     "path",
@@ -19146,8 +19146,8 @@ const __iconNode$1Y = [
     }
   ]
 ];
-const BookOpen = createLucideIcon("book-open", __iconNode$1Y);
-const __iconNode$1X = [
+const BookOpen = createLucideIcon("book-open", __iconNode$1Z);
+const __iconNode$1Y = [
   ["path", { d: "M12 8V4H8", key: "hb8ula" }],
   ["rect", { width: "16", height: "12", x: "4", y: "8", rx: "2", key: "enze0r" }],
   ["path", { d: "M2 14h2", key: "vft8re" }],
@@ -19155,8 +19155,8 @@ const __iconNode$1X = [
   ["path", { d: "M15 13v2", key: "1xurst" }],
   ["path", { d: "M9 13v2", key: "rq6x2g" }]
 ];
-const Bot = createLucideIcon("bot", __iconNode$1X);
-const __iconNode$1W = [
+const Bot = createLucideIcon("bot", __iconNode$1Y);
+const __iconNode$1X = [
   ["path", { d: "M10 12h4", key: "a56b0p" }],
   ["path", { d: "M10 8h4", key: "1sr2af" }],
   ["path", { d: "M14 21v-3a2 2 0 0 0-4 0v3", key: "1rgiei" }],
@@ -19169,8 +19169,8 @@ const __iconNode$1W = [
   ],
   ["path", { d: "M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16", key: "16ra0t" }]
 ];
-const Building2 = createLucideIcon("building-2", __iconNode$1W);
-const __iconNode$1V = [
+const Building2 = createLucideIcon("building-2", __iconNode$1X);
+const __iconNode$1W = [
   ["path", { d: "M16 14v2.2l1.6 1", key: "fo4ql5" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5", key: "1osxxc" }],
@@ -19178,15 +19178,15 @@ const __iconNode$1V = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["circle", { cx: "16", cy: "16", r: "6", key: "qoo3c4" }]
 ];
-const CalendarClock = createLucideIcon("calendar-clock", __iconNode$1V);
-const __iconNode$1U = [
+const CalendarClock = createLucideIcon("calendar-clock", __iconNode$1W);
+const __iconNode$1V = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M3 10h18", key: "8toen8" }]
 ];
-const Calendar = createLucideIcon("calendar", __iconNode$1U);
-const __iconNode$1T = [
+const Calendar = createLucideIcon("calendar", __iconNode$1V);
+const __iconNode$1U = [
   [
     "path",
     {
@@ -19196,44 +19196,44 @@ const __iconNode$1T = [
   ],
   ["circle", { cx: "12", cy: "13", r: "3", key: "1vg3eu" }]
 ];
-const Camera = createLucideIcon("camera", __iconNode$1T);
-const __iconNode$1S = [
+const Camera = createLucideIcon("camera", __iconNode$1U);
+const __iconNode$1T = [
   ["rect", { width: "18", height: "14", x: "3", y: "5", rx: "2", ry: "2", key: "12ruh7" }],
   ["path", { d: "M7 15h4M15 15h2M7 11h2M13 11h4", key: "1ueiar" }]
 ];
-const Captions = createLucideIcon("captions", __iconNode$1S);
-const __iconNode$1R = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check = createLucideIcon("check", __iconNode$1R);
-const __iconNode$1Q = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown = createLucideIcon("chevron-down", __iconNode$1Q);
-const __iconNode$1P = [["path", { d: "m15 18-6-6 6-6", key: "1wnfg3" }]];
-const ChevronLeft = createLucideIcon("chevron-left", __iconNode$1P);
-const __iconNode$1O = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
-const ChevronRight = createLucideIcon("chevron-right", __iconNode$1O);
-const __iconNode$1N = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp = createLucideIcon("chevron-up", __iconNode$1N);
-const __iconNode$1M = [
+const Captions = createLucideIcon("captions", __iconNode$1T);
+const __iconNode$1S = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check = createLucideIcon("check", __iconNode$1S);
+const __iconNode$1R = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown = createLucideIcon("chevron-down", __iconNode$1R);
+const __iconNode$1Q = [["path", { d: "m15 18-6-6 6-6", key: "1wnfg3" }]];
+const ChevronLeft = createLucideIcon("chevron-left", __iconNode$1Q);
+const __iconNode$1P = [["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]];
+const ChevronRight = createLucideIcon("chevron-right", __iconNode$1P);
+const __iconNode$1O = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp = createLucideIcon("chevron-up", __iconNode$1O);
+const __iconNode$1N = [
   ["path", { d: "m6 17 5-5-5-5", key: "xnjwq" }],
   ["path", { d: "m13 17 5-5-5-5", key: "17xmmf" }]
 ];
-const ChevronsRight = createLucideIcon("chevrons-right", __iconNode$1M);
-const __iconNode$1L = [
+const ChevronsRight = createLucideIcon("chevrons-right", __iconNode$1N);
+const __iconNode$1M = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert = createLucideIcon("circle-alert", __iconNode$1L);
-const __iconNode$1K = [
+const CircleAlert = createLucideIcon("circle-alert", __iconNode$1M);
+const __iconNode$1L = [
   ["path", { d: "M21.801 10A10 10 0 1 1 17 3.335", key: "yps3ct" }],
   ["path", { d: "m9 11 3 3L22 4", key: "1pflzl" }]
 ];
-const CircleCheckBig = createLucideIcon("circle-check-big", __iconNode$1K);
-const __iconNode$1J = [
+const CircleCheckBig = createLucideIcon("circle-check-big", __iconNode$1L);
+const __iconNode$1K = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$1J);
-const __iconNode$1I = [
+const CircleCheck = createLucideIcon("circle-check", __iconNode$1K);
+const __iconNode$1J = [
   ["path", { d: "M10.1 2.182a10 10 0 0 1 3.8 0", key: "5ilxe3" }],
   ["path", { d: "M13.9 21.818a10 10 0 0 1-3.8 0", key: "11zvb9" }],
   ["path", { d: "M17.609 3.721a10 10 0 0 1 2.69 2.7", key: "1iw5b2" }],
@@ -19243,26 +19243,26 @@ const __iconNode$1I = [
   ["path", { d: "M3.721 6.391a10 10 0 0 1 2.7-2.69", key: "1mcia2" }],
   ["path", { d: "M6.391 20.279a10 10 0 0 1-2.69-2.7", key: "1fvljs" }]
 ];
-const CircleDashed = createLucideIcon("circle-dashed", __iconNode$1I);
-const __iconNode$1H = [
+const CircleDashed = createLucideIcon("circle-dashed", __iconNode$1J);
+const __iconNode$1I = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3", key: "1u773s" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$1H);
-const __iconNode$1G = [
+const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$1I);
+const __iconNode$1H = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["circle", { cx: "12", cy: "10", r: "3", key: "ilqhr7" }],
   ["path", { d: "M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662", key: "154egf" }]
 ];
-const CircleUser = createLucideIcon("circle-user", __iconNode$1G);
-const __iconNode$1F = [
+const CircleUser = createLucideIcon("circle-user", __iconNode$1H);
+const __iconNode$1G = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m15 9-6 6", key: "1uzhvr" }],
   ["path", { d: "m9 9 6 6", key: "z0biqf" }]
 ];
-const CircleX = createLucideIcon("circle-x", __iconNode$1F);
-const __iconNode$1E = [
+const CircleX = createLucideIcon("circle-x", __iconNode$1G);
+const __iconNode$1F = [
   ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
   [
     "path",
@@ -19276,13 +19276,13 @@ const __iconNode$1E = [
   ["path", { d: "M8 11h.01", key: "1dfujw" }],
   ["path", { d: "M8 16h.01", key: "18s6g9" }]
 ];
-const ClipboardList = createLucideIcon("clipboard-list", __iconNode$1E);
-const __iconNode$1D = [
+const ClipboardList = createLucideIcon("clipboard-list", __iconNode$1F);
+const __iconNode$1E = [
   ["path", { d: "M12 6v6l4 2", key: "mmk7yg" }],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Clock = createLucideIcon("clock", __iconNode$1D);
-const __iconNode$1C = [
+const Clock = createLucideIcon("clock", __iconNode$1E);
+const __iconNode$1D = [
   ["path", { d: "m2 2 20 20", key: "1ooewy" }],
   ["path", { d: "M5.782 5.782A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.307-.193", key: "yfwify" }],
   [
@@ -19290,8 +19290,8 @@ const __iconNode$1C = [
     { d: "M21.532 16.5A4.5 4.5 0 0 0 17.5 10h-1.79A7.008 7.008 0 0 0 10 5.07", key: "jlfiyv" }
   ]
 ];
-const CloudOff = createLucideIcon("cloud-off", __iconNode$1C);
-const __iconNode$1B = [
+const CloudOff = createLucideIcon("cloud-off", __iconNode$1D);
+const __iconNode$1C = [
   [
     "path",
     {
@@ -19301,13 +19301,13 @@ const __iconNode$1B = [
   ],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Compass = createLucideIcon("compass", __iconNode$1B);
-const __iconNode$1A = [
+const Compass = createLucideIcon("compass", __iconNode$1C);
+const __iconNode$1B = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy = createLucideIcon("copy", __iconNode$1A);
-const __iconNode$1z = [
+const Copy = createLucideIcon("copy", __iconNode$1B);
+const __iconNode$1A = [
   ["path", { d: "M12 20v2", key: "1lh1kg" }],
   ["path", { d: "M12 2v2", key: "tus03m" }],
   ["path", { d: "M17 20v2", key: "1rnc9c" }],
@@ -19323,13 +19323,13 @@ const __iconNode$1z = [
   ["rect", { x: "4", y: "4", width: "16", height: "16", rx: "2", key: "1vbyd7" }],
   ["rect", { x: "8", y: "8", width: "8", height: "8", rx: "1", key: "z9xiuo" }]
 ];
-const Cpu = createLucideIcon("cpu", __iconNode$1z);
-const __iconNode$1y = [
+const Cpu = createLucideIcon("cpu", __iconNode$1A);
+const __iconNode$1z = [
   ["rect", { width: "20", height: "14", x: "2", y: "5", rx: "2", key: "ynyp8z" }],
   ["line", { x1: "2", x2: "22", y1: "10", y2: "10", key: "1b3vmo" }]
 ];
-const CreditCard = createLucideIcon("credit-card", __iconNode$1y);
-const __iconNode$1x = [
+const CreditCard = createLucideIcon("credit-card", __iconNode$1z);
+const __iconNode$1y = [
   [
     "path",
     {
@@ -19339,14 +19339,14 @@ const __iconNode$1x = [
   ],
   ["path", { d: "M5 21h14", key: "11awu3" }]
 ];
-const Crown = createLucideIcon("crown", __iconNode$1x);
-const __iconNode$1w = [
+const Crown = createLucideIcon("crown", __iconNode$1y);
+const __iconNode$1x = [
   ["path", { d: "M12 15V3", key: "m9g1x1" }],
   ["path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4", key: "ih7n3h" }],
   ["path", { d: "m7 10 5 5 5-5", key: "brsn70" }]
 ];
-const Download = createLucideIcon("download", __iconNode$1w);
-const __iconNode$1v = [
+const Download = createLucideIcon("download", __iconNode$1x);
+const __iconNode$1w = [
   ["path", { d: "M21.54 15H17a2 2 0 0 0-2 2v4.54", key: "1djwo0" }],
   [
     "path",
@@ -19358,14 +19358,14 @@ const __iconNode$1v = [
   ["path", { d: "M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05", key: "14pb5j" }],
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]
 ];
-const Earth = createLucideIcon("earth", __iconNode$1v);
-const __iconNode$1u = [
+const Earth = createLucideIcon("earth", __iconNode$1w);
+const __iconNode$1v = [
   ["path", { d: "M15 3h6v6", key: "1q9fwt" }],
   ["path", { d: "M10 14 21 3", key: "gplh6r" }],
   ["path", { d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6", key: "a6xqqp" }]
 ];
-const ExternalLink = createLucideIcon("external-link", __iconNode$1u);
-const __iconNode$1t = [
+const ExternalLink = createLucideIcon("external-link", __iconNode$1v);
+const __iconNode$1u = [
   [
     "path",
     {
@@ -19383,8 +19383,8 @@ const __iconNode$1t = [
   ],
   ["path", { d: "m2 2 20 20", key: "1ooewy" }]
 ];
-const EyeOff = createLucideIcon("eye-off", __iconNode$1t);
-const __iconNode$1s = [
+const EyeOff = createLucideIcon("eye-off", __iconNode$1u);
+const __iconNode$1t = [
   [
     "path",
     {
@@ -19394,8 +19394,8 @@ const __iconNode$1s = [
   ],
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
 ];
-const Eye = createLucideIcon("eye", __iconNode$1s);
-const __iconNode$1r = [
+const Eye = createLucideIcon("eye", __iconNode$1t);
+const __iconNode$1s = [
   [
     "path",
     {
@@ -19412,8 +19412,8 @@ const __iconNode$1r = [
   ],
   ["path", { d: "M8 18h1", key: "13wk12" }]
 ];
-const FilePenLine = createLucideIcon("file-pen-line", __iconNode$1r);
-const __iconNode$1q = [
+const FilePenLine = createLucideIcon("file-pen-line", __iconNode$1s);
+const __iconNode$1r = [
   [
     "path",
     {
@@ -19430,8 +19430,8 @@ const __iconNode$1q = [
     }
   ]
 ];
-const FilePen = createLucideIcon("file-pen", __iconNode$1q);
-const __iconNode$1p = [
+const FilePen = createLucideIcon("file-pen", __iconNode$1r);
+const __iconNode$1q = [
   ["path", { d: "M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1", key: "likhh7" }],
   ["path", { d: "M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1", key: "17ky3x" }],
   [
@@ -19442,8 +19442,8 @@ const __iconNode$1p = [
     }
   ]
 ];
-const FileStack = createLucideIcon("file-stack", __iconNode$1p);
-const __iconNode$1o = [
+const FileStack = createLucideIcon("file-stack", __iconNode$1q);
+const __iconNode$1p = [
   [
     "path",
     {
@@ -19456,8 +19456,8 @@ const __iconNode$1o = [
   ["path", { d: "M16 13H8", key: "t4e002" }],
   ["path", { d: "M16 17H8", key: "z1uh3a" }]
 ];
-const FileText = createLucideIcon("file-text", __iconNode$1o);
-const __iconNode$1n = [
+const FileText = createLucideIcon("file-text", __iconNode$1p);
+const __iconNode$1o = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
   ["path", { d: "M7 3v18", key: "bbkbws" }],
   ["path", { d: "M3 7.5h4", key: "zfgn84" }],
@@ -19467,8 +19467,8 @@ const __iconNode$1n = [
   ["path", { d: "M17 7.5h4", key: "myr1c1" }],
   ["path", { d: "M17 16.5h4", key: "go4c1d" }]
 ];
-const Film = createLucideIcon("film", __iconNode$1n);
-const __iconNode$1m = [
+const Film = createLucideIcon("film", __iconNode$1o);
+const __iconNode$1n = [
   [
     "path",
     {
@@ -19477,19 +19477,19 @@ const __iconNode$1m = [
     }
   ]
 ];
-const FolderOpen = createLucideIcon("folder-open", __iconNode$1m);
-const __iconNode$1l = [
+const FolderOpen = createLucideIcon("folder-open", __iconNode$1n);
+const __iconNode$1m = [
   ["path", { d: "m12 14 4-4", key: "9kzdfg" }],
   ["path", { d: "M3.34 19a10 10 0 1 1 17.32 0", key: "19p75a" }]
 ];
-const Gauge = createLucideIcon("gauge", __iconNode$1l);
-const __iconNode$1k = [
+const Gauge = createLucideIcon("gauge", __iconNode$1m);
+const __iconNode$1l = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", key: "13o1zl" }],
   ["path", { d: "M2 12h20", key: "9i4pu4" }]
 ];
-const Globe = createLucideIcon("globe", __iconNode$1k);
-const __iconNode$1j = [
+const Globe = createLucideIcon("globe", __iconNode$1l);
+const __iconNode$1k = [
   [
     "path",
     {
@@ -19500,14 +19500,14 @@ const __iconNode$1j = [
   ["path", { d: "M22 10v6", key: "1lu8f3" }],
   ["path", { d: "M6 12.5V16a6 3 0 0 0 12 0v-3.5", key: "1r8lef" }]
 ];
-const GraduationCap = createLucideIcon("graduation-cap", __iconNode$1j);
-const __iconNode$1i = [
+const GraduationCap = createLucideIcon("graduation-cap", __iconNode$1k);
+const __iconNode$1j = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }],
   ["path", { d: "M12 7v5l4 2", key: "1fdv2h" }]
 ];
-const History = createLucideIcon("history", __iconNode$1i);
-const __iconNode$1h = [
+const History = createLucideIcon("history", __iconNode$1j);
+const __iconNode$1i = [
   ["path", { d: "M5 22h14", key: "ehvnwv" }],
   ["path", { d: "M5 2h14", key: "pdyrp9" }],
   [
@@ -19522,21 +19522,28 @@ const __iconNode$1h = [
     { d: "M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2", key: "1vvvr6" }
   ]
 ];
-const Hourglass = createLucideIcon("hourglass", __iconNode$1h);
-const __iconNode$1g = [
+const Hourglass = createLucideIcon("hourglass", __iconNode$1i);
+const __iconNode$1h = [
   ["path", { d: "M16 5h6", key: "1vod17" }],
   ["path", { d: "M19 2v6", key: "4bpg5p" }],
   ["path", { d: "M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5", key: "1ue2ih" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }]
 ];
-const ImagePlus = createLucideIcon("image-plus", __iconNode$1g);
-const __iconNode$1f = [
+const ImagePlus = createLucideIcon("image-plus", __iconNode$1h);
+const __iconNode$1g = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", ry: "2", key: "1m3agn" }],
   ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }],
   ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }]
 ];
-const Image = createLucideIcon("image", __iconNode$1f);
+const Image = createLucideIcon("image", __iconNode$1g);
+const __iconNode$1f = [
+  ["path", { d: "m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16", key: "9kzy35" }],
+  ["path", { d: "M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2", key: "1t0f0t" }],
+  ["circle", { cx: "13", cy: "7", r: "1", fill: "currentColor", key: "1obus6" }],
+  ["rect", { x: "8", y: "2", width: "14", height: "14", rx: "2", key: "1gvhby" }]
+];
+const Images = createLucideIcon("images", __iconNode$1f);
 const __iconNode$1e = [
   ["polyline", { points: "22 12 16 12 14 15 10 15 8 12 2 12", key: "o97t9d" }],
   [
@@ -25687,6 +25694,16 @@ function usePreviewVisualSignatureMutation() {
     meta: { silentError: true }
   });
 }
+function useDraftSignatureFromImagesMutation() {
+  return useMutation({
+    mutationFn: (input) => window.wp.apiFetch({
+      path: "/structura/v1/visual-signature/draft-from-images",
+      method: "POST",
+      data: input
+    }),
+    meta: { silentError: true }
+  });
+}
 function selectOwnActivationUsage(cycle, activationId) {
   if (!activationId) return null;
   return cycle.activations.find((a3) => a3.activationId === activationId) ?? null;
@@ -26372,172 +26389,300 @@ function SignaturePicker({
     )
   );
 }
-const MEDIA = ["photography", "illustration", "3d_render"];
-function chipKeepsCase() {
-  return typeof document !== "undefined" && document.documentElement.lang.toLowerCase().startsWith("de");
+const CHARACTER_MAX_IMAGES = 3;
+const CHARACTER_MAX_FILE_BYTES = 10 * 1024 * 1024;
+const CHARACTER_LONG_SIDE = 1536;
+const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp"];
+const CHARACTER_ACCEPT = ACCEPTED_TYPES.join(",");
+const SIGNATURE_FIELD_MAX = 1e3;
+function characterSignatures() {
+  return VISUAL_SIGNATURES.filter((meta) => meta.character);
 }
-function SignatureBuilder({
-  headingId,
-  headingRef,
-  nameRef,
-  fieldRefs,
-  draft,
-  onUpdate,
-  errors,
-  onFieldEdited,
-  onBack,
-  draftProvider,
-  draftSources,
-  media = MEDIA
+async function sha256Hex(text) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(digest)].map((b2) => b2.toString(16).padStart(2, "0")).join("");
+}
+async function signatureRefOf(signature) {
+  if (!signature) return null;
+  if (signature.kind === "curated")
+    return { kind: "curated", id: signature.id, version: signature.version };
+  const field = (value) => value.trim().slice(0, SIGNATURE_FIELD_MAX);
+  const { medium, technique, motifs, composition, avoid } = signature;
+  const hash = await sha256Hex(
+    JSON.stringify([medium, field(technique), field(motifs), field(composition), field(avoid)])
+  );
+  return { kind: "custom", hash };
+}
+function sameSignatureRef(a3, b2) {
+  if (!a3 || !b2 || a3.kind !== b2.kind) return false;
+  if (a3.kind === "curated") return b2.kind === "curated" && a3.id === b2.id && a3.version === b2.version;
+  return b2.kind === "custom" && a3.hash === b2.hash;
+}
+function checkCharacterFile(file) {
+  const type = file.type.toLowerCase();
+  if (/^image\/hei[cf]/.test(type) || /\.hei[cf]$/i.test(file.name)) return "heic";
+  if (!ACCEPTED_TYPES.includes(type)) return "wrongType";
+  if (file.size > CHARACTER_MAX_FILE_BYTES) return "tooLarge";
+  return null;
+}
+function scaledSize(width, height, max2 = CHARACTER_LONG_SIDE) {
+  const long = Math.max(width, height);
+  if (long <= max2) return { width, height };
+  const scale = max2 / long;
+  return {
+    width: Math.max(1, Math.round(width * scale)),
+    height: Math.max(1, Math.round(height * scale))
+  };
+}
+function hasTransparency(rgba) {
+  for (let i2 = 3; i2 < rgba.length; i2 += 4) {
+    if (rgba[i2] !== 255) return true;
+  }
+  return false;
+}
+function shrinkOutputType(inputType, transparent) {
+  if (transparent && (inputType === "image/png" || inputType === "image/webp")) return inputType;
+  return "image/jpeg";
+}
+async function shrinkCharacterImage(file) {
+  let bitmap;
+  try {
+    bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
+  } catch {
+    return null;
+  }
+  try {
+    const { width, height } = scaledSize(bitmap.width, bitmap.height);
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const context = canvas.getContext("2d");
+    if (!context) return null;
+    context.drawImage(bitmap, 0, 0, width, height);
+    const transparent = file.type !== "image/jpeg" && hasTransparency(context.getImageData(0, 0, width, height).data);
+    const type = shrinkOutputType(file.type, transparent);
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, type, 0.9));
+    if (!blob) return null;
+    return await new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(typeof reader.result === "string" ? reader.result : null);
+      reader.onerror = () => resolve(null);
+      reader.readAsDataURL(blob);
+    });
+  } finally {
+    bitmap.close();
+  }
+}
+function pageLocale() {
+  const lang = typeof document === "undefined" ? "" : document.documentElement.lang;
+  return lang || void 0;
+}
+function formatMegabytes(bytes, locale = pageLocale()) {
+  return new Intl.NumberFormat(locale, {
+    maximumFractionDigits: 1,
+    minimumFractionDigits: 1
+  }).format(bytes / (1024 * 1024));
+}
+function formatCharacterDate(iso, locale = pageLocale()) {
+  if (!iso) return "";
+  return new Intl.DateTimeFormat(locale, { dateStyle: "medium" }).format(new Date(iso));
+}
+function sheetAlt(name, signatureName2) {
+  return window.wp.i18n.sprintf(
+    /* translators: 1: the character's name, e.g. "Lena", 2: a style name, e.g. "Ink and fill" */
+    window.wp.i18n.__(
+      "Character sheet of %1$s in %2$s: front, three-quarter and back views, and two close-ups of the face, neutral and smiling.",
+      "structura"
+    ),
+    name,
+    signatureName2
+  );
+}
+function viewImageLabel(n2) {
+  return window.wp.i18n.sprintf(
+    /* translators: %d: the image's position, 1 to 3 */
+    window.wp.i18n.__("View your image %d larger", "structura"),
+    n2
+  );
+}
+function refusalCopy(refusal, size2) {
+  if (refusal === "tooLarge") {
+    return {
+      lead: window.wp.i18n.sprintf(
+        /* translators: %s: the file size in megabytes, e.g. "14.2" */
+        window.wp.i18n.__("This image is %s MB.", "structura"),
+        formatMegabytes(size2)
+      ),
+      body: window.wp.i18n.__("Use one under 10 MB.", "structura")
+    };
+  }
+  if (refusal === "heic") {
+    return {
+      lead: window.wp.i18n.__("HEIC is an iPhone photo format we can’t use.", "structura"),
+      body: window.wp.i18n.__("Export it as JPG first, then add it here.", "structura")
+    };
+  }
+  return {
+    lead: window.wp.i18n.__("This file type can’t be used.", "structura"),
+    body: window.wp.i18n.__("Use a JPG, PNG or WebP image.", "structura")
+  };
+}
+function UploadSlot({
+  index: index2,
+  view,
+  onPick,
+  onRemove,
+  onZoom,
+  disabled = false,
+  invalid = false,
+  describedBy,
+  slotRef
 }) {
-  const { suggest, isSuggesting: drafting } = useMagicSuggest();
-  const { errorToast } = ws();
-  const [hasDrafted, setHasDrafted] = window.wp.element.useState(() => Object.keys(draft.drafted).length > 0);
-  const [draftStatus, setDraftStatus] = window.wp.element.useState("");
-  const editField = (field, value) => {
-    onFieldEdited(field);
-    onUpdate((current) => {
-      const drafted = { ...current.drafted };
-      delete drafted[field];
-      return { ...current, fields: { ...current.fields, [field]: value }, drafted };
-    });
+  const inputRef = window.wp.element.useRef(null);
+  const [dragging, setDragging] = window.wp.element.useState(false);
+  const n2 = index2 + 1;
+  const openPicker = () => {
+    if (!disabled) inputRef.current?.click();
   };
-  const toggleChip = (field, phrase, on) => {
-    onFieldEdited(field);
-    onUpdate((current) => {
-      const value = current.fields[field];
-      const next = on ? addPhrase(value, phrase, chipKeepsCase()) : removePhrase(value, phrase);
-      const drafted = { ...current.drafted };
-      delete drafted[field];
-      return { ...current, fields: { ...current.fields, [field]: next }, drafted };
-    });
+  const onFiles = (event) => {
+    const file = event.target.files?.[0];
+    event.target.value = "";
+    if (file) onPick(file);
   };
-  const handleDraft = async () => {
-    setDraftStatus(window.wp.i18n.__("Drafting from your site.", "structura"));
-    const data = await suggest("visual", {
-      provider: draftProvider,
-      context: draftSources,
-      medium: draft.medium
-    });
-    if (data === null) {
-      setDraftStatus("");
-      return;
+  const dropProps = {
+    onDragOver: (event) => {
+      event.preventDefault();
+      if (!disabled) setDragging(true);
+    },
+    onDragLeave: () => setDragging(false),
+    onDrop: (event) => {
+      event.preventDefault();
+      setDragging(false);
+      const file = event.dataTransfer.files?.[0];
+      if (file && !disabled) onPick(file);
     }
-    const { technique, avoid } = parseDraftedStyle(
-      typeof data.prompt === "string" ? data.prompt : ""
-    );
-    if (!technique && !avoid) {
-      setDraftStatus("");
-      errorToast(
-        window.wp.i18n.__(
-          "Couldn’t draft from your site right now. Try again, or fill the fields yourself.",
-          "structura"
-        )
-      );
-      return;
-    }
-    onUpdate((current) => ({
-      ...current,
-      fields: {
-        ...current.fields,
-        ...technique ? { technique } : {},
-        ...avoid ? { avoid } : {}
-      },
-      drafted: {
-        ...current.drafted,
-        ...technique ? { technique: true } : {},
-        ...avoid ? { avoid: true } : {}
-      }
-    }));
-    if (technique) onFieldEdited("technique");
-    if (avoid) onFieldEdited("avoid");
-    setHasDrafted(true);
-    setDraftStatus(window.wp.i18n.__("Drafted the technique and what to avoid from your site.", "structura"));
   };
-  const fieldError = window.wp.i18n.__("Fill this in to save the signature.", "structura");
-  return /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": headingId, className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "link", size: "sm", onClick: onBack }, /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { "aria-hidden": "true" }), window.wp.i18n.__("All signatures", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-start justify-between gap-x-4 gap-y-2.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex max-w-[62ch] min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
-    "h3",
+  const input = /* @__PURE__ */ window.wp.element.createElement(
+    "input",
     {
-      id: headingId,
-      ref: headingRef,
+      ref: inputRef,
+      type: "file",
+      accept: CHARACTER_ACCEPT,
+      className: "s-hidden",
       tabIndex: -1,
-      className: "m-0! text-base font-bold tracking-tight text-neutral-900! focus:outline-none dark:text-white!"
-    },
-    window.wp.i18n.__("Your own signature", "structura")
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
-    "Five fields fix the look of every image. Draft them from your site, then change anything.",
-    "structura"
-  ))), /* @__PURE__ */ window.wp.element.createElement(
-    Rr,
-    {
-      variant: hasDrafted ? "transparent" : "secondary",
-      size: "sm",
-      loading: drafting,
-      onClick: handleDraft
-    },
-    /* @__PURE__ */ window.wp.element.createElement(Sparkles, { "aria-hidden": "true" }),
-    drafting ? window.wp.i18n.__("Drafting from your site", "structura") : hasDrafted ? window.wp.i18n.__("Draft again", "structura") : window.wp.i18n.__("Draft from my site", "structura")
-  )), /* @__PURE__ */ window.wp.element.createElement("span", { role: "status", className: "sr-only" }, draftStatus), /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[420px]" }, /* @__PURE__ */ window.wp.element.createElement(
-    Ne,
-    {
-      ref: nameRef,
-      labelStyle: "prominent",
-      label: window.wp.i18n.__("Name", "structura"),
-      placeholder: window.wp.i18n.__("For example: Northfield sketchbook", "structura"),
-      description: window.wp.i18n.__("Shown on its card in your library.", "structura"),
-      value: draft.name,
-      error: errors.has("name") ? window.wp.i18n.__("Name this signature to save it.", "structura") : void 0,
-      onChange: (event) => {
-        const name = event.target.value;
-        onFieldEdited("name");
-        onUpdate((current) => ({ ...current, name }));
-      }
+      "aria-hidden": "true",
+      onChange: onFiles
     }
-  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Medium", "structura")), /* @__PURE__ */ window.wp.element.createElement(
-    Yr,
-    {
-      semantics: "radio",
-      "aria-label": window.wp.i18n.__("Medium", "structura"),
-      items: media.map((medium) => ({ id: medium, label: mediumLabel(medium) })),
-      value: draft.medium,
-      onChange: (medium) => onUpdate((current) => ({ ...current, medium })),
-      disabled: drafting
-    }
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, MEDIUM_HELP[draft.medium])), BUILDER_FIELDS.map((field) => {
-    const copy = FIELD_COPY[field];
-    const value = draft.fields[field];
-    return /* @__PURE__ */ window.wp.element.createElement("div", { key: field, className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
-      La,
+  );
+  if (view.kind === "uploaded") {
+    const image = view.url && /* @__PURE__ */ window.wp.element.createElement("img", { src: view.url, alt: "", className: "h-full w-full object-cover" });
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "relative aspect-square overflow-hidden rounded-xl bg-neutral-100 ring-1 ring-neutral-200 ring-inset dark:bg-neutral-800 dark:ring-neutral-700" }, onZoom ? /* @__PURE__ */ window.wp.element.createElement(
+      "button",
       {
-        ref: fieldRefs[field],
-        labelStyle: "prominent",
-        label: copy.label,
-        description: copy.help,
-        placeholder: copy.placeholder,
-        rows: 3,
-        value,
-        loading: drafting,
-        error: errors.has(field) ? fieldError : void 0,
-        labelAdornment: draft.drafted[field] ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Drafted", "structura")) : void 0,
-        onChange: (event) => editField(field, event.target.value)
-      }
-    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-0.5 flex flex-wrap items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Add", "structura")), BUILDER_CHIPS[draft.medium][field].map((phrase) => /* @__PURE__ */ window.wp.element.createElement(
-      Rl,
-      {
-        key: phrase,
-        pressed: hasPhrase(value, phrase),
-        onPressedChange: (on) => toggleChip(field, phrase, on),
-        disabled: drafting,
+        ref: slotRef,
+        type: "button",
+        onClick: onZoom,
         "aria-label": window.wp.i18n.sprintf(
-          /* translators: 1: a phrase such as "Soft window light", 2: a field name such as "Technique" */
-          window.wp.i18n.__("Add “%1$s” to %2$s", "structura"),
-          phrase,
-          copy.label
-        )
+          /* translators: %d: the image's position, 1 to 3 */
+          window.wp.i18n.__("View your image %d larger", "structura"),
+          n2
+        ),
+        className: "focus-visible:ring-brand-500/70 block h-full w-full cursor-zoom-in outline-none focus-visible:ring-2 focus-visible:ring-inset"
       },
-      phrase
-    ))));
-  }));
+      image
+    ) : image, onRemove && /* @__PURE__ */ window.wp.element.createElement(
+      "button",
+      {
+        ref: onZoom ? void 0 : slotRef,
+        type: "button",
+        onClick: onRemove,
+        disabled,
+        "aria-label": window.wp.i18n.sprintf(
+          /* translators: %d: the image's position, 1 to 3 */
+          window.wp.i18n.__("Remove image %d", "structura"),
+          n2
+        ),
+        className: "group absolute top-0 right-0 flex size-11 cursor-pointer items-center justify-center outline-none disabled:cursor-not-allowed"
+      },
+      /* @__PURE__ */ window.wp.element.createElement("span", { className: "group-focus-visible:ring-brand-500 flex size-[30px] items-center justify-center rounded-full bg-white/94 text-neutral-700 shadow-sm ring-1 ring-black/10 transition-colors group-hover:text-red-600 group-focus-visible:ring-2 group-disabled:opacity-60 dark:bg-neutral-900/94 dark:text-neutral-200 dark:ring-white/15 dark:group-hover:text-red-400" }, /* @__PURE__ */ window.wp.element.createElement(X, { size: 15, "aria-hidden": "true" }))
+    )), view.fileName && /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate font-mono text-[11px] text-neutral-500 dark:text-neutral-400" }, view.fileName));
+  }
+  if (view.kind === "uploading") {
+    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "relative aspect-square overflow-hidden rounded-xl bg-neutral-100 dark:bg-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("img", { src: view.previewUrl, alt: "", className: "h-full w-full object-cover opacity-45" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "absolute inset-x-0 bottom-0 flex flex-col gap-2 bg-white/72 px-3 py-2.5 dark:bg-neutral-900/72" }, /* @__PURE__ */ window.wp.element.createElement(
+      "span",
+      {
+        role: "status",
+        className: "text-xs font-semibold text-neutral-800 dark:text-neutral-100"
+      },
+      window.wp.i18n.__("Uploading…", "structura")
+    ), /* @__PURE__ */ window.wp.element.createElement(Nt, { "aria-label": window.wp.i18n.__("Uploading…", "structura") })));
+  }
+  if (view.kind === "error") {
+    const copy = refusalCopy(view.refusal, view.size);
+    return /* @__PURE__ */ window.wp.element.createElement(
+      "div",
+      {
+        role: "alert",
+        className: "flex aspect-square flex-col items-start justify-between gap-2 overflow-hidden rounded-xl border-[1.5px] border-red-300 bg-red-50 p-3 text-[12.5px] leading-snug text-red-800 dark:border-red-700 dark:bg-red-950/30 dark:text-red-200",
+        ...dropProps
+      },
+      /* @__PURE__ */ window.wp.element.createElement(
+        CircleAlert,
+        {
+          size: 20,
+          "aria-hidden": "true",
+          className: "shrink-0 text-red-600 dark:text-red-400"
+        }
+      ),
+      /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! min-h-0" }, /* @__PURE__ */ window.wp.element.createElement("b", { className: "font-bold" }, copy.lead), " ", copy.body),
+      /* @__PURE__ */ window.wp.element.createElement(
+        Rr,
+        {
+          ref: slotRef,
+          variant: "secondary",
+          size: "sm",
+          onClick: openPicker,
+          disabled,
+          className: "max-sm:min-h-11"
+        },
+        window.wp.i18n.__("Choose another", "structura")
+      ),
+      input
+    );
+  }
+  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "aspect-square" }, /* @__PURE__ */ window.wp.element.createElement(
+    "button",
+    {
+      ref: slotRef,
+      type: "button",
+      onClick: openPicker,
+      disabled,
+      "aria-label": window.wp.i18n.sprintf(
+        /* translators: %d: the slot's position, 1 to 3 */
+        window.wp.i18n.__("Add image (%d of 3)", "structura"),
+        n2
+      ),
+      "aria-invalid": invalid || void 0,
+      "aria-describedby": describedBy,
+      ...dropProps,
+      className: N(
+        "flex h-full w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-[1.5px] border-dashed px-3 text-center transition-colors outline-none",
+        "focus-visible:ring-brand-500/70 focus-visible:ring-2 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-neutral-900",
+        "disabled:cursor-not-allowed disabled:opacity-60",
+        dragging ? "border-brand-400 bg-brand-50 dark:border-brand-500 dark:bg-brand-500/10" : invalid ? "border-red-300 bg-red-50 dark:border-red-700 dark:bg-red-950/30" : "hover:border-brand-300 hover:bg-brand-50/40 dark:hover:border-brand-600 border-neutral-400 bg-neutral-50 dark:border-neutral-500 dark:bg-neutral-800/60"
+      )
+    },
+    /* @__PURE__ */ window.wp.element.createElement(
+      "span",
+      {
+        "aria-hidden": "true",
+        className: "bg-brand-50 text-brand-600 dark:bg-brand-500/10 dark:text-brand-300 flex size-10 items-center justify-center rounded-xl"
+      },
+      /* @__PURE__ */ window.wp.element.createElement(ImagePlus, { size: 20 })
+    ),
+    /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, view.optional ? window.wp.i18n.__("Add another", "structura") : window.wp.i18n.__("Add image", "structura")),
+    /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-xs text-neutral-500 dark:text-neutral-400" }, view.optional ? window.wp.i18n.__("Optional. Drop it here or browse.", "structura") : window.wp.i18n.__("Drop it here or browse.", "structura"))
+  ), input);
 }
 const NEW_SWATCH = NEUTRAL_PALETTE.accent;
 const SWATCH_RING = "ring-1 ring-inset ring-black/12 dark:ring-white/22";
@@ -26713,6 +26858,16 @@ function BrandPaletteField({
     ))
   ), full && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Up to six colors. Remove one to add another.", "structura"))));
 }
+function PaletteSwatchList({ palette, labelledBy }) {
+  return /* @__PURE__ */ window.wp.element.createElement("ul", { "aria-labelledby": labelledBy, className: "m-0! flex list-none flex-wrap gap-3 p-0!" }, palette.map((hex, index2) => /* @__PURE__ */ window.wp.element.createElement("li", { key: `${hex}-${index2}`, className: "m-0! flex w-16 flex-col items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
+    "span",
+    {
+      "aria-hidden": "true",
+      className: `size-14 rounded-xl ${SWATCH_RING}`,
+      style: { backgroundColor: hex }
+    }
+  ), /* @__PURE__ */ window.wp.element.createElement("span", { className: "font-mono text-[11px] text-neutral-700 dark:text-neutral-300" }, hex), index2 === 0 && /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[11px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Accent", "structura")))));
+}
 function BrandPaletteSummary({ palette, scanning, onScan }) {
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Your colors", "structura")), scanning ? /* @__PURE__ */ window.wp.element.createElement(
     "span",
@@ -26748,6 +26903,375 @@ function BrandPaletteSummary({ palette, scanning, onScan }) {
     "Your colors are applied to the style you pick, in images and videos. Edit them later on the Visuals page.",
     "structura"
   )));
+}
+function ImageDraftPanel({
+  id,
+  samples,
+  drafting,
+  blocked,
+  onDraft,
+  colors,
+  onUseColors
+}) {
+  const colorsLabelId = window.wp.element.useId();
+  const slots = window.wp.element.useRef([]);
+  const focusSlot = window.wp.element.useRef(null);
+  window.wp.element.useEffect(() => {
+    if (focusSlot.current === null) return;
+    slots.current[focusSlot.current]?.focus();
+    focusSlot.current = null;
+  });
+  return /* @__PURE__ */ window.wp.element.createElement(
+    "div",
+    {
+      id,
+      role: "group",
+      "aria-label": window.wp.i18n.__("Draft from images", "structura"),
+      className: "flex flex-col gap-3 rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3.5 dark:border-neutral-700 dark:bg-neutral-800/60"
+    },
+    /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[12.5px] leading-normal text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__(
+      "Upload up to three images in the style you want. We read the style from them and draft the medium, the technique and what to avoid. The images aren’t stored.",
+      "structura"
+    )),
+    /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid max-w-[480px] grid-cols-2 gap-3 sm:grid-cols-3" }, samples.views.map((view, i2) => /* @__PURE__ */ window.wp.element.createElement(
+      UploadSlot,
+      {
+        key: i2,
+        index: i2,
+        view,
+        disabled: samples.reading || drafting,
+        onPick: (file) => void samples.add(file),
+        onRemove: () => {
+          focusSlot.current = Math.min(i2, samples.count - 1);
+          samples.removeAt(i2);
+        },
+        slotRef: (element) => {
+          slots.current[i2] = element;
+        }
+      }
+    ))),
+    /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
+      Rr,
+      {
+        size: "sm",
+        loading: drafting,
+        disabled: samples.count === 0 || samples.reading || blocked,
+        onClick: onDraft
+      },
+      /* @__PURE__ */ window.wp.element.createElement(Sparkles, { "aria-hidden": "true" }),
+      drafting ? window.wp.i18n.__("Reading your images", "structura") : window.wp.i18n._x("Draft", "verb", "structura")
+    )),
+    colors.length > 0 && /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-2.5 border-t border-neutral-200 pt-3 dark:border-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement(
+      "span",
+      {
+        id: colorsLabelId,
+        className: "text-[13px] font-bold text-neutral-900 dark:text-white"
+      },
+      window.wp.i18n.__("Colors in your images", "structura")
+    ), /* @__PURE__ */ window.wp.element.createElement(PaletteSwatchList, { palette: colors, labelledBy: colorsLabelId }), /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "secondary", size: "sm", disabled: drafting, onClick: onUseColors }, window.wp.i18n.__("Use these colors", "structura"))))
+  );
+}
+function useSampleImages() {
+  const [images, setImages] = window.wp.element.useState([]);
+  const [reading, setReading] = window.wp.element.useState(null);
+  const [refused, setRefused] = window.wp.element.useState(null);
+  const previews = window.wp.element.useRef(/* @__PURE__ */ new Set());
+  const mounted = window.wp.element.useRef(false);
+  window.wp.element.useEffect(() => {
+    mounted.current = true;
+    const open = previews.current;
+    return () => {
+      mounted.current = false;
+      open.forEach((url) => URL.revokeObjectURL(url));
+      open.clear();
+    };
+  }, []);
+  const revoke = (url) => {
+    URL.revokeObjectURL(url);
+    previews.current.delete(url);
+  };
+  const add = async (file) => {
+    const refusal = checkCharacterFile(file);
+    if (refusal) {
+      setRefused({ refusal, size: file.size });
+      return;
+    }
+    const previewUrl = URL.createObjectURL(file);
+    previews.current.add(previewUrl);
+    setRefused(null);
+    setReading({ name: file.name, previewUrl });
+    const dataUri = await shrinkCharacterImage(file);
+    if (!mounted.current) return;
+    setReading(null);
+    if (!dataUri) {
+      revoke(previewUrl);
+      setRefused({ refusal: "wrongType", size: file.size });
+      return;
+    }
+    setImages((current) => [...current, { name: file.name, previewUrl, dataUri }]);
+  };
+  const removeAt = (index2) => {
+    const removed = images[index2];
+    if (!removed) return;
+    revoke(removed.previewUrl);
+    setImages(images.filter((_2, i2) => i2 !== index2));
+  };
+  const views = Array.from({ length: CHARACTER_MAX_IMAGES }, (_2, i2) => {
+    const image = images[i2];
+    if (image) return { kind: "uploaded", url: image.previewUrl, fileName: image.name };
+    if (i2 === images.length && reading)
+      return { kind: "uploaded", url: reading.previewUrl, fileName: reading.name };
+    if (i2 === images.length && refused)
+      return { kind: "error", refusal: refused.refusal, size: refused.size };
+    return { kind: "empty", optional: i2 > 0 || images.length > 0 };
+  });
+  return {
+    views,
+    add,
+    removeAt,
+    count: images.length,
+    reading: reading !== null,
+    dataUris: images.map((image) => image.dataUri)
+  };
+}
+const MEDIA = ["photography", "illustration", "3d_render"];
+function chipKeepsCase() {
+  return typeof document !== "undefined" && document.documentElement.lang.toLowerCase().startsWith("de");
+}
+function SignatureBuilder({
+  headingId,
+  headingRef,
+  nameRef,
+  fieldRefs,
+  draft,
+  onUpdate,
+  errors,
+  onFieldEdited,
+  onBack,
+  draftProvider,
+  draftSources,
+  media = MEDIA,
+  onUseColors
+}) {
+  const { suggest, isSuggesting: drafting } = useMagicSuggest();
+  const imageDraft = useDraftSignatureFromImagesMutation();
+  const samples = useSampleImages();
+  const { errorToast } = ws();
+  const [hasDrafted, setHasDrafted] = window.wp.element.useState(() => Object.keys(draft.drafted).length > 0);
+  const [draftStatus, setDraftStatus] = window.wp.element.useState("");
+  const [imagesOpen, setImagesOpen] = window.wp.element.useState(false);
+  const imagesPanelId = window.wp.element.useId();
+  const [imageColors, setImageColors] = window.wp.element.useState([]);
+  const busy = drafting || imageDraft.isPending;
+  const editField = (field, value) => {
+    onFieldEdited(field);
+    onUpdate((current) => {
+      const drafted = { ...current.drafted };
+      delete drafted[field];
+      return { ...current, fields: { ...current.fields, [field]: value }, drafted };
+    });
+  };
+  const toggleChip = (field, phrase, on) => {
+    onFieldEdited(field);
+    onUpdate((current) => {
+      const value = current.fields[field];
+      const next = on ? addPhrase(value, phrase, chipKeepsCase()) : removePhrase(value, phrase);
+      const drafted = { ...current.drafted };
+      delete drafted[field];
+      return { ...current, fields: { ...current.fields, [field]: next }, drafted };
+    });
+  };
+  const applyDraft = (technique, avoid, medium) => {
+    onUpdate((current) => ({
+      ...current,
+      ...medium ? { medium } : {},
+      fields: {
+        ...current.fields,
+        ...technique ? { technique } : {},
+        ...avoid ? { avoid } : {}
+      },
+      drafted: {
+        ...current.drafted,
+        ...technique ? { technique: true } : {},
+        ...avoid ? { avoid: true } : {}
+      }
+    }));
+    if (technique) onFieldEdited("technique");
+    if (avoid) onFieldEdited("avoid");
+  };
+  const handleDraft = async () => {
+    setDraftStatus(window.wp.i18n.__("Drafting from your site.", "structura"));
+    const data = await suggest("visual", {
+      provider: draftProvider,
+      context: draftSources,
+      medium: draft.medium
+    });
+    if (data === null) {
+      setDraftStatus("");
+      return;
+    }
+    const { technique, avoid } = parseDraftedStyle(
+      typeof data.prompt === "string" ? data.prompt : ""
+    );
+    if (!technique && !avoid) {
+      setDraftStatus("");
+      errorToast(
+        window.wp.i18n.__(
+          "Couldn’t draft from your site right now. Try again, or fill the fields yourself.",
+          "structura"
+        )
+      );
+      return;
+    }
+    applyDraft(technique, avoid);
+    setHasDrafted(true);
+    setDraftStatus(window.wp.i18n.__("Drafted the technique and what to avoid from your site.", "structura"));
+  };
+  const handleDraftFromImages = async () => {
+    const failed = window.wp.i18n.__(
+      "Couldn’t draft from your images right now. Try again, or fill the fields yourself.",
+      "structura"
+    );
+    setDraftStatus(window.wp.i18n.__("Reading your images", "structura"));
+    const locale = suggestionLocale();
+    let answer;
+    try {
+      answer = await imageDraft.mutateAsync({
+        images: samples.dataUris,
+        media: [...media],
+        ...locale ? { locale } : {}
+      });
+    } catch (error) {
+      setDraftStatus("");
+      errorToast(characterErrorMessage(errorKeyOf(error)) ?? failed);
+      return;
+    }
+    const technique = typeof answer.technique === "string" ? answer.technique.trim() : "";
+    const avoid = typeof answer.avoid === "string" ? answer.avoid.trim() : "";
+    if (!technique && !avoid) {
+      setDraftStatus("");
+      errorToast(failed);
+      return;
+    }
+    applyDraft(technique, avoid, media.includes(answer.medium) ? answer.medium : void 0);
+    setImageColors(
+      Array.isArray(answer.palette) ? answer.palette.map(normaliseHex).filter((hex) => hex !== null).slice(0, PALETTE_MAX) : []
+    );
+    setDraftStatus(
+      window.wp.i18n.__("Drafted the medium, the technique and what to avoid from your images.", "structura")
+    );
+  };
+  const applyImageColors = () => {
+    onUseColors(imageColors);
+    setDraftStatus(window.wp.i18n.__("Applied the colors from your images.", "structura"));
+  };
+  const fieldError = window.wp.i18n.__("Fill this in to save the signature.", "structura");
+  return /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": headingId, className: "flex flex-col gap-6" }, /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(Rr, { variant: "link", size: "sm", onClick: onBack }, /* @__PURE__ */ window.wp.element.createElement(ArrowLeft, { "aria-hidden": "true" }), window.wp.i18n.__("All signatures", "structura"))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-start justify-between gap-x-4 gap-y-2.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex max-w-[62ch] min-w-0 flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
+    "h3",
+    {
+      id: headingId,
+      ref: headingRef,
+      tabIndex: -1,
+      className: "m-0! text-base font-bold tracking-tight text-neutral-900! focus:outline-none dark:text-white!"
+    },
+    window.wp.i18n.__("Your own signature", "structura")
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-[13px] leading-relaxed text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__(
+    "Five fields fix the look of every image. Draft them from your site or from images, then change anything.",
+    "structura"
+  ))), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-wrap items-center gap-2" }, /* @__PURE__ */ window.wp.element.createElement(
+    Rr,
+    {
+      variant: hasDrafted ? "transparent" : "secondary",
+      size: "sm",
+      loading: drafting,
+      disabled: imageDraft.isPending,
+      onClick: handleDraft
+    },
+    /* @__PURE__ */ window.wp.element.createElement(Sparkles, { "aria-hidden": "true" }),
+    drafting ? window.wp.i18n.__("Drafting from your site", "structura") : hasDrafted ? window.wp.i18n.__("Draft again", "structura") : window.wp.i18n.__("Draft from my site", "structura")
+  ), /* @__PURE__ */ window.wp.element.createElement(
+    Rr,
+    {
+      variant: "secondary",
+      size: "sm",
+      "aria-expanded": imagesOpen,
+      "aria-controls": imagesOpen ? imagesPanelId : void 0,
+      onClick: () => setImagesOpen((open) => !open)
+    },
+    /* @__PURE__ */ window.wp.element.createElement(Images, { "aria-hidden": "true" }),
+    window.wp.i18n.__("Draft from images", "structura")
+  ))), imagesOpen && /* @__PURE__ */ window.wp.element.createElement(
+    ImageDraftPanel,
+    {
+      id: imagesPanelId,
+      samples,
+      drafting: imageDraft.isPending,
+      blocked: drafting,
+      onDraft: () => void handleDraftFromImages(),
+      colors: imageColors,
+      onUseColors: applyImageColors
+    }
+  ), /* @__PURE__ */ window.wp.element.createElement("span", { role: "status", className: "sr-only" }, draftStatus), /* @__PURE__ */ window.wp.element.createElement("div", { className: "max-w-[420px]" }, /* @__PURE__ */ window.wp.element.createElement(
+    Ne,
+    {
+      ref: nameRef,
+      labelStyle: "prominent",
+      label: window.wp.i18n.__("Name", "structura"),
+      placeholder: window.wp.i18n.__("For example: Northfield sketchbook", "structura"),
+      description: window.wp.i18n.__("Shown on its card in your library.", "structura"),
+      value: draft.name,
+      error: errors.has("name") ? window.wp.i18n.__("Name this signature to save it.", "structura") : void 0,
+      onChange: (event) => {
+        const name = event.target.value;
+        onFieldEdited("name");
+        onUpdate((current) => ({ ...current, name }));
+      }
+    }
+  )), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Medium", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+    Yr,
+    {
+      semantics: "radio",
+      "aria-label": window.wp.i18n.__("Medium", "structura"),
+      items: media.map((medium) => ({ id: medium, label: mediumLabel(medium) })),
+      value: draft.medium,
+      onChange: (medium) => onUpdate((current) => ({ ...current, medium })),
+      disabled: busy
+    }
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, MEDIUM_HELP[draft.medium])), BUILDER_FIELDS.map((field) => {
+    const copy = FIELD_COPY[field];
+    const value = draft.fields[field];
+    return /* @__PURE__ */ window.wp.element.createElement("div", { key: field, className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(
+      La,
+      {
+        ref: fieldRefs[field],
+        labelStyle: "prominent",
+        label: copy.label,
+        description: copy.help,
+        placeholder: copy.placeholder,
+        rows: 3,
+        value,
+        loading: busy,
+        error: errors.has(field) ? fieldError : void 0,
+        labelAdornment: draft.drafted[field] ? /* @__PURE__ */ window.wp.element.createElement(He, { intent: "indigo", size: "xs" }, /* @__PURE__ */ window.wp.element.createElement(Sparkles, { size: 10, "aria-hidden": "true" }), window.wp.i18n.__("Drafted", "structura")) : void 0,
+        onChange: (event) => editField(field, event.target.value)
+      }
+    ), /* @__PURE__ */ window.wp.element.createElement("div", { className: "mt-0.5 flex flex-wrap items-center gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-xs text-neutral-500 dark:text-neutral-400" }, window.wp.i18n.__("Add", "structura")), BUILDER_CHIPS[draft.medium][field].map((phrase) => /* @__PURE__ */ window.wp.element.createElement(
+      Rl,
+      {
+        key: phrase,
+        pressed: hasPhrase(value, phrase),
+        onPressedChange: (on) => toggleChip(field, phrase, on),
+        disabled: busy,
+        "aria-label": window.wp.i18n.sprintf(
+          /* translators: 1: a phrase such as "Soft window light", 2: a field name such as "Technique" */
+          window.wp.i18n.__("Add “%1$s” to %2$s", "structura"),
+          phrase,
+          copy.label
+        )
+      },
+      phrase
+    ))));
+  }));
 }
 function SignaturePreview({
   headingId,
@@ -26865,122 +27389,6 @@ function SignaturePreview({
     imagesResetOn
   )), note && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, note)));
 }
-const CHARACTER_MAX_IMAGES = 3;
-const CHARACTER_MAX_FILE_BYTES = 10 * 1024 * 1024;
-const CHARACTER_LONG_SIDE = 1536;
-const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp"];
-const CHARACTER_ACCEPT = ACCEPTED_TYPES.join(",");
-const SIGNATURE_FIELD_MAX = 1e3;
-function characterSignatures() {
-  return VISUAL_SIGNATURES.filter((meta) => meta.character);
-}
-async function sha256Hex(text) {
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(digest)].map((b2) => b2.toString(16).padStart(2, "0")).join("");
-}
-async function signatureRefOf(signature) {
-  if (!signature) return null;
-  if (signature.kind === "curated")
-    return { kind: "curated", id: signature.id, version: signature.version };
-  const field = (value) => value.trim().slice(0, SIGNATURE_FIELD_MAX);
-  const { medium, technique, motifs, composition, avoid } = signature;
-  const hash = await sha256Hex(
-    JSON.stringify([medium, field(technique), field(motifs), field(composition), field(avoid)])
-  );
-  return { kind: "custom", hash };
-}
-function sameSignatureRef(a3, b2) {
-  if (!a3 || !b2 || a3.kind !== b2.kind) return false;
-  if (a3.kind === "curated") return b2.kind === "curated" && a3.id === b2.id && a3.version === b2.version;
-  return b2.kind === "custom" && a3.hash === b2.hash;
-}
-function checkCharacterFile(file) {
-  const type = file.type.toLowerCase();
-  if (/^image\/hei[cf]/.test(type) || /\.hei[cf]$/i.test(file.name)) return "heic";
-  if (!ACCEPTED_TYPES.includes(type)) return "wrongType";
-  if (file.size > CHARACTER_MAX_FILE_BYTES) return "tooLarge";
-  return null;
-}
-function scaledSize(width, height, max2 = CHARACTER_LONG_SIDE) {
-  const long = Math.max(width, height);
-  if (long <= max2) return { width, height };
-  const scale = max2 / long;
-  return {
-    width: Math.max(1, Math.round(width * scale)),
-    height: Math.max(1, Math.round(height * scale))
-  };
-}
-function hasTransparency(rgba) {
-  for (let i2 = 3; i2 < rgba.length; i2 += 4) {
-    if (rgba[i2] !== 255) return true;
-  }
-  return false;
-}
-function shrinkOutputType(inputType, transparent) {
-  if (transparent && (inputType === "image/png" || inputType === "image/webp")) return inputType;
-  return "image/jpeg";
-}
-async function shrinkCharacterImage(file) {
-  let bitmap;
-  try {
-    bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
-  } catch {
-    return null;
-  }
-  try {
-    const { width, height } = scaledSize(bitmap.width, bitmap.height);
-    const canvas = document.createElement("canvas");
-    canvas.width = width;
-    canvas.height = height;
-    const context = canvas.getContext("2d");
-    if (!context) return null;
-    context.drawImage(bitmap, 0, 0, width, height);
-    const transparent = file.type !== "image/jpeg" && hasTransparency(context.getImageData(0, 0, width, height).data);
-    const type = shrinkOutputType(file.type, transparent);
-    const blob = await new Promise((resolve) => canvas.toBlob(resolve, type, 0.9));
-    if (!blob) return null;
-    return await new Promise((resolve) => {
-      const reader = new FileReader();
-      reader.onload = () => resolve(typeof reader.result === "string" ? reader.result : null);
-      reader.onerror = () => resolve(null);
-      reader.readAsDataURL(blob);
-    });
-  } finally {
-    bitmap.close();
-  }
-}
-function pageLocale() {
-  const lang = typeof document === "undefined" ? "" : document.documentElement.lang;
-  return lang || void 0;
-}
-function formatMegabytes(bytes, locale = pageLocale()) {
-  return new Intl.NumberFormat(locale, {
-    maximumFractionDigits: 1,
-    minimumFractionDigits: 1
-  }).format(bytes / (1024 * 1024));
-}
-function formatCharacterDate(iso, locale = pageLocale()) {
-  if (!iso) return "";
-  return new Intl.DateTimeFormat(locale, { dateStyle: "medium" }).format(new Date(iso));
-}
-function sheetAlt(name, signatureName2) {
-  return window.wp.i18n.sprintf(
-    /* translators: 1: the character's name, e.g. "Lena", 2: a style name, e.g. "Ink and fill" */
-    window.wp.i18n.__(
-      "Character sheet of %1$s in %2$s: front, three-quarter and back views, and two close-ups of the face, neutral and smiling.",
-      "structura"
-    ),
-    name,
-    signatureName2
-  );
-}
-function viewImageLabel(n2) {
-  return window.wp.i18n.sprintf(
-    /* translators: %d: the image's position, 1 to 3 */
-    window.wp.i18n.__("View your image %d larger", "structura"),
-    n2
-  );
-}
 function CharacterCard({
   character,
   sheetSignatureName,
@@ -27059,183 +27467,6 @@ function CharacterCard({
     window.wp.i18n.__("Kept until you remove %s.", "structura"),
     name
   ))));
-}
-function refusalCopy(refusal, size2) {
-  if (refusal === "tooLarge") {
-    return {
-      lead: window.wp.i18n.sprintf(
-        /* translators: %s: the file size in megabytes, e.g. "14.2" */
-        window.wp.i18n.__("This image is %s MB.", "structura"),
-        formatMegabytes(size2)
-      ),
-      body: window.wp.i18n.__("Use one under 10 MB.", "structura")
-    };
-  }
-  if (refusal === "heic") {
-    return {
-      lead: window.wp.i18n.__("HEIC is an iPhone photo format we can’t use.", "structura"),
-      body: window.wp.i18n.__("Export it as JPG first, then add it here.", "structura")
-    };
-  }
-  return {
-    lead: window.wp.i18n.__("This file type can’t be used.", "structura"),
-    body: window.wp.i18n.__("Use a JPG, PNG or WebP image.", "structura")
-  };
-}
-function UploadSlot({
-  index: index2,
-  view,
-  onPick,
-  onRemove,
-  onZoom,
-  disabled = false,
-  invalid = false,
-  describedBy,
-  slotRef
-}) {
-  const inputRef = window.wp.element.useRef(null);
-  const [dragging, setDragging] = window.wp.element.useState(false);
-  const n2 = index2 + 1;
-  const openPicker = () => {
-    if (!disabled) inputRef.current?.click();
-  };
-  const onFiles = (event) => {
-    const file = event.target.files?.[0];
-    event.target.value = "";
-    if (file) onPick(file);
-  };
-  const dropProps = {
-    onDragOver: (event) => {
-      event.preventDefault();
-      if (!disabled) setDragging(true);
-    },
-    onDragLeave: () => setDragging(false),
-    onDrop: (event) => {
-      event.preventDefault();
-      setDragging(false);
-      const file = event.dataTransfer.files?.[0];
-      if (file && !disabled) onPick(file);
-    }
-  };
-  const input = /* @__PURE__ */ window.wp.element.createElement(
-    "input",
-    {
-      ref: inputRef,
-      type: "file",
-      accept: CHARACTER_ACCEPT,
-      className: "s-hidden",
-      tabIndex: -1,
-      "aria-hidden": "true",
-      onChange: onFiles
-    }
-  );
-  if (view.kind === "uploaded") {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex min-w-0 flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "relative aspect-square overflow-hidden rounded-xl bg-neutral-100 ring-1 ring-neutral-200 ring-inset dark:bg-neutral-800 dark:ring-neutral-700" }, /* @__PURE__ */ window.wp.element.createElement(
-      "button",
-      {
-        ref: slotRef,
-        type: "button",
-        onClick: onZoom,
-        "aria-label": window.wp.i18n.sprintf(
-          /* translators: %d: the image's position, 1 to 3 */
-          window.wp.i18n.__("View your image %d larger", "structura"),
-          n2
-        ),
-        className: "focus-visible:ring-brand-500/70 block h-full w-full cursor-zoom-in outline-none focus-visible:ring-2 focus-visible:ring-inset"
-      },
-      view.url && /* @__PURE__ */ window.wp.element.createElement("img", { src: view.url, alt: "", className: "h-full w-full object-cover" })
-    ), onRemove && /* @__PURE__ */ window.wp.element.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: onRemove,
-        disabled,
-        "aria-label": window.wp.i18n.sprintf(
-          /* translators: %d: the image's position, 1 to 3 */
-          window.wp.i18n.__("Remove image %d", "structura"),
-          n2
-        ),
-        className: "group absolute top-0 right-0 flex size-11 cursor-pointer items-center justify-center outline-none disabled:cursor-not-allowed"
-      },
-      /* @__PURE__ */ window.wp.element.createElement("span", { className: "group-focus-visible:ring-brand-500 flex size-[30px] items-center justify-center rounded-full bg-white/94 text-neutral-700 shadow-sm ring-1 ring-black/10 transition-colors group-hover:text-red-600 group-focus-visible:ring-2 group-disabled:opacity-60 dark:bg-neutral-900/94 dark:text-neutral-200 dark:ring-white/15 dark:group-hover:text-red-400" }, /* @__PURE__ */ window.wp.element.createElement(X, { size: 15, "aria-hidden": "true" }))
-    )), view.fileName && /* @__PURE__ */ window.wp.element.createElement("span", { className: "truncate font-mono text-[11px] text-neutral-500 dark:text-neutral-400" }, view.fileName));
-  }
-  if (view.kind === "uploading") {
-    return /* @__PURE__ */ window.wp.element.createElement("div", { className: "relative aspect-square overflow-hidden rounded-xl bg-neutral-100 dark:bg-neutral-800" }, /* @__PURE__ */ window.wp.element.createElement("img", { src: view.previewUrl, alt: "", className: "h-full w-full object-cover opacity-45" }), /* @__PURE__ */ window.wp.element.createElement("div", { className: "absolute inset-x-0 bottom-0 flex flex-col gap-2 bg-white/72 px-3 py-2.5 dark:bg-neutral-900/72" }, /* @__PURE__ */ window.wp.element.createElement(
-      "span",
-      {
-        role: "status",
-        className: "text-xs font-semibold text-neutral-800 dark:text-neutral-100"
-      },
-      window.wp.i18n.__("Uploading…", "structura")
-    ), /* @__PURE__ */ window.wp.element.createElement(Nt, { "aria-label": window.wp.i18n.__("Uploading…", "structura") })));
-  }
-  if (view.kind === "error") {
-    const copy = refusalCopy(view.refusal, view.size);
-    return /* @__PURE__ */ window.wp.element.createElement(
-      "div",
-      {
-        role: "alert",
-        className: "flex aspect-square flex-col items-start justify-between gap-2 overflow-hidden rounded-xl border-[1.5px] border-red-300 bg-red-50 p-3 text-[12.5px] leading-snug text-red-800 dark:border-red-700 dark:bg-red-950/30 dark:text-red-200",
-        ...dropProps
-      },
-      /* @__PURE__ */ window.wp.element.createElement(
-        CircleAlert,
-        {
-          size: 20,
-          "aria-hidden": "true",
-          className: "shrink-0 text-red-600 dark:text-red-400"
-        }
-      ),
-      /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! min-h-0" }, /* @__PURE__ */ window.wp.element.createElement("b", { className: "font-bold" }, copy.lead), " ", copy.body),
-      /* @__PURE__ */ window.wp.element.createElement(
-        Rr,
-        {
-          ref: slotRef,
-          variant: "secondary",
-          size: "sm",
-          onClick: openPicker,
-          disabled,
-          className: "max-sm:min-h-11"
-        },
-        window.wp.i18n.__("Choose another", "structura")
-      ),
-      input
-    );
-  }
-  return /* @__PURE__ */ window.wp.element.createElement("div", { className: "aspect-square" }, /* @__PURE__ */ window.wp.element.createElement(
-    "button",
-    {
-      ref: slotRef,
-      type: "button",
-      onClick: openPicker,
-      disabled,
-      "aria-label": window.wp.i18n.sprintf(
-        /* translators: %d: the slot's position, 1 to 3 */
-        window.wp.i18n.__("Add image (%d of 3)", "structura"),
-        n2
-      ),
-      "aria-invalid": invalid || void 0,
-      "aria-describedby": describedBy,
-      ...dropProps,
-      className: N(
-        "flex h-full w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-[1.5px] border-dashed px-3 text-center transition-colors outline-none",
-        "focus-visible:ring-brand-500/70 focus-visible:ring-2 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-neutral-900",
-        "disabled:cursor-not-allowed disabled:opacity-60",
-        dragging ? "border-brand-400 bg-brand-50 dark:border-brand-500 dark:bg-brand-500/10" : invalid ? "border-red-300 bg-red-50 dark:border-red-700 dark:bg-red-950/30" : "hover:border-brand-300 hover:bg-brand-50/40 dark:hover:border-brand-600 border-neutral-400 bg-neutral-50 dark:border-neutral-500 dark:bg-neutral-800/60"
-      )
-    },
-    /* @__PURE__ */ window.wp.element.createElement(
-      "span",
-      {
-        "aria-hidden": "true",
-        className: "bg-brand-50 text-brand-600 dark:bg-brand-500/10 dark:text-brand-300 flex size-10 items-center justify-center rounded-xl"
-      },
-      /* @__PURE__ */ window.wp.element.createElement(ImagePlus, { size: 20 })
-    ),
-    /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-[13px] font-bold text-neutral-900 dark:text-white" }, view.optional ? window.wp.i18n.__("Add another", "structura") : window.wp.i18n.__("Add image", "structura")),
-    /* @__PURE__ */ window.wp.element.createElement("span", { "aria-hidden": "true", className: "text-xs text-neutral-500 dark:text-neutral-400" }, view.optional ? window.wp.i18n.__("Optional. Drop it here or browse.", "structura") : window.wp.i18n.__("Drop it here or browse.", "structura"))
-  ), input);
 }
 function FieldError({
   id,
@@ -29355,7 +29586,8 @@ const VisualsPage = () => {
         },
         draftProvider: defaultTextProvider,
         draftSources,
-        media: characterMode ? CHARACTER_MEDIA : void 0
+        media: characterMode ? CHARACTER_MEDIA : void 0,
+        onUseColors: (palette) => updateDraft({ palette })
       }
     ) : /* @__PURE__ */ window.wp.element.createElement("section", { "aria-labelledby": signatureHeadingId, className: "flex flex-col gap-4" }, /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1" }, /* @__PURE__ */ window.wp.element.createElement(
       "h3",
@@ -41106,7 +41338,7 @@ const WizardStep4Visuals = () => {
       onScan: handleRescan
     }
   ), libraryOpen && /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! flex! items-start gap-2 text-[13px] text-neutral-700 dark:text-neutral-300" }, /* @__PURE__ */ window.wp.element.createElement(PenLine, { size: 14, className: "text-brand-500 mt-0.5 shrink-0", "aria-hidden": "true" }), /* @__PURE__ */ window.wp.element.createElement("span", null, window.wp.i18n.__(
-    "Want a look of your own? Build it later on the Visuals page, or write a prompt there.",
+    "Want a look of your own? After setup, open the Visuals page and choose Your own or Free prompt.",
     "structura"
   ))), videoEligibility === "eligible" && /* @__PURE__ */ window.wp.element.createElement("div", null, /* @__PURE__ */ window.wp.element.createElement(
     "button",
