@@ -1335,6 +1335,10 @@
     margin-bottom: calc(var(--spacing) * 6) !important;
   }
 
+  .mb-7 {
+    margin-bottom: calc(var(--spacing) * 7);
+  }
+
   .mb-8 {
     margin-bottom: calc(var(--spacing) * 8);
   }
@@ -12128,6 +12132,10 @@
       color: var(--color-neutral-100);
     }
 
+    .dark\:hover\:text-neutral-100\!:where(.dark, .dark *):hover {
+      color: var(--color-neutral-100) !important;
+    }
+
     .dark\:hover\:text-neutral-200:where(.dark, .dark *):hover {
       color: var(--color-neutral-200);
     }
@@ -12699,6 +12707,10 @@
 body.structura-wizard-open #headlessui-portal-root {
   z-index: 100050;
   position: relative;
+}
+
+:is(.dark, .dark *):is(#structura-root, #headlessui-portal-root, .structura-wizard-overlay) :is(h1, h2, h3), :is(.dark, .dark *) :is(#structura-root, #headlessui-portal-root, .structura-wizard-overlay) :is(h1, h2, h3) {
+  color: var(--color-white);
 }
 
 @property --tw-translate-x {
