@@ -12021,7 +12021,7 @@ const gr = I(
         link: (
           // Link style: Brand text. Disable scale micro-interactions for
           // inline links; they should feel like text, not buttons.
-          "bg-transparent text-brand-600! visited:text-brand-600! focus:text-brand-600! underline-offset-4 hover:underline disabled:no-underline p-0 h-auto hover:text-brand-700! active:text-brand-700! hover:scale-100 active:scale-100 dark:text-brand-400! dark:visited:text-brand-400! dark:focus:text-brand-400! dark:hover:text-brand-300! dark:active:text-brand-300!"
+          "bg-transparent text-brand-600! visited:text-brand-600! focus:text-brand-600! underline-offset-4 hover:underline disabled:no-underline h-auto hover:text-brand-700! active:text-brand-700! hover:scale-100 active:scale-100 dark:text-brand-400! dark:visited:text-brand-400! dark:focus:text-brand-400! dark:hover:text-brand-300! dark:active:text-brand-300!"
         ),
         transparent: (
           // Ghost/Transparent: sidebar items, quiet actions.
@@ -12043,6 +12043,12 @@ const gr = I(
         icon: "h-10 w-10 p-2 rounded-xl gap-0 [&_svg]:size-5"
       }
     },
+    compoundVariants: [
+      // A link is text: no padding in any size. This sits here because a
+      // `p-0` in the variant lost to the size's `px-* py-*`, which come
+      // after it, so every link button carried the padding of a filled one.
+      { variant: "link", class: "p-0" }
+    ],
     defaultVariants: {
       variant: "primary",
       size: "md"
@@ -38140,6 +38146,23 @@ const useMemberPersonaIdsQuery = () => {
     staleTime: 1e3 * 60 * 5
   });
 };
+function soleSiteVoice(library, memberIds) {
+  const memberSet = new Set(memberIds ?? []);
+  const members = (library ?? []).filter((p2) => memberSet.has(String(p2.id)));
+  return members.length === 1 ? members[0] : null;
+}
+function personaPickerOptions(voices, soleVoice, selectedPersonaId, randomLabel) {
+  if (soleVoice && voices.length === 1) {
+    const id = String(soleVoice.id);
+    return [{ value: String(selectedPersonaId) === id ? id : "random", label: soleVoice.name }];
+  }
+  return [
+    { value: "random", label: randomLabel },
+    // `String(p.id)` puts legacy numeric ids and cloud nanoids in one shape,
+    // so the form's `String(personaId)` finds its option (2026-05-01).
+    ...voices.map((p2) => ({ value: String(p2.id), label: p2.name }))
+  ];
+}
 const useSitePersonasQuery = (selectedPersonaId) => {
   const { data: library, isLoading: personasLoading } = usePersonasQuery();
   const { data: memberIds, isLoading: membersLoading } = useMemberPersonaIdsQuery();
@@ -38154,7 +38177,8 @@ const useSitePersonasQuery = (selectedPersonaId) => {
     }
     return members;
   }, [library, memberIds, selectedPersonaId]);
-  return { data, isLoading: personasLoading || membersLoading };
+  const soleVoice = window.wp.element.useMemo(() => soleSiteVoice(library, memberIds), [library, memberIds]);
+  return { data, soleVoice, isLoading: personasLoading || membersLoading };
 };
 const useWpUsersQuery = () => {
   const { hasWorkspace } = useLicense();
@@ -50744,6 +50768,8 @@ const CampaignsPage = () => {
   const { isLicensed, isPaidLicense, plan, maxCampaigns } = useLicense();
   const { activeProviders } = useAiConnections();
   const { data: personas = [] } = usePersonasQuery();
+  const { data: memberPersonaIds } = useMemberPersonaIdsQuery();
+  const soleVoiceName = soleSiteVoice(personas, memberPersonaIds)?.name;
   const isManagedAiPlan = isManagedPlan(plan);
   const hasApiKey = activeProviders.length > 0;
   const isEngineReady = isManagedAiPlan || hasApiKey;
@@ -50855,7 +50881,11 @@ const CampaignsPage = () => {
     {
       key: campaign.id,
       campaign,
-      personaName: getPersonaLabel(campaign.intelligence.personaId, personaMap),
+      personaName: getPersonaLabel(
+        campaign.intelligence.personaId,
+        personaMap,
+        soleVoiceName
+      ),
       onClick: () => navigate(`/campaigns/${campaign.id}`),
       isManagedAiPlan
     }
@@ -50993,8 +51023,8 @@ const CampaignCard = ({
     /* @__PURE__ */ window.wp.element.createElement(CampaignRunProgress, { campaignId: campaign.id, variant: "card", className: "rounded-b-2xl" })
   );
 };
-const getPersonaLabel = (personaId, personaMap) => {
-  if (personaId === "random") return window.wp.i18n.__("Random persona", "structura");
+const getPersonaLabel = (personaId, personaMap, soleVoiceName) => {
+  if (personaId === "random") return soleVoiceName ?? window.wp.i18n.__("Random persona", "structura");
   return personaMap.get(personaId) ?? window.wp.i18n.__("Unknown persona", "structura");
 };
 const UnlicensedTeaser = ({
@@ -55375,19 +55405,19 @@ const CoreContentSettings = ({ showLanguage = true } = {}) => {
   const { intelligence, structure } = formData;
   const contentRules = rules ? Object.entries(rules).filter(([, rule]) => isContentSettingRule(rule)) : [];
   const maxPostLength = isPaidLicense ? POST_LENGTH_MAX : FREE_POST_LENGTH_MAX;
-  const { data: personas, isLoading: loadingPersonas } = useSitePersonasQuery(
-    intelligence.personaId
-  );
+  const {
+    data: personas,
+    soleVoice,
+    isLoading: loadingPersonas
+  } = useSitePersonasQuery(intelligence.personaId);
   const personaOptions = window.wp.element.useMemo(
-    () => [
-      { value: "random", label: window.wp.i18n.__("Random persona", "structura") },
-      // 2026-05-01 — `String(p.id)` normalises legacy numeric ids
-      // and cloud nanoids into one shape so the form's
-      // `String(personaId)` value round-trips through `<Select>`'s
-      // strict-equality option-find regardless of source.
-      ...personas.map((p2) => ({ value: String(p2.id), label: p2.name }))
-    ],
-    [personas]
+    () => personaPickerOptions(
+      personas,
+      soleVoice,
+      intelligence.personaId,
+      window.wp.i18n.__("Random persona", "structura")
+    ),
+    [personas, soleVoice, intelligence.personaId]
   );
   return /* @__PURE__ */ window.wp.element.createElement("div", { className: "space-y-3" }, showLanguage && /* @__PURE__ */ window.wp.element.createElement(
     CampaignLanguageField,
