@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('wp-element', 'wp-i18n', 'wp-api-fetch', 'wp-components', 'wp-url'), 'version' => '1797080313433');
+<?php return array('dependencies' => array('wp-element', 'wp-i18n', 'wp-api-fetch', 'wp-components', 'wp-url'), 'version' => '1797083729351');

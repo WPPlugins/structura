@@ -26002,6 +26002,14 @@ const MEDIUM_HELP = {
   illustration: window.wp.i18n.__("Drawn images: line, shape and flat color.", "structura"),
   "3d_render": window.wp.i18n.__("Rendered objects and figures with real materials and light.", "structura")
 };
+const GROUND_LABEL = {
+  light: window.wp.i18n.__("Light", "structura"),
+  dark: window.wp.i18n.__("Dark", "structura")
+};
+const GROUND_HELP = {
+  light: window.wp.i18n.__("Images are drawn on the lightest color of your palette.", "structura"),
+  dark: window.wp.i18n.__("Images are drawn on the darkest color of your palette.", "structura")
+};
 const FIELD_COPY = {
   technique: {
     label: window.wp.i18n.__("Technique", "structura"),
@@ -26143,12 +26151,14 @@ function selectionForCard(id, bound) {
 function customDraftFromChoice(choice) {
   if (choice?.kind !== "custom") return null;
   const { name, medium, technique, motifs, composition, avoid } = choice;
-  return { name, medium, fields: { technique, motifs, composition, avoid }, drafted: {} };
+  const ground = choice.ground ?? "light";
+  return { name, medium, ground, fields: { technique, motifs, composition, avoid }, drafted: {} };
 }
 function newCustomDraft(siteName) {
   return {
     name: siteName,
     medium: "photography",
+    ground: "light",
     fields: { technique: "", motifs: "", composition: "", avoid: "" },
     drafted: {}
   };
@@ -26173,7 +26183,8 @@ function signatureForSelection(selection, custom) {
       technique: custom.fields.technique.trim(),
       motifs: custom.fields.motifs.trim(),
       composition: custom.fields.composition.trim(),
-      avoid: custom.fields.avoid.trim()
+      avoid: custom.fields.avoid.trim(),
+      ground: custom.ground
     };
   }
   return null;
@@ -26182,7 +26193,7 @@ function sameSignature(a3, b2) {
   if (!a3 || !b2) return !a3 && !b2;
   if (a3.kind === "curated" && b2.kind === "curated") return a3.id === b2.id && a3.version === b2.version;
   if (a3.kind === "custom" && b2.kind === "custom") {
-    return a3.name === b2.name && a3.medium === b2.medium && BUILDER_FIELDS.every((field) => a3[field] === b2[field]);
+    return a3.name === b2.name && a3.medium === b2.medium && BUILDER_FIELDS.every((field) => a3[field] === b2[field]) && (a3.ground ?? "light") === (b2.ground ?? "light");
   }
   return false;
 }
@@ -26384,10 +26395,9 @@ async function signatureRefOf(signature) {
   if (signature.kind === "curated")
     return { kind: "curated", id: signature.id, version: signature.version };
   const field = (value) => value.trim().slice(0, SIGNATURE_FIELD_MAX);
-  const { medium, technique, motifs, composition, avoid } = signature;
-  const hash = await sha256Hex(
-    JSON.stringify([medium, field(technique), field(motifs), field(composition), field(avoid)])
-  );
+  const { medium, technique, motifs, composition, avoid, ground } = signature;
+  const hashed = [medium, field(technique), field(motifs), field(composition), field(avoid)];
+  const hash = await sha256Hex(JSON.stringify(ground === "dark" ? [...hashed, "dark"] : hashed));
   return { kind: "custom", hash };
 }
 function sameSignatureRef(a3, b2) {
@@ -27012,6 +27022,7 @@ function useSampleImages() {
   };
 }
 const MEDIA = ["photography", "illustration", "3d_render"];
+const GROUNDS = ["light", "dark"];
 function chipKeepsCase() {
   return typeof document !== "undefined" && document.documentElement.lang.toLowerCase().startsWith("de");
 }
@@ -27058,11 +27069,12 @@ function SignatureBuilder({
       return { ...current, fields: { ...current.fields, [field]: next }, drafted };
     });
   };
-  const applyDraft = (texts, medium) => {
+  const applyDraft = (texts, medium, ground) => {
     const filled = BUILDER_FIELDS.filter((field) => texts[field]);
     onUpdate((current) => ({
       ...current,
       ...medium ? { medium } : {},
+      ...ground ? { ground } : {},
       fields: { ...current.fields, ...Object.fromEntries(filled.map((field) => [field, texts[field]])) },
       drafted: { ...current.drafted, ...Object.fromEntries(filled.map((field) => [field, true])) }
     }));
@@ -27127,7 +27139,8 @@ function SignatureBuilder({
       errorToast(failed);
       return;
     }
-    applyDraft(texts, media.includes(answer.medium) ? answer.medium : void 0);
+    const ground = answer.ground === "light" || answer.ground === "dark" ? answer.ground : void 0;
+    applyDraft(texts, media.includes(answer.medium) ? answer.medium : void 0, ground);
     setImageColors(
       Array.isArray(answer.palette) ? answer.palette.map(normaliseHex).filter((hex) => hex !== null).slice(0, PALETTE_MAX) : []
     );
@@ -27209,7 +27222,17 @@ function SignatureBuilder({
       onChange: (medium) => onUpdate((current) => ({ ...current, medium })),
       disabled: busy
     }
-  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, MEDIUM_HELP[draft.medium])), BUILDER_FIELDS.map((field) => {
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, MEDIUM_HELP[draft.medium])), /* @__PURE__ */ window.wp.element.createElement("div", { className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement("span", { className: "text-sm font-bold text-neutral-900 dark:text-white" }, window.wp.i18n.__("Background", "structura")), /* @__PURE__ */ window.wp.element.createElement(
+    Yr,
+    {
+      semantics: "radio",
+      "aria-label": window.wp.i18n.__("Background", "structura"),
+      items: GROUNDS.map((ground) => ({ id: ground, label: GROUND_LABEL[ground] })),
+      value: draft.ground,
+      onChange: (ground) => onUpdate((current) => ({ ...current, ground })),
+      disabled: busy
+    }
+  ), /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! text-xs text-neutral-500 dark:text-neutral-400" }, GROUND_HELP[draft.ground])), BUILDER_FIELDS.map((field) => {
     const copy = FIELD_COPY[field];
     const value = draft.fields[field];
     return /* @__PURE__ */ window.wp.element.createElement("div", { key: field, className: "flex flex-col gap-1.5" }, /* @__PURE__ */ window.wp.element.createElement(

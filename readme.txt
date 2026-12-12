@@ -4,7 +4,7 @@ Tags: autoblogging, auto-blog, ai-writer, content-automation, seo
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.48.0
+Stable tag: 2.49.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -321,6 +321,12 @@ logs, and settings unless you explicitly turn the toggle on first.
    managed inside wp-admin.
 
 == Changelog ==
+
+= 2.49.0 =
+* New: your own signature has a Background choice, Light or Dark. Dark
+  draws every image on the darkest color of your palette instead of the
+  lightest. "Draft from images" sets it from your samples, so a series
+  on a dark background stays dark.
 
 = 2.48.0 =
 * Improved: "Draft from images" on the Visuals page fills all five
@@ -640,6 +646,10 @@ repository:
 [github.com/yuriy-vasilyev/structura-plugin/blob/main/CHANGELOG.md](https://github.com/yuriy-vasilyev/structura-plugin/blob/main/CHANGELOG.md)
 
 == Upgrade Notice ==
+
+= 2.49.0 =
+Your own signature can now draw on a dark background. Safe upgrade. No
+database migrations.
 
 = 2.48.0 =
 "Draft from images" now fills all five fields of your own signature.
