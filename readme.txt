@@ -2,9 +2,9 @@
 Contributors: xerxio
 Tags: autoblogging, auto-blog, ai-writer, content-automation, seo
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.47.0
+Stable tag: 2.48.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -322,6 +322,14 @@ logs, and settings unless you explicitly turn the toggle on first.
 
 == Changelog ==
 
+= 2.48.0 =
+* Improved: "Draft from images" on the Visuals page fills all five
+  fields of your own signature, Motifs and Composition included, so the
+  draft can be previewed and saved as it comes. A draft replaces what
+  was typed in those fields.
+* Fixed: the colors offered from your images are measured from the
+  images. Before, the list could come back with a single color.
+
 = 2.47.0 =
 * Fixed: a site with one persona names it in the campaign form and on
   the campaigns list instead of "Random persona". The campaign starts
@@ -632,6 +640,10 @@ repository:
 [github.com/yuriy-vasilyev/structura-plugin/blob/main/CHANGELOG.md](https://github.com/yuriy-vasilyev/structura-plugin/blob/main/CHANGELOG.md)
 
 == Upgrade Notice ==
+
+= 2.48.0 =
+"Draft from images" now fills all five fields of your own signature.
+Safe upgrade. No database migrations.
 
 = 2.47.0 =
 A site with one persona now names it instead of "Random persona". Safe

@@ -26907,7 +26907,7 @@ function ImageDraftPanel({
       className: "flex flex-col gap-3 rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3.5 dark:border-neutral-700 dark:bg-neutral-800/60"
     },
     /* @__PURE__ */ window.wp.element.createElement("p", { className: "m-0! max-w-[62ch] text-[12.5px] leading-normal text-neutral-600 dark:text-neutral-300" }, window.wp.i18n.__(
-      "Upload up to three images in the style you want. We read the style from them and draft the medium, the technique and what to avoid. The images aren’t stored.",
+      "Upload up to three images in the style you want. We read the style from them and draft all five fields. The images aren’t stored.",
       "structura"
     )),
     /* @__PURE__ */ window.wp.element.createElement("div", { className: "grid max-w-[480px] grid-cols-2 gap-3 sm:grid-cols-3" }, samples.views.map((view, i2) => /* @__PURE__ */ window.wp.element.createElement(
@@ -27058,23 +27058,15 @@ function SignatureBuilder({
       return { ...current, fields: { ...current.fields, [field]: next }, drafted };
     });
   };
-  const applyDraft = (technique, avoid, medium) => {
+  const applyDraft = (texts, medium) => {
+    const filled = BUILDER_FIELDS.filter((field) => texts[field]);
     onUpdate((current) => ({
       ...current,
       ...medium ? { medium } : {},
-      fields: {
-        ...current.fields,
-        ...technique ? { technique } : {},
-        ...avoid ? { avoid } : {}
-      },
-      drafted: {
-        ...current.drafted,
-        ...technique ? { technique: true } : {},
-        ...avoid ? { avoid: true } : {}
-      }
+      fields: { ...current.fields, ...Object.fromEntries(filled.map((field) => [field, texts[field]])) },
+      drafted: { ...current.drafted, ...Object.fromEntries(filled.map((field) => [field, true])) }
     }));
-    if (technique) onFieldEdited("technique");
-    if (avoid) onFieldEdited("avoid");
+    filled.forEach((field) => onFieldEdited(field));
   };
   const handleDraft = async () => {
     setDraftStatus(window.wp.i18n.__("Drafting from your site.", "structura"));
@@ -27100,7 +27092,7 @@ function SignatureBuilder({
       );
       return;
     }
-    applyDraft(technique, avoid);
+    applyDraft({ technique, avoid });
     setHasDrafted(true);
     setDraftStatus(window.wp.i18n.__("Drafted the technique and what to avoid from your site.", "structura"));
   };
@@ -27123,20 +27115,23 @@ function SignatureBuilder({
       errorToast(characterErrorMessage(errorKeyOf(error)) ?? failed);
       return;
     }
-    const technique = typeof answer.technique === "string" ? answer.technique.trim() : "";
-    const avoid = typeof answer.avoid === "string" ? answer.avoid.trim() : "";
-    if (!technique && !avoid) {
+    const text = (value) => typeof value === "string" ? value.trim() : "";
+    const texts = {
+      technique: text(answer.technique),
+      motifs: text(answer.motifs),
+      composition: text(answer.composition),
+      avoid: text(answer.avoid)
+    };
+    if (!texts.technique && !texts.avoid) {
       setDraftStatus("");
       errorToast(failed);
       return;
     }
-    applyDraft(technique, avoid, media.includes(answer.medium) ? answer.medium : void 0);
+    applyDraft(texts, media.includes(answer.medium) ? answer.medium : void 0);
     setImageColors(
       Array.isArray(answer.palette) ? answer.palette.map(normaliseHex).filter((hex) => hex !== null).slice(0, PALETTE_MAX) : []
     );
-    setDraftStatus(
-      window.wp.i18n.__("Drafted the medium, the technique and what to avoid from your images.", "structura")
-    );
+    setDraftStatus(window.wp.i18n.__("Drafted all five fields from your images. Change anything.", "structura"));
   };
   const applyImageColors = () => {
     onUseColors(imageColors);
